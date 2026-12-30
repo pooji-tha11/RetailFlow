@@ -21,6 +21,8 @@ sys.path.insert(0, ROOT)
 from dataset_check import check_header  # noqa: E402
 
 MAX_UPLOAD = 4_400_000  # Vercel rejects request bodies over 4.5 MB
+# The dashboard uses shorter names for these two reports (see reportFiles in script.js).
+SHORT_NAMES = {"daily_sales": "daily", "hourly_sales": "hourly"}
 lock = threading.Lock()  # the scripts share stdin and stdout, so run one job at a time
 
 
@@ -69,7 +71,7 @@ def process(body, name):
         for item in os.listdir(folder):
             with open(os.path.join(folder, item), encoding="utf-8") as file:
                 if item.endswith(".json"):
-                    data[item[:-5]] = json.load(file)
+                    data[SHORT_NAMES.get(item[:-5], item[:-5])] = json.load(file)
                 elif item.endswith(".csv") and item != "in.csv":
                     files[item] = file.read()
         data["job"].update(

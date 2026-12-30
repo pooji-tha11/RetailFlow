@@ -556,7 +556,9 @@ async function startHadoop(path, options) {
     setRunning(true);
     showJob("Sending the file...");
     try {
-        const response = await fetch(path, { method: "POST", ...options });
+        const response = await fetch(path, { method: "POST", ...options }).catch(() => {
+            throw new Error(`Could not reach the server.${hosted ? " Check your connection and try again." : " Check that python3 server.py is still running."}`);
+        });
         const type = response.headers.get("Content-Type") || "";
         if (!type.includes("application/json")) {
             throw new Error(response.status === 413
@@ -572,8 +574,9 @@ async function startHadoop(path, options) {
             await followJob();
         }
     } catch (error) {
+        console.error(error);
         showJob(error instanceof TypeError
-            ? `Could not reach the server.${hosted ? " Check your connection and try again." : " Check that python3 server.py is still running."}` : error.message, true);
+            ? "The results arrived but could not be shown. Refresh the page and try again." : error.message, true);
     } finally {
         setRunning(false);
     }
