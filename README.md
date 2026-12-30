@@ -1,5 +1,7 @@
 # RetailFlow: Retail Big Data Analytics with Hadoop
 
+**Live site:** https://retailflow-sand.vercel.app
+
 Use Case 1. RetailFlow stores 100,000 retail transactions in HDFS, totals them with a
 Hadoop Streaming MapReduce job written in Python, and shows the results on a dashboard.
 
