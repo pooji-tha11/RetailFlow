@@ -1,0 +1,8 @@
+﻿Priority,Title,Finding,Action
+High,Look into the sales drop on 2026-12-16,Revenue fell 28.64% from the previous trading day.,"Check for stock-outs, store closures or missing data on that date."
+High,Support store S196,"It earned ₹4,21,486, which is 59.8% below the store average.",Compare its product mix and stock levels with a store near the average.
+Medium,Reduce dependence on Electronics,This one category brings in 48.8% of all revenue.,"Protect its stock first, and promote other categories to spread the risk."
+Medium,Keep Milk 1L in stock,"It is the best seller by volume, at about 5,301 units a day across all stores.","Plan for roughly 37,107 units a week if demand stays the same."
+Medium,Match staffing to the busiest hours,"The hours starting 18:00, 19:00, 20:00 bring in 40.1% of revenue.","Put more staff on billing in those hours, and restock shelves before they begin."
+Low,Learn from store S004,"It earned ₹20,13,535, which is 91.8% above the store average.","Review what it stocks and how it sells, then trial that in weaker stores."
+Low,Simplify stock control for 7 Class C products,Together they bring in only 9.3% of revenue.,"Use simple reorder rules for these, and keep close tracking for Class A products."

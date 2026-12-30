@@ -1,0 +1,1008 @@
+{
+  "all": [
+    {
+      "name": "F007",
+      "revenue": 1531816.0,
+      "quantity": 2162,
+      "transactions": 843,
+      "average_unit_price": 894.69,
+      "average_transaction_value": 1817.1,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F004",
+      "revenue": 1368178.0,
+      "quantity": 2116,
+      "transactions": 831,
+      "average_unit_price": 798.7,
+      "average_transaction_value": 1646.42,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F010",
+      "revenue": 1287041.0,
+      "quantity": 1800,
+      "transactions": 728,
+      "average_unit_price": 901.03,
+      "average_transaction_value": 1767.91,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F006",
+      "revenue": 1227579.0,
+      "quantity": 1878,
+      "transactions": 754,
+      "average_unit_price": 844.07,
+      "average_transaction_value": 1628.09,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F002",
+      "revenue": 1196203.0,
+      "quantity": 1914,
+      "transactions": 744,
+      "average_unit_price": 778.51,
+      "average_transaction_value": 1607.8,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F027",
+      "revenue": 1185164.0,
+      "quantity": 1824,
+      "transactions": 693,
+      "average_unit_price": 851.92,
+      "average_transaction_value": 1710.19,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F012",
+      "revenue": 1161178.0,
+      "quantity": 1884,
+      "transactions": 751,
+      "average_unit_price": 769.76,
+      "average_transaction_value": 1546.18,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F003",
+      "revenue": 1155616.0,
+      "quantity": 1865,
+      "transactions": 708,
+      "average_unit_price": 784.53,
+      "average_transaction_value": 1632.23,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F017",
+      "revenue": 1126391.0,
+      "quantity": 1691,
+      "transactions": 689,
+      "average_unit_price": 812.42,
+      "average_transaction_value": 1634.82,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F005",
+      "revenue": 1101117.0,
+      "quantity": 1678,
+      "transactions": 672,
+      "average_unit_price": 824.25,
+      "average_transaction_value": 1638.57,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F035",
+      "revenue": 1084094.0,
+      "quantity": 1653,
+      "transactions": 635,
+      "average_unit_price": 813.48,
+      "average_transaction_value": 1707.23,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F019",
+      "revenue": 1063187.0,
+      "quantity": 1416,
+      "transactions": 562,
+      "average_unit_price": 967.02,
+      "average_transaction_value": 1891.79,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F020",
+      "revenue": 1029868.0,
+      "quantity": 1552,
+      "transactions": 613,
+      "average_unit_price": 939.08,
+      "average_transaction_value": 1680.05,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F024",
+      "revenue": 1003999.0,
+      "quantity": 1519,
+      "transactions": 600,
+      "average_unit_price": 845.85,
+      "average_transaction_value": 1673.33,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F018",
+      "revenue": 1003184.0,
+      "quantity": 1510,
+      "transactions": 611,
+      "average_unit_price": 867.2,
+      "average_transaction_value": 1641.87,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F014",
+      "revenue": 995431.0,
+      "quantity": 1582,
+      "transactions": 609,
+      "average_unit_price": 797.69,
+      "average_transaction_value": 1634.53,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F008",
+      "revenue": 990208.0,
+      "quantity": 1568,
+      "transactions": 629,
+      "average_unit_price": 809.57,
+      "average_transaction_value": 1574.26,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F037",
+      "revenue": 981496.0,
+      "quantity": 1557,
+      "transactions": 625,
+      "average_unit_price": 804.33,
+      "average_transaction_value": 1570.39,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F030",
+      "revenue": 969632.0,
+      "quantity": 1566,
+      "transactions": 601,
+      "average_unit_price": 799.05,
+      "average_transaction_value": 1613.36,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F021",
+      "revenue": 969199.0,
+      "quantity": 1393,
+      "transactions": 559,
+      "average_unit_price": 856.49,
+      "average_transaction_value": 1733.81,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F048",
+      "revenue": 968977.0,
+      "quantity": 1364,
+      "transactions": 566,
+      "average_unit_price": 871.83,
+      "average_transaction_value": 1711.97,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F009",
+      "revenue": 959074.0,
+      "quantity": 1568,
+      "transactions": 614,
+      "average_unit_price": 793.19,
+      "average_transaction_value": 1562.01,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F033",
+      "revenue": 950672.0,
+      "quantity": 1312,
+      "transactions": 527,
+      "average_unit_price": 947.72,
+      "average_transaction_value": 1803.93,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F026",
+      "revenue": 948230.0,
+      "quantity": 1494,
+      "transactions": 596,
+      "average_unit_price": 843.87,
+      "average_transaction_value": 1590.99,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F043",
+      "revenue": 944391.0,
+      "quantity": 1328,
+      "transactions": 523,
+      "average_unit_price": 909.06,
+      "average_transaction_value": 1805.72,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F034",
+      "revenue": 937092.0,
+      "quantity": 1426,
+      "transactions": 566,
+      "average_unit_price": 868.81,
+      "average_transaction_value": 1655.64,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F029",
+      "revenue": 920158.0,
+      "quantity": 1599,
+      "transactions": 613,
+      "average_unit_price": 727.21,
+      "average_transaction_value": 1501.07,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F025",
+      "revenue": 916515.0,
+      "quantity": 1324,
+      "transactions": 517,
+      "average_unit_price": 850.18,
+      "average_transaction_value": 1772.76,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F028",
+      "revenue": 912014.0,
+      "quantity": 1448,
+      "transactions": 569,
+      "average_unit_price": 787.8,
+      "average_transaction_value": 1602.84,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F001",
+      "revenue": 904361.0,
+      "quantity": 1387,
+      "transactions": 562,
+      "average_unit_price": 878.83,
+      "average_transaction_value": 1609.18,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 7499.0
+    },
+    {
+      "name": "F046",
+      "revenue": 895005.0,
+      "quantity": 1369,
+      "transactions": 536,
+      "average_unit_price": 812.97,
+      "average_transaction_value": 1669.79,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F052",
+      "revenue": 877645.0,
+      "quantity": 1294,
+      "transactions": 525,
+      "average_unit_price": 865.37,
+      "average_transaction_value": 1671.7,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F023",
+      "revenue": 844560.0,
+      "quantity": 1323,
+      "transactions": 516,
+      "average_unit_price": 820.27,
+      "average_transaction_value": 1636.74,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F013",
+      "revenue": 824226.0,
+      "quantity": 1257,
+      "transactions": 496,
+      "average_unit_price": 814.26,
+      "average_transaction_value": 1661.75,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F038",
+      "revenue": 810887.0,
+      "quantity": 1268,
+      "transactions": 501,
+      "average_unit_price": 833.12,
+      "average_transaction_value": 1618.54,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F022",
+      "revenue": 807038.0,
+      "quantity": 1292,
+      "transactions": 500,
+      "average_unit_price": 757.21,
+      "average_transaction_value": 1614.08,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F036",
+      "revenue": 796344.0,
+      "quantity": 1191,
+      "transactions": 475,
+      "average_unit_price": 845.06,
+      "average_transaction_value": 1676.51,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F044",
+      "revenue": 793713.0,
+      "quantity": 1163,
+      "transactions": 480,
+      "average_unit_price": 869.56,
+      "average_transaction_value": 1653.57,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F041",
+      "revenue": 783140.0,
+      "quantity": 1211,
+      "transactions": 477,
+      "average_unit_price": 785.89,
+      "average_transaction_value": 1641.8,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F015",
+      "revenue": 772350.0,
+      "quantity": 1212,
+      "transactions": 469,
+      "average_unit_price": 846.03,
+      "average_transaction_value": 1646.8,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F069",
+      "revenue": 757993.0,
+      "quantity": 1184,
+      "transactions": 462,
+      "average_unit_price": 813.92,
+      "average_transaction_value": 1640.68,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F054",
+      "revenue": 757762.0,
+      "quantity": 1071,
+      "transactions": 431,
+      "average_unit_price": 903.37,
+      "average_transaction_value": 1758.15,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F011",
+      "revenue": 755244.0,
+      "quantity": 1156,
+      "transactions": 458,
+      "average_unit_price": 879.75,
+      "average_transaction_value": 1649.0,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F040",
+      "revenue": 754122.0,
+      "quantity": 1099,
+      "transactions": 423,
+      "average_unit_price": 878.13,
+      "average_transaction_value": 1782.79,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F047",
+      "revenue": 753417.0,
+      "quantity": 1310,
+      "transactions": 505,
+      "average_unit_price": 746.44,
+      "average_transaction_value": 1491.91,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F039",
+      "revenue": 744287.0,
+      "quantity": 1047,
+      "transactions": 422,
+      "average_unit_price": 879.64,
+      "average_transaction_value": 1763.71,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F058",
+      "revenue": 731211.0,
+      "quantity": 1154,
+      "transactions": 461,
+      "average_unit_price": 775.84,
+      "average_transaction_value": 1586.14,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F016",
+      "revenue": 728675.0,
+      "quantity": 1322,
+      "transactions": 516,
+      "average_unit_price": 669.77,
+      "average_transaction_value": 1412.16,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 7495.0
+    },
+    {
+      "name": "F077",
+      "revenue": 720399.0,
+      "quantity": 1066,
+      "transactions": 430,
+      "average_unit_price": 949.2,
+      "average_transaction_value": 1675.35,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F064",
+      "revenue": 719944.0,
+      "quantity": 1100,
+      "transactions": 441,
+      "average_unit_price": 805.02,
+      "average_transaction_value": 1632.53,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F031",
+      "revenue": 713007.0,
+      "quantity": 1052,
+      "transactions": 428,
+      "average_unit_price": 857.26,
+      "average_transaction_value": 1665.9,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F053",
+      "revenue": 712914.0,
+      "quantity": 1169,
+      "transactions": 465,
+      "average_unit_price": 723.77,
+      "average_transaction_value": 1533.15,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F050",
+      "revenue": 701890.0,
+      "quantity": 1108,
+      "transactions": 439,
+      "average_unit_price": 798.17,
+      "average_transaction_value": 1598.84,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F056",
+      "revenue": 699541.0,
+      "quantity": 1103,
+      "transactions": 434,
+      "average_unit_price": 797.83,
+      "average_transaction_value": 1611.85,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F065",
+      "revenue": 696747.0,
+      "quantity": 1027,
+      "transactions": 405,
+      "average_unit_price": 877.09,
+      "average_transaction_value": 1720.36,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F079",
+      "revenue": 683604.0,
+      "quantity": 1040,
+      "transactions": 398,
+      "average_unit_price": 793.25,
+      "average_transaction_value": 1717.6,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F062",
+      "revenue": 680286.0,
+      "quantity": 1225,
+      "transactions": 466,
+      "average_unit_price": 705.32,
+      "average_transaction_value": 1459.84,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F071",
+      "revenue": 671083.0,
+      "quantity": 1006,
+      "transactions": 410,
+      "average_unit_price": 899.4,
+      "average_transaction_value": 1636.79,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F049",
+      "revenue": 670433.0,
+      "quantity": 1119,
+      "transactions": 426,
+      "average_unit_price": 770.29,
+      "average_transaction_value": 1573.79,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F074",
+      "revenue": 667744.0,
+      "quantity": 965,
+      "transactions": 404,
+      "average_unit_price": 834.11,
+      "average_transaction_value": 1652.83,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F055",
+      "revenue": 666583.0,
+      "quantity": 1039,
+      "transactions": 408,
+      "average_unit_price": 831.95,
+      "average_transaction_value": 1633.78,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F051",
+      "revenue": 660006.0,
+      "quantity": 1068,
+      "transactions": 427,
+      "average_unit_price": 808.11,
+      "average_transaction_value": 1545.68,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F068",
+      "revenue": 636715.0,
+      "quantity": 1048,
+      "transactions": 409,
+      "average_unit_price": 766.09,
+      "average_transaction_value": 1556.76,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F080",
+      "revenue": 631225.0,
+      "quantity": 949,
+      "transactions": 383,
+      "average_unit_price": 890.76,
+      "average_transaction_value": 1648.11,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F045",
+      "revenue": 621976.0,
+      "quantity": 1115,
+      "transactions": 426,
+      "average_unit_price": 675.31,
+      "average_transaction_value": 1460.04,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F072",
+      "revenue": 621582.0,
+      "quantity": 854,
+      "transactions": 351,
+      "average_unit_price": 946.75,
+      "average_transaction_value": 1770.89,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F060",
+      "revenue": 616525.0,
+      "quantity": 970,
+      "transactions": 387,
+      "average_unit_price": 786.11,
+      "average_transaction_value": 1593.09,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F067",
+      "revenue": 599113.0,
+      "quantity": 762,
+      "transactions": 316,
+      "average_unit_price": 966.28,
+      "average_transaction_value": 1895.93,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F061",
+      "revenue": 566676.0,
+      "quantity": 916,
+      "transactions": 373,
+      "average_unit_price": 755.35,
+      "average_transaction_value": 1519.24,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F042",
+      "revenue": 562423.0,
+      "quantity": 869,
+      "transactions": 356,
+      "average_unit_price": 807.31,
+      "average_transaction_value": 1579.84,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 7499.0
+    },
+    {
+      "name": "F032",
+      "revenue": 561222.0,
+      "quantity": 965,
+      "transactions": 386,
+      "average_unit_price": 729.81,
+      "average_transaction_value": 1453.94,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F073",
+      "revenue": 559381.0,
+      "quantity": 895,
+      "transactions": 349,
+      "average_unit_price": 806.88,
+      "average_transaction_value": 1602.81,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F078",
+      "revenue": 553555.0,
+      "quantity": 888,
+      "transactions": 343,
+      "average_unit_price": 808.11,
+      "average_transaction_value": 1613.86,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F059",
+      "revenue": 539590.0,
+      "quantity": 870,
+      "transactions": 347,
+      "average_unit_price": 789.21,
+      "average_transaction_value": 1555.01,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F057",
+      "revenue": 522324.0,
+      "quantity": 811,
+      "transactions": 336,
+      "average_unit_price": 790.75,
+      "average_transaction_value": 1554.54,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F070",
+      "revenue": 518037.0,
+      "quantity": 821,
+      "transactions": 325,
+      "average_unit_price": 796.98,
+      "average_transaction_value": 1593.96,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F066",
+      "revenue": 516475.0,
+      "quantity": 797,
+      "transactions": 317,
+      "average_unit_price": 849.8,
+      "average_transaction_value": 1629.26,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F063",
+      "revenue": 504338.0,
+      "quantity": 727,
+      "transactions": 299,
+      "average_unit_price": 965.13,
+      "average_transaction_value": 1686.75,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F075",
+      "revenue": 470777.0,
+      "quantity": 688,
+      "transactions": 267,
+      "average_unit_price": 890.74,
+      "average_transaction_value": 1763.21,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F076",
+      "revenue": 421730.0,
+      "quantity": 707,
+      "transactions": 286,
+      "average_unit_price": 761.4,
+      "average_transaction_value": 1474.58,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    }
+  ],
+  "top_10": [
+    {
+      "name": "F007",
+      "revenue": 1531816.0,
+      "quantity": 2162,
+      "transactions": 843,
+      "average_unit_price": 894.69,
+      "average_transaction_value": 1817.1,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F004",
+      "revenue": 1368178.0,
+      "quantity": 2116,
+      "transactions": 831,
+      "average_unit_price": 798.7,
+      "average_transaction_value": 1646.42,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F010",
+      "revenue": 1287041.0,
+      "quantity": 1800,
+      "transactions": 728,
+      "average_unit_price": 901.03,
+      "average_transaction_value": 1767.91,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F006",
+      "revenue": 1227579.0,
+      "quantity": 1878,
+      "transactions": 754,
+      "average_unit_price": 844.07,
+      "average_transaction_value": 1628.09,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F002",
+      "revenue": 1196203.0,
+      "quantity": 1914,
+      "transactions": 744,
+      "average_unit_price": 778.51,
+      "average_transaction_value": 1607.8,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F027",
+      "revenue": 1185164.0,
+      "quantity": 1824,
+      "transactions": 693,
+      "average_unit_price": 851.92,
+      "average_transaction_value": 1710.19,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F012",
+      "revenue": 1161178.0,
+      "quantity": 1884,
+      "transactions": 751,
+      "average_unit_price": 769.76,
+      "average_transaction_value": 1546.18,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F003",
+      "revenue": 1155616.0,
+      "quantity": 1865,
+      "transactions": 708,
+      "average_unit_price": 784.53,
+      "average_transaction_value": 1632.23,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F017",
+      "revenue": 1126391.0,
+      "quantity": 1691,
+      "transactions": 689,
+      "average_unit_price": 812.42,
+      "average_transaction_value": 1634.82,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F005",
+      "revenue": 1101117.0,
+      "quantity": 1678,
+      "transactions": 672,
+      "average_unit_price": 824.25,
+      "average_transaction_value": 1638.57,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    }
+  ],
+  "bottom_10": [
+    {
+      "name": "F076",
+      "revenue": 421730.0,
+      "quantity": 707,
+      "transactions": 286,
+      "average_unit_price": 761.4,
+      "average_transaction_value": 1474.58,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F075",
+      "revenue": 470777.0,
+      "quantity": 688,
+      "transactions": 267,
+      "average_unit_price": 890.74,
+      "average_transaction_value": 1763.21,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F063",
+      "revenue": 504338.0,
+      "quantity": 727,
+      "transactions": 299,
+      "average_unit_price": 965.13,
+      "average_transaction_value": 1686.75,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F066",
+      "revenue": 516475.0,
+      "quantity": 797,
+      "transactions": 317,
+      "average_unit_price": 849.8,
+      "average_transaction_value": 1629.26,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F070",
+      "revenue": 518037.0,
+      "quantity": 821,
+      "transactions": 325,
+      "average_unit_price": 796.98,
+      "average_transaction_value": 1593.96,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F057",
+      "revenue": 522324.0,
+      "quantity": 811,
+      "transactions": 336,
+      "average_unit_price": 790.75,
+      "average_transaction_value": 1554.54,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F059",
+      "revenue": 539590.0,
+      "quantity": 870,
+      "transactions": 347,
+      "average_unit_price": 789.21,
+      "average_transaction_value": 1555.01,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F078",
+      "revenue": 553555.0,
+      "quantity": 888,
+      "transactions": 343,
+      "average_unit_price": 808.11,
+      "average_transaction_value": 1613.86,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F073",
+      "revenue": 559381.0,
+      "quantity": 895,
+      "transactions": 349,
+      "average_unit_price": 806.88,
+      "average_transaction_value": 1602.81,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    },
+    {
+      "name": "F032",
+      "revenue": 561222.0,
+      "quantity": 965,
+      "transactions": 386,
+      "average_unit_price": 729.81,
+      "average_transaction_value": 1453.94,
+      "minimum_transaction": 120.0,
+      "maximum_transaction": 14998.0
+    }
+  ]
+}

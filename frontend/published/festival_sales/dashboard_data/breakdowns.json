@@ -1,0 +1,3690 @@
+{
+  "day_hour": [
+    {
+      "day": "2026-11-02",
+      "hour": "10",
+      "revenue": 342046.0,
+      "quantity": 502,
+      "transactions": 196
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "11",
+      "revenue": 496655.0,
+      "quantity": 749,
+      "transactions": 293
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "12",
+      "revenue": 528503.0,
+      "quantity": 912,
+      "transactions": 354
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "13",
+      "revenue": 467088.0,
+      "quantity": 615,
+      "transactions": 239
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "14",
+      "revenue": 355370.0,
+      "quantity": 519,
+      "transactions": 187
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "15",
+      "revenue": 387640.0,
+      "quantity": 658,
+      "transactions": 258
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "16",
+      "revenue": 509674.0,
+      "quantity": 759,
+      "transactions": 290
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "17",
+      "revenue": 654592.0,
+      "quantity": 1025,
+      "transactions": 405
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "18",
+      "revenue": 712254.0,
+      "quantity": 1037,
+      "transactions": 411
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "19",
+      "revenue": 579013.0,
+      "quantity": 940,
+      "transactions": 365
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "20",
+      "revenue": 432833.0,
+      "quantity": 675,
+      "transactions": 266
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "21",
+      "revenue": 251631.0,
+      "quantity": 425,
+      "transactions": 167
+    },
+    {
+      "day": "2026-11-02",
+      "hour": "22",
+      "revenue": 100052.0,
+      "quantity": 147,
+      "transactions": 61
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "10",
+      "revenue": 316021.0,
+      "quantity": 512,
+      "transactions": 192
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "11",
+      "revenue": 549183.0,
+      "quantity": 909,
+      "transactions": 340
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "12",
+      "revenue": 603043.0,
+      "quantity": 1036,
+      "transactions": 412
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "13",
+      "revenue": 562609.0,
+      "quantity": 891,
+      "transactions": 345
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "14",
+      "revenue": 334991.0,
+      "quantity": 610,
+      "transactions": 236
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "15",
+      "revenue": 474097.0,
+      "quantity": 757,
+      "transactions": 306
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "16",
+      "revenue": 566416.0,
+      "quantity": 959,
+      "transactions": 374
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "17",
+      "revenue": 788757.0,
+      "quantity": 1238,
+      "transactions": 478
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "18",
+      "revenue": 717820.0,
+      "quantity": 1211,
+      "transactions": 480
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "19",
+      "revenue": 647464.0,
+      "quantity": 1035,
+      "transactions": 414
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "20",
+      "revenue": 488199.0,
+      "quantity": 748,
+      "transactions": 300
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "21",
+      "revenue": 388799.0,
+      "quantity": 627,
+      "transactions": 243
+    },
+    {
+      "day": "2026-11-03",
+      "hour": "22",
+      "revenue": 128735.0,
+      "quantity": 239,
+      "transactions": 86
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "10",
+      "revenue": 379413.0,
+      "quantity": 604,
+      "transactions": 237
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "11",
+      "revenue": 683533.0,
+      "quantity": 918,
+      "transactions": 368
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "12",
+      "revenue": 875755.0,
+      "quantity": 1371,
+      "transactions": 514
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "13",
+      "revenue": 603296.0,
+      "quantity": 889,
+      "transactions": 366
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "14",
+      "revenue": 449874.0,
+      "quantity": 687,
+      "transactions": 285
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "15",
+      "revenue": 518736.0,
+      "quantity": 835,
+      "transactions": 329
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "16",
+      "revenue": 597982.0,
+      "quantity": 1038,
+      "transactions": 404
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "17",
+      "revenue": 923046.0,
+      "quantity": 1365,
+      "transactions": 540
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "18",
+      "revenue": 959469.0,
+      "quantity": 1460,
+      "transactions": 586
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "19",
+      "revenue": 754381.0,
+      "quantity": 1232,
+      "transactions": 497
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "20",
+      "revenue": 555217.0,
+      "quantity": 820,
+      "transactions": 333
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "21",
+      "revenue": 427309.0,
+      "quantity": 591,
+      "transactions": 246
+    },
+    {
+      "day": "2026-11-04",
+      "hour": "22",
+      "revenue": 188495.0,
+      "quantity": 218,
+      "transactions": 91
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "10",
+      "revenue": 510735.0,
+      "quantity": 784,
+      "transactions": 302
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "11",
+      "revenue": 750099.0,
+      "quantity": 1089,
+      "transactions": 433
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "12",
+      "revenue": 965495.0,
+      "quantity": 1542,
+      "transactions": 596
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "13",
+      "revenue": 781229.0,
+      "quantity": 1242,
+      "transactions": 478
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "14",
+      "revenue": 641942.0,
+      "quantity": 921,
+      "transactions": 376
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "15",
+      "revenue": 727582.0,
+      "quantity": 990,
+      "transactions": 408
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "16",
+      "revenue": 999083.0,
+      "quantity": 1401,
+      "transactions": 550
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "17",
+      "revenue": 1146899.0,
+      "quantity": 1626,
+      "transactions": 639
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "18",
+      "revenue": 1174085.0,
+      "quantity": 1815,
+      "transactions": 734
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "19",
+      "revenue": 1002924.0,
+      "quantity": 1539,
+      "transactions": 599
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "20",
+      "revenue": 754262.0,
+      "quantity": 1225,
+      "transactions": 498
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "21",
+      "revenue": 432448.0,
+      "quantity": 680,
+      "transactions": 271
+    },
+    {
+      "day": "2026-11-05",
+      "hour": "22",
+      "revenue": 213782.0,
+      "quantity": 309,
+      "transactions": 130
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "10",
+      "revenue": 702396.0,
+      "quantity": 1039,
+      "transactions": 419
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "11",
+      "revenue": 973369.0,
+      "quantity": 1563,
+      "transactions": 611
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "12",
+      "revenue": 1228763.0,
+      "quantity": 2030,
+      "transactions": 809
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "13",
+      "revenue": 1054693.0,
+      "quantity": 1597,
+      "transactions": 646
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "14",
+      "revenue": 877723.0,
+      "quantity": 1248,
+      "transactions": 489
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "15",
+      "revenue": 936369.0,
+      "quantity": 1370,
+      "transactions": 558
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "16",
+      "revenue": 1145024.0,
+      "quantity": 1820,
+      "transactions": 722
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "17",
+      "revenue": 1452461.0,
+      "quantity": 2118,
+      "transactions": 855
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "18",
+      "revenue": 1682836.0,
+      "quantity": 2359,
+      "transactions": 972
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "19",
+      "revenue": 1320581.0,
+      "quantity": 1992,
+      "transactions": 785
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "20",
+      "revenue": 1064559.0,
+      "quantity": 1635,
+      "transactions": 649
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "21",
+      "revenue": 601562.0,
+      "quantity": 996,
+      "transactions": 384
+    },
+    {
+      "day": "2026-11-06",
+      "hour": "22",
+      "revenue": 259404.0,
+      "quantity": 410,
+      "transactions": 161
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "10",
+      "revenue": 710837.0,
+      "quantity": 1122,
+      "transactions": 447
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "11",
+      "revenue": 1329327.0,
+      "quantity": 1949,
+      "transactions": 774
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "12",
+      "revenue": 1511953.0,
+      "quantity": 2348,
+      "transactions": 922
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "13",
+      "revenue": 1272167.0,
+      "quantity": 1847,
+      "transactions": 736
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "14",
+      "revenue": 907699.0,
+      "quantity": 1448,
+      "transactions": 567
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "15",
+      "revenue": 1046788.0,
+      "quantity": 1712,
+      "transactions": 677
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "16",
+      "revenue": 1436132.0,
+      "quantity": 2229,
+      "transactions": 875
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "17",
+      "revenue": 1496103.0,
+      "quantity": 2480,
+      "transactions": 977
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "18",
+      "revenue": 1892179.0,
+      "quantity": 2812,
+      "transactions": 1131
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "19",
+      "revenue": 1496718.0,
+      "quantity": 2309,
+      "transactions": 916
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "20",
+      "revenue": 1225749.0,
+      "quantity": 1920,
+      "transactions": 782
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "21",
+      "revenue": 809739.0,
+      "quantity": 1310,
+      "transactions": 505
+    },
+    {
+      "day": "2026-11-07",
+      "hour": "22",
+      "revenue": 284346.0,
+      "quantity": 413,
+      "transactions": 152
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "10",
+      "revenue": 289970.0,
+      "quantity": 431,
+      "transactions": 179
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "11",
+      "revenue": 468051.0,
+      "quantity": 772,
+      "transactions": 308
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "12",
+      "revenue": 604090.0,
+      "quantity": 998,
+      "transactions": 388
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "13",
+      "revenue": 543603.0,
+      "quantity": 787,
+      "transactions": 318
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "14",
+      "revenue": 325795.0,
+      "quantity": 530,
+      "transactions": 217
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "15",
+      "revenue": 461505.0,
+      "quantity": 731,
+      "transactions": 301
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "16",
+      "revenue": 574141.0,
+      "quantity": 894,
+      "transactions": 351
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "17",
+      "revenue": 663353.0,
+      "quantity": 1112,
+      "transactions": 428
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "18",
+      "revenue": 864830.0,
+      "quantity": 1164,
+      "transactions": 453
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "19",
+      "revenue": 674959.0,
+      "quantity": 1061,
+      "transactions": 415
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "20",
+      "revenue": 630961.0,
+      "quantity": 914,
+      "transactions": 355
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "21",
+      "revenue": 299634.0,
+      "quantity": 471,
+      "transactions": 185
+    },
+    {
+      "day": "2026-11-08",
+      "hour": "22",
+      "revenue": 146604.0,
+      "quantity": 173,
+      "transactions": 73
+    }
+  ],
+  "day_category": [
+    {
+      "day": "2026-11-02",
+      "category": "Festive Wear",
+      "revenue": 1689386.0,
+      "quantity": 814,
+      "transactions": 452
+    },
+    {
+      "day": "2026-11-02",
+      "category": "Gifts",
+      "revenue": 1177338.0,
+      "quantity": 662,
+      "transactions": 251
+    },
+    {
+      "day": "2026-11-02",
+      "category": "Jewellery",
+      "revenue": 981297.0,
+      "quantity": 860,
+      "transactions": 402
+    },
+    {
+      "day": "2026-11-02",
+      "category": "Lights & Decor",
+      "revenue": 713121.0,
+      "quantity": 3661,
+      "transactions": 1238
+    },
+    {
+      "day": "2026-11-02",
+      "category": "Sweets & Snacks",
+      "revenue": 1256209.0,
+      "quantity": 2966,
+      "transactions": 1149
+    },
+    {
+      "day": "2026-11-03",
+      "category": "Festive Wear",
+      "revenue": 1771947.0,
+      "quantity": 953,
+      "transactions": 533
+    },
+    {
+      "day": "2026-11-03",
+      "category": "Gifts",
+      "revenue": 1335801.0,
+      "quantity": 699,
+      "transactions": 275
+    },
+    {
+      "day": "2026-11-03",
+      "category": "Jewellery",
+      "revenue": 959590.0,
+      "quantity": 864,
+      "transactions": 406
+    },
+    {
+      "day": "2026-11-03",
+      "category": "Lights & Decor",
+      "revenue": 894238.0,
+      "quantity": 4532,
+      "transactions": 1548
+    },
+    {
+      "day": "2026-11-03",
+      "category": "Sweets & Snacks",
+      "revenue": 1604558.0,
+      "quantity": 3724,
+      "transactions": 1444
+    },
+    {
+      "day": "2026-11-04",
+      "category": "Festive Wear",
+      "revenue": 2179756.0,
+      "quantity": 1044,
+      "transactions": 571
+    },
+    {
+      "day": "2026-11-04",
+      "category": "Gifts",
+      "revenue": 1735079.0,
+      "quantity": 921,
+      "transactions": 357
+    },
+    {
+      "day": "2026-11-04",
+      "category": "Jewellery",
+      "revenue": 1334280.0,
+      "quantity": 1165,
+      "transactions": 556
+    },
+    {
+      "day": "2026-11-04",
+      "category": "Lights & Decor",
+      "revenue": 988128.0,
+      "quantity": 4945,
+      "transactions": 1727
+    },
+    {
+      "day": "2026-11-04",
+      "category": "Sweets & Snacks",
+      "revenue": 1679263.0,
+      "quantity": 3953,
+      "transactions": 1585
+    },
+    {
+      "day": "2026-11-05",
+      "category": "Festive Wear",
+      "revenue": 2873483.0,
+      "quantity": 1417,
+      "transactions": 764
+    },
+    {
+      "day": "2026-11-05",
+      "category": "Gifts",
+      "revenue": 2226787.0,
+      "quantity": 1213,
+      "transactions": 467
+    },
+    {
+      "day": "2026-11-05",
+      "category": "Jewellery",
+      "revenue": 1615700.0,
+      "quantity": 1364,
+      "transactions": 656
+    },
+    {
+      "day": "2026-11-05",
+      "category": "Lights & Decor",
+      "revenue": 1244127.0,
+      "quantity": 6301,
+      "transactions": 2185
+    },
+    {
+      "day": "2026-11-05",
+      "category": "Sweets & Snacks",
+      "revenue": 2140468.0,
+      "quantity": 4868,
+      "transactions": 1942
+    },
+    {
+      "day": "2026-11-06",
+      "category": "Festive Wear",
+      "revenue": 3630434.0,
+      "quantity": 1766,
+      "transactions": 979
+    },
+    {
+      "day": "2026-11-06",
+      "category": "Gifts",
+      "revenue": 2922437.0,
+      "quantity": 1563,
+      "transactions": 613
+    },
+    {
+      "day": "2026-11-06",
+      "category": "Jewellery",
+      "revenue": 2048611.0,
+      "quantity": 1771,
+      "transactions": 860
+    },
+    {
+      "day": "2026-11-06",
+      "category": "Lights & Decor",
+      "revenue": 1642474.0,
+      "quantity": 8170,
+      "transactions": 2899
+    },
+    {
+      "day": "2026-11-06",
+      "category": "Sweets & Snacks",
+      "revenue": 3055784.0,
+      "quantity": 6907,
+      "transactions": 2709
+    },
+    {
+      "day": "2026-11-07",
+      "category": "Festive Wear",
+      "revenue": 4421875.0,
+      "quantity": 2225,
+      "transactions": 1220
+    },
+    {
+      "day": "2026-11-07",
+      "category": "Gifts",
+      "revenue": 3156750.0,
+      "quantity": 1750,
+      "transactions": 663
+    },
+    {
+      "day": "2026-11-07",
+      "category": "Jewellery",
+      "revenue": 2399207.0,
+      "quantity": 2090,
+      "transactions": 1013
+    },
+    {
+      "day": "2026-11-07",
+      "category": "Lights & Decor",
+      "revenue": 2008233.0,
+      "quantity": 9978,
+      "transactions": 3438
+    },
+    {
+      "day": "2026-11-07",
+      "category": "Sweets & Snacks",
+      "revenue": 3433672.0,
+      "quantity": 7856,
+      "transactions": 3127
+    },
+    {
+      "day": "2026-11-08",
+      "category": "Festive Wear",
+      "revenue": 1872512.0,
+      "quantity": 888,
+      "transactions": 501
+    },
+    {
+      "day": "2026-11-08",
+      "category": "Gifts",
+      "revenue": 1450247.0,
+      "quantity": 753,
+      "transactions": 289
+    },
+    {
+      "day": "2026-11-08",
+      "category": "Jewellery",
+      "revenue": 937250.0,
+      "quantity": 810,
+      "transactions": 393
+    },
+    {
+      "day": "2026-11-08",
+      "category": "Lights & Decor",
+      "revenue": 836161.0,
+      "quantity": 4198,
+      "transactions": 1450
+    },
+    {
+      "day": "2026-11-08",
+      "category": "Sweets & Snacks",
+      "revenue": 1451326.0,
+      "quantity": 3389,
+      "transactions": 1338
+    }
+  ],
+  "store_category": [
+    {
+      "store": "F001",
+      "category": "Festive Wear",
+      "revenue": 251571.0,
+      "quantity": 129,
+      "transactions": 75
+    },
+    {
+      "store": "F001",
+      "category": "Gifts",
+      "revenue": 184910.0,
+      "quantity": 90,
+      "transactions": 38
+    },
+    {
+      "store": "F001",
+      "category": "Jewellery",
+      "revenue": 150561.0,
+      "quantity": 137,
+      "transactions": 66
+    },
+    {
+      "store": "F001",
+      "category": "Lights & Decor",
+      "revenue": 107831.0,
+      "quantity": 537,
+      "transactions": 189
+    },
+    {
+      "store": "F001",
+      "category": "Sweets & Snacks",
+      "revenue": 209488.0,
+      "quantity": 494,
+      "transactions": 194
+    },
+    {
+      "store": "F002",
+      "category": "Festive Wear",
+      "revenue": 321238.0,
+      "quantity": 162,
+      "transactions": 90
+    },
+    {
+      "store": "F002",
+      "category": "Gifts",
+      "revenue": 263340.0,
+      "quantity": 160,
+      "transactions": 53
+    },
+    {
+      "store": "F002",
+      "category": "Jewellery",
+      "revenue": 181093.0,
+      "quantity": 162,
+      "transactions": 81
+    },
+    {
+      "store": "F002",
+      "category": "Lights & Decor",
+      "revenue": 152224.0,
+      "quantity": 795,
+      "transactions": 277
+    },
+    {
+      "store": "F002",
+      "category": "Sweets & Snacks",
+      "revenue": 278308.0,
+      "quantity": 635,
+      "transactions": 243
+    },
+    {
+      "store": "F003",
+      "category": "Festive Wear",
+      "revenue": 360634.0,
+      "quantity": 166,
+      "transactions": 89
+    },
+    {
+      "store": "F003",
+      "category": "Gifts",
+      "revenue": 232864.0,
+      "quantity": 136,
+      "transactions": 47
+    },
+    {
+      "store": "F003",
+      "category": "Jewellery",
+      "revenue": 171553.0,
+      "quantity": 157,
+      "transactions": 68
+    },
+    {
+      "store": "F003",
+      "category": "Lights & Decor",
+      "revenue": 172349.0,
+      "quantity": 862,
+      "transactions": 294
+    },
+    {
+      "store": "F003",
+      "category": "Sweets & Snacks",
+      "revenue": 218216.0,
+      "quantity": 544,
+      "transactions": 210
+    },
+    {
+      "store": "F004",
+      "category": "Festive Wear",
+      "revenue": 368719.0,
+      "quantity": 181,
+      "transactions": 100
+    },
+    {
+      "store": "F004",
+      "category": "Gifts",
+      "revenue": 306813.0,
+      "quantity": 187,
+      "transactions": 67
+    },
+    {
+      "store": "F004",
+      "category": "Jewellery",
+      "revenue": 176345.0,
+      "quantity": 163,
+      "transactions": 78
+    },
+    {
+      "store": "F004",
+      "category": "Lights & Decor",
+      "revenue": 172035.0,
+      "quantity": 839,
+      "transactions": 294
+    },
+    {
+      "store": "F004",
+      "category": "Sweets & Snacks",
+      "revenue": 344266.0,
+      "quantity": 746,
+      "transactions": 292
+    },
+    {
+      "store": "F005",
+      "category": "Festive Wear",
+      "revenue": 268167.0,
+      "quantity": 133,
+      "transactions": 75
+    },
+    {
+      "store": "F005",
+      "category": "Gifts",
+      "revenue": 256372.0,
+      "quantity": 128,
+      "transactions": 50
+    },
+    {
+      "store": "F005",
+      "category": "Jewellery",
+      "revenue": 188456.0,
+      "quantity": 168,
+      "transactions": 82
+    },
+    {
+      "store": "F005",
+      "category": "Lights & Decor",
+      "revenue": 144530.0,
+      "quantity": 686,
+      "transactions": 236
+    },
+    {
+      "store": "F005",
+      "category": "Sweets & Snacks",
+      "revenue": 243592.0,
+      "quantity": 563,
+      "transactions": 229
+    },
+    {
+      "store": "F006",
+      "category": "Festive Wear",
+      "revenue": 385230.0,
+      "quantity": 170,
+      "transactions": 100
+    },
+    {
+      "store": "F006",
+      "category": "Gifts",
+      "revenue": 221375.0,
+      "quantity": 125,
+      "transactions": 48
+    },
+    {
+      "store": "F006",
+      "category": "Jewellery",
+      "revenue": 187717.0,
+      "quantity": 150,
+      "transactions": 74
+    },
+    {
+      "store": "F006",
+      "category": "Lights & Decor",
+      "revenue": 157361.0,
+      "quantity": 807,
+      "transactions": 285
+    },
+    {
+      "store": "F006",
+      "category": "Sweets & Snacks",
+      "revenue": 275896.0,
+      "quantity": 626,
+      "transactions": 247
+    },
+    {
+      "store": "F007",
+      "category": "Festive Wear",
+      "revenue": 371806.0,
+      "quantity": 194,
+      "transactions": 113
+    },
+    {
+      "store": "F007",
+      "category": "Gifts",
+      "revenue": 420769.0,
+      "quantity": 231,
+      "transactions": 80
+    },
+    {
+      "store": "F007",
+      "category": "Jewellery",
+      "revenue": 268306.0,
+      "quantity": 216,
+      "transactions": 94
+    },
+    {
+      "store": "F007",
+      "category": "Lights & Decor",
+      "revenue": 172113.0,
+      "quantity": 856,
+      "transactions": 294
+    },
+    {
+      "store": "F007",
+      "category": "Sweets & Snacks",
+      "revenue": 298822.0,
+      "quantity": 665,
+      "transactions": 262
+    },
+    {
+      "store": "F008",
+      "category": "Festive Wear",
+      "revenue": 288864.0,
+      "quantity": 136,
+      "transactions": 79
+    },
+    {
+      "store": "F008",
+      "category": "Gifts",
+      "revenue": 181898.0,
+      "quantity": 102,
+      "transactions": 39
+    },
+    {
+      "store": "F008",
+      "category": "Jewellery",
+      "revenue": 137627.0,
+      "quantity": 134,
+      "transactions": 64
+    },
+    {
+      "store": "F008",
+      "category": "Lights & Decor",
+      "revenue": 135451.0,
+      "quantity": 664,
+      "transactions": 229
+    },
+    {
+      "store": "F008",
+      "category": "Sweets & Snacks",
+      "revenue": 246368.0,
+      "quantity": 532,
+      "transactions": 218
+    },
+    {
+      "store": "F009",
+      "category": "Festive Wear",
+      "revenue": 248383.0,
+      "quantity": 117,
+      "transactions": 68
+    },
+    {
+      "store": "F009",
+      "category": "Gifts",
+      "revenue": 215385.0,
+      "quantity": 115,
+      "transactions": 49
+    },
+    {
+      "store": "F009",
+      "category": "Jewellery",
+      "revenue": 145472.0,
+      "quantity": 116,
+      "transactions": 56
+    },
+    {
+      "store": "F009",
+      "category": "Lights & Decor",
+      "revenue": 127937.0,
+      "quantity": 643,
+      "transactions": 219
+    },
+    {
+      "store": "F009",
+      "category": "Sweets & Snacks",
+      "revenue": 221897.0,
+      "quantity": 577,
+      "transactions": 222
+    },
+    {
+      "store": "F010",
+      "category": "Festive Wear",
+      "revenue": 337111.0,
+      "quantity": 189,
+      "transactions": 104
+    },
+    {
+      "store": "F010",
+      "category": "Gifts",
+      "revenue": 352318.0,
+      "quantity": 182,
+      "transactions": 69
+    },
+    {
+      "store": "F010",
+      "category": "Jewellery",
+      "revenue": 223020.0,
+      "quantity": 187,
+      "transactions": 92
+    },
+    {
+      "store": "F010",
+      "category": "Lights & Decor",
+      "revenue": 132897.0,
+      "quantity": 678,
+      "transactions": 228
+    },
+    {
+      "store": "F010",
+      "category": "Sweets & Snacks",
+      "revenue": 241695.0,
+      "quantity": 564,
+      "transactions": 235
+    },
+    {
+      "store": "F011",
+      "category": "Festive Wear",
+      "revenue": 237676.0,
+      "quantity": 124,
+      "transactions": 66
+    },
+    {
+      "store": "F011",
+      "category": "Gifts",
+      "revenue": 131942.0,
+      "quantity": 58,
+      "transactions": 29
+    },
+    {
+      "store": "F011",
+      "category": "Jewellery",
+      "revenue": 106342.0,
+      "quantity": 95,
+      "transactions": 43
+    },
+    {
+      "store": "F011",
+      "category": "Lights & Decor",
+      "revenue": 97214.0,
+      "quantity": 477,
+      "transactions": 161
+    },
+    {
+      "store": "F011",
+      "category": "Sweets & Snacks",
+      "revenue": 182070.0,
+      "quantity": 402,
+      "transactions": 159
+    },
+    {
+      "store": "F012",
+      "category": "Festive Wear",
+      "revenue": 312139.0,
+      "quantity": 161,
+      "transactions": 89
+    },
+    {
+      "store": "F012",
+      "category": "Gifts",
+      "revenue": 255356.0,
+      "quantity": 144,
+      "transactions": 57
+    },
+    {
+      "store": "F012",
+      "category": "Jewellery",
+      "revenue": 151857.0,
+      "quantity": 135,
+      "transactions": 71
+    },
+    {
+      "store": "F012",
+      "category": "Lights & Decor",
+      "revenue": 156278.0,
+      "quantity": 750,
+      "transactions": 278
+    },
+    {
+      "store": "F012",
+      "category": "Sweets & Snacks",
+      "revenue": 285548.0,
+      "quantity": 694,
+      "transactions": 256
+    },
+    {
+      "store": "F013",
+      "category": "Festive Wear",
+      "revenue": 241581.0,
+      "quantity": 119,
+      "transactions": 60
+    },
+    {
+      "store": "F013",
+      "category": "Gifts",
+      "revenue": 165415.0,
+      "quantity": 85,
+      "transactions": 31
+    },
+    {
+      "store": "F013",
+      "category": "Jewellery",
+      "revenue": 133285.0,
+      "quantity": 117,
+      "transactions": 49
+    },
+    {
+      "store": "F013",
+      "category": "Lights & Decor",
+      "revenue": 102829.0,
+      "quantity": 525,
+      "transactions": 191
+    },
+    {
+      "store": "F013",
+      "category": "Sweets & Snacks",
+      "revenue": 181116.0,
+      "quantity": 411,
+      "transactions": 165
+    },
+    {
+      "store": "F014",
+      "category": "Festive Wear",
+      "revenue": 253468.0,
+      "quantity": 132,
+      "transactions": 70
+    },
+    {
+      "store": "F014",
+      "category": "Gifts",
+      "revenue": 218382.0,
+      "quantity": 118,
+      "transactions": 47
+    },
+    {
+      "store": "F014",
+      "category": "Jewellery",
+      "revenue": 185062.0,
+      "quantity": 170,
+      "transactions": 73
+    },
+    {
+      "store": "F014",
+      "category": "Lights & Decor",
+      "revenue": 123299.0,
+      "quantity": 634,
+      "transactions": 217
+    },
+    {
+      "store": "F014",
+      "category": "Sweets & Snacks",
+      "revenue": 215220.0,
+      "quantity": 528,
+      "transactions": 202
+    },
+    {
+      "store": "F015",
+      "category": "Festive Wear",
+      "revenue": 198906.0,
+      "quantity": 94,
+      "transactions": 53
+    },
+    {
+      "store": "F015",
+      "category": "Gifts",
+      "revenue": 158424.0,
+      "quantity": 76,
+      "transactions": 30
+    },
+    {
+      "store": "F015",
+      "category": "Jewellery",
+      "revenue": 149968.0,
+      "quantity": 136,
+      "transactions": 66
+    },
+    {
+      "store": "F015",
+      "category": "Lights & Decor",
+      "revenue": 97438.0,
+      "quantity": 493,
+      "transactions": 168
+    },
+    {
+      "store": "F015",
+      "category": "Sweets & Snacks",
+      "revenue": 167614.0,
+      "quantity": 413,
+      "transactions": 152
+    },
+    {
+      "store": "F016",
+      "category": "Festive Wear",
+      "revenue": 144799.0,
+      "quantity": 101,
+      "transactions": 56
+    },
+    {
+      "store": "F016",
+      "category": "Gifts",
+      "revenue": 154911.0,
+      "quantity": 89,
+      "transactions": 34
+    },
+    {
+      "store": "F016",
+      "category": "Jewellery",
+      "revenue": 138633.0,
+      "quantity": 115,
+      "transactions": 53
+    },
+    {
+      "store": "F016",
+      "category": "Lights & Decor",
+      "revenue": 111895.0,
+      "quantity": 600,
+      "transactions": 210
+    },
+    {
+      "store": "F016",
+      "category": "Sweets & Snacks",
+      "revenue": 178437.0,
+      "quantity": 417,
+      "transactions": 163
+    },
+    {
+      "store": "F017",
+      "category": "Festive Wear",
+      "revenue": 359505.0,
+      "quantity": 195,
+      "transactions": 105
+    },
+    {
+      "store": "F017",
+      "category": "Gifts",
+      "revenue": 172402.0,
+      "quantity": 98,
+      "transactions": 35
+    },
+    {
+      "store": "F017",
+      "category": "Jewellery",
+      "revenue": 181924.0,
+      "quantity": 144,
+      "transactions": 73
+    },
+    {
+      "store": "F017",
+      "category": "Lights & Decor",
+      "revenue": 136561.0,
+      "quantity": 650,
+      "transactions": 235
+    },
+    {
+      "store": "F017",
+      "category": "Sweets & Snacks",
+      "revenue": 275999.0,
+      "quantity": 604,
+      "transactions": 241
+    },
+    {
+      "store": "F018",
+      "category": "Festive Wear",
+      "revenue": 287769.0,
+      "quantity": 131,
+      "transactions": 71
+    },
+    {
+      "store": "F018",
+      "category": "Gifts",
+      "revenue": 233384.0,
+      "quantity": 116,
+      "transactions": 46
+    },
+    {
+      "store": "F018",
+      "category": "Jewellery",
+      "revenue": 155658.0,
+      "quantity": 144,
+      "transactions": 70
+    },
+    {
+      "store": "F018",
+      "category": "Lights & Decor",
+      "revenue": 130030.0,
+      "quantity": 626,
+      "transactions": 226
+    },
+    {
+      "store": "F018",
+      "category": "Sweets & Snacks",
+      "revenue": 196343.0,
+      "quantity": 493,
+      "transactions": 198
+    },
+    {
+      "store": "F019",
+      "category": "Festive Wear",
+      "revenue": 350361.0,
+      "quantity": 139,
+      "transactions": 74
+    },
+    {
+      "store": "F019",
+      "category": "Gifts",
+      "revenue": 269857.0,
+      "quantity": 143,
+      "transactions": 55
+    },
+    {
+      "store": "F019",
+      "category": "Jewellery",
+      "revenue": 138180.0,
+      "quantity": 121,
+      "transactions": 56
+    },
+    {
+      "store": "F019",
+      "category": "Lights & Decor",
+      "revenue": 106572.0,
+      "quantity": 528,
+      "transactions": 189
+    },
+    {
+      "store": "F019",
+      "category": "Sweets & Snacks",
+      "revenue": 198217.0,
+      "quantity": 485,
+      "transactions": 188
+    },
+    {
+      "store": "F020",
+      "category": "Festive Wear",
+      "revenue": 286074.0,
+      "quantity": 126,
+      "transactions": 75
+    },
+    {
+      "store": "F020",
+      "category": "Gifts",
+      "revenue": 237893.0,
+      "quantity": 107,
+      "transactions": 49
+    },
+    {
+      "store": "F020",
+      "category": "Jewellery",
+      "revenue": 176763.0,
+      "quantity": 165,
+      "transactions": 77
+    },
+    {
+      "store": "F020",
+      "category": "Lights & Decor",
+      "revenue": 126201.0,
+      "quantity": 646,
+      "transactions": 220
+    },
+    {
+      "store": "F020",
+      "category": "Sweets & Snacks",
+      "revenue": 202937.0,
+      "quantity": 508,
+      "transactions": 192
+    },
+    {
+      "store": "F021",
+      "category": "Festive Wear",
+      "revenue": 278470.0,
+      "quantity": 130,
+      "transactions": 67
+    },
+    {
+      "store": "F021",
+      "category": "Gifts",
+      "revenue": 205386.0,
+      "quantity": 114,
+      "transactions": 44
+    },
+    {
+      "store": "F021",
+      "category": "Jewellery",
+      "revenue": 163673.0,
+      "quantity": 142,
+      "transactions": 64
+    },
+    {
+      "store": "F021",
+      "category": "Lights & Decor",
+      "revenue": 109558.0,
+      "quantity": 548,
+      "transactions": 199
+    },
+    {
+      "store": "F021",
+      "category": "Sweets & Snacks",
+      "revenue": 212112.0,
+      "quantity": 459,
+      "transactions": 185
+    },
+    {
+      "store": "F022",
+      "category": "Festive Wear",
+      "revenue": 176393.0,
+      "quantity": 107,
+      "transactions": 59
+    },
+    {
+      "store": "F022",
+      "category": "Gifts",
+      "revenue": 207878.0,
+      "quantity": 122,
+      "transactions": 40
+    },
+    {
+      "store": "F022",
+      "category": "Jewellery",
+      "revenue": 138070.0,
+      "quantity": 125,
+      "transactions": 57
+    },
+    {
+      "store": "F022",
+      "category": "Lights & Decor",
+      "revenue": 106218.0,
+      "quantity": 515,
+      "transactions": 174
+    },
+    {
+      "store": "F022",
+      "category": "Sweets & Snacks",
+      "revenue": 178479.0,
+      "quantity": 423,
+      "transactions": 170
+    },
+    {
+      "store": "F023",
+      "category": "Festive Wear",
+      "revenue": 205985.0,
+      "quantity": 115,
+      "transactions": 63
+    },
+    {
+      "store": "F023",
+      "category": "Gifts",
+      "revenue": 209885.0,
+      "quantity": 115,
+      "transactions": 45
+    },
+    {
+      "store": "F023",
+      "category": "Jewellery",
+      "revenue": 122847.0,
+      "quantity": 110,
+      "transactions": 51
+    },
+    {
+      "store": "F023",
+      "category": "Lights & Decor",
+      "revenue": 110084.0,
+      "quantity": 560,
+      "transactions": 185
+    },
+    {
+      "store": "F023",
+      "category": "Sweets & Snacks",
+      "revenue": 195759.0,
+      "quantity": 423,
+      "transactions": 172
+    },
+    {
+      "store": "F024",
+      "category": "Festive Wear",
+      "revenue": 340024.0,
+      "quantity": 176,
+      "transactions": 99
+    },
+    {
+      "store": "F024",
+      "category": "Gifts",
+      "revenue": 175401.0,
+      "quantity": 99,
+      "transactions": 38
+    },
+    {
+      "store": "F024",
+      "category": "Jewellery",
+      "revenue": 122366.0,
+      "quantity": 124,
+      "transactions": 59
+    },
+    {
+      "store": "F024",
+      "category": "Lights & Decor",
+      "revenue": 119865.0,
+      "quantity": 584,
+      "transactions": 200
+    },
+    {
+      "store": "F024",
+      "category": "Sweets & Snacks",
+      "revenue": 246343.0,
+      "quantity": 536,
+      "transactions": 204
+    },
+    {
+      "store": "F025",
+      "category": "Festive Wear",
+      "revenue": 267157.0,
+      "quantity": 143,
+      "transactions": 71
+    },
+    {
+      "store": "F025",
+      "category": "Gifts",
+      "revenue": 216386.0,
+      "quantity": 114,
+      "transactions": 44
+    },
+    {
+      "store": "F025",
+      "category": "Jewellery",
+      "revenue": 136806.0,
+      "quantity": 112,
+      "transactions": 50
+    },
+    {
+      "store": "F025",
+      "category": "Lights & Decor",
+      "revenue": 111806.0,
+      "quantity": 545,
+      "transactions": 194
+    },
+    {
+      "store": "F025",
+      "category": "Sweets & Snacks",
+      "revenue": 184360.0,
+      "quantity": 410,
+      "transactions": 158
+    },
+    {
+      "store": "F026",
+      "category": "Festive Wear",
+      "revenue": 326254.0,
+      "quantity": 146,
+      "transactions": 80
+    },
+    {
+      "store": "F026",
+      "category": "Gifts",
+      "revenue": 163426.0,
+      "quantity": 74,
+      "transactions": 34
+    },
+    {
+      "store": "F026",
+      "category": "Jewellery",
+      "revenue": 117026.0,
+      "quantity": 112,
+      "transactions": 56
+    },
+    {
+      "store": "F026",
+      "category": "Lights & Decor",
+      "revenue": 140092.0,
+      "quantity": 697,
+      "transactions": 232
+    },
+    {
+      "store": "F026",
+      "category": "Sweets & Snacks",
+      "revenue": 201432.0,
+      "quantity": 465,
+      "transactions": 194
+    },
+    {
+      "store": "F027",
+      "category": "Festive Wear",
+      "revenue": 363222.0,
+      "quantity": 178,
+      "transactions": 94
+    },
+    {
+      "store": "F027",
+      "category": "Gifts",
+      "revenue": 282857.0,
+      "quantity": 143,
+      "transactions": 57
+    },
+    {
+      "store": "F027",
+      "category": "Jewellery",
+      "revenue": 133775.0,
+      "quantity": 120,
+      "transactions": 57
+    },
+    {
+      "store": "F027",
+      "category": "Lights & Decor",
+      "revenue": 146178.0,
+      "quantity": 754,
+      "transactions": 256
+    },
+    {
+      "store": "F027",
+      "category": "Sweets & Snacks",
+      "revenue": 259132.0,
+      "quantity": 629,
+      "transactions": 229
+    },
+    {
+      "store": "F028",
+      "category": "Festive Wear",
+      "revenue": 236264.0,
+      "quantity": 136,
+      "transactions": 75
+    },
+    {
+      "store": "F028",
+      "category": "Gifts",
+      "revenue": 212882.0,
+      "quantity": 118,
+      "transactions": 43
+    },
+    {
+      "store": "F028",
+      "category": "Jewellery",
+      "revenue": 130378.0,
+      "quantity": 117,
+      "transactions": 57
+    },
+    {
+      "store": "F028",
+      "category": "Lights & Decor",
+      "revenue": 109239.0,
+      "quantity": 579,
+      "transactions": 202
+    },
+    {
+      "store": "F028",
+      "category": "Sweets & Snacks",
+      "revenue": 223251.0,
+      "quantity": 498,
+      "transactions": 192
+    },
+    {
+      "store": "F029",
+      "category": "Festive Wear",
+      "revenue": 190082.0,
+      "quantity": 118,
+      "transactions": 62
+    },
+    {
+      "store": "F029",
+      "category": "Gifts",
+      "revenue": 170909.0,
+      "quantity": 91,
+      "transactions": 37
+    },
+    {
+      "store": "F029",
+      "category": "Jewellery",
+      "revenue": 206069.0,
+      "quantity": 174,
+      "transactions": 80
+    },
+    {
+      "store": "F029",
+      "category": "Lights & Decor",
+      "revenue": 139935.0,
+      "quantity": 722,
+      "transactions": 234
+    },
+    {
+      "store": "F029",
+      "category": "Sweets & Snacks",
+      "revenue": 213163.0,
+      "quantity": 494,
+      "transactions": 200
+    },
+    {
+      "store": "F030",
+      "category": "Festive Wear",
+      "revenue": 252569.0,
+      "quantity": 131,
+      "transactions": 76
+    },
+    {
+      "store": "F030",
+      "category": "Gifts",
+      "revenue": 188903.0,
+      "quantity": 97,
+      "transactions": 40
+    },
+    {
+      "store": "F030",
+      "category": "Jewellery",
+      "revenue": 142173.0,
+      "quantity": 130,
+      "transactions": 59
+    },
+    {
+      "store": "F030",
+      "category": "Lights & Decor",
+      "revenue": 138736.0,
+      "quantity": 671,
+      "transactions": 217
+    },
+    {
+      "store": "F030",
+      "category": "Sweets & Snacks",
+      "revenue": 247251.0,
+      "quantity": 537,
+      "transactions": 209
+    },
+    {
+      "store": "F031",
+      "category": "Festive Wear",
+      "revenue": 185504.0,
+      "quantity": 96,
+      "transactions": 53
+    },
+    {
+      "store": "F031",
+      "category": "Gifts",
+      "revenue": 163912.0,
+      "quantity": 88,
+      "transactions": 37
+    },
+    {
+      "store": "F031",
+      "category": "Jewellery",
+      "revenue": 133841.0,
+      "quantity": 109,
+      "transactions": 56
+    },
+    {
+      "store": "F031",
+      "category": "Lights & Decor",
+      "revenue": 76656.0,
+      "quantity": 397,
+      "transactions": 143
+    },
+    {
+      "store": "F031",
+      "category": "Sweets & Snacks",
+      "revenue": 153094.0,
+      "quantity": 362,
+      "transactions": 139
+    },
+    {
+      "store": "F032",
+      "category": "Festive Wear",
+      "revenue": 152231.0,
+      "quantity": 69,
+      "transactions": 39
+    },
+    {
+      "store": "F032",
+      "category": "Gifts",
+      "revenue": 82954.0,
+      "quantity": 46,
+      "transactions": 19
+    },
+    {
+      "store": "F032",
+      "category": "Jewellery",
+      "revenue": 98502.0,
+      "quantity": 94,
+      "transactions": 48
+    },
+    {
+      "store": "F032",
+      "category": "Lights & Decor",
+      "revenue": 91306.0,
+      "quantity": 440,
+      "transactions": 152
+    },
+    {
+      "store": "F032",
+      "category": "Sweets & Snacks",
+      "revenue": 136229.0,
+      "quantity": 316,
+      "transactions": 128
+    },
+    {
+      "store": "F033",
+      "category": "Festive Wear",
+      "revenue": 316369.0,
+      "quantity": 131,
+      "transactions": 75
+    },
+    {
+      "store": "F033",
+      "category": "Gifts",
+      "revenue": 179407.0,
+      "quantity": 93,
+      "transactions": 39
+    },
+    {
+      "store": "F033",
+      "category": "Jewellery",
+      "revenue": 159228.0,
+      "quantity": 127,
+      "transactions": 63
+    },
+    {
+      "store": "F033",
+      "category": "Lights & Decor",
+      "revenue": 109217.0,
+      "quantity": 557,
+      "transactions": 184
+    },
+    {
+      "store": "F033",
+      "category": "Sweets & Snacks",
+      "revenue": 186451.0,
+      "quantity": 404,
+      "transactions": 166
+    },
+    {
+      "store": "F034",
+      "category": "Festive Wear",
+      "revenue": 278185.0,
+      "quantity": 115,
+      "transactions": 67
+    },
+    {
+      "store": "F034",
+      "category": "Gifts",
+      "revenue": 183406.0,
+      "quantity": 94,
+      "transactions": 44
+    },
+    {
+      "store": "F034",
+      "category": "Jewellery",
+      "revenue": 143785.0,
+      "quantity": 120,
+      "transactions": 54
+    },
+    {
+      "store": "F034",
+      "category": "Lights & Decor",
+      "revenue": 114594.0,
+      "quantity": 584,
+      "transactions": 201
+    },
+    {
+      "store": "F034",
+      "category": "Sweets & Snacks",
+      "revenue": 217122.0,
+      "quantity": 513,
+      "transactions": 200
+    },
+    {
+      "store": "F035",
+      "category": "Festive Wear",
+      "revenue": 330050.0,
+      "quantity": 150,
+      "transactions": 77
+    },
+    {
+      "store": "F035",
+      "category": "Gifts",
+      "revenue": 235360.0,
+      "quantity": 140,
+      "transactions": 48
+    },
+    {
+      "store": "F035",
+      "category": "Jewellery",
+      "revenue": 173901.0,
+      "quantity": 160,
+      "transactions": 77
+    },
+    {
+      "store": "F035",
+      "category": "Lights & Decor",
+      "revenue": 128563.0,
+      "quantity": 706,
+      "transactions": 238
+    },
+    {
+      "store": "F035",
+      "category": "Sweets & Snacks",
+      "revenue": 216220.0,
+      "quantity": 497,
+      "transactions": 195
+    },
+    {
+      "store": "F036",
+      "category": "Festive Wear",
+      "revenue": 235005.0,
+      "quantity": 95,
+      "transactions": 52
+    },
+    {
+      "store": "F036",
+      "category": "Gifts",
+      "revenue": 129434.0,
+      "quantity": 66,
+      "transactions": 26
+    },
+    {
+      "store": "F036",
+      "category": "Jewellery",
+      "revenue": 169665.0,
+      "quantity": 146,
+      "transactions": 65
+    },
+    {
+      "store": "F036",
+      "category": "Lights & Decor",
+      "revenue": 99875.0,
+      "quantity": 520,
+      "transactions": 183
+    },
+    {
+      "store": "F036",
+      "category": "Sweets & Snacks",
+      "revenue": 162365.0,
+      "quantity": 364,
+      "transactions": 149
+    },
+    {
+      "store": "F037",
+      "category": "Festive Wear",
+      "revenue": 246363.0,
+      "quantity": 137,
+      "transactions": 78
+    },
+    {
+      "store": "F037",
+      "category": "Gifts",
+      "revenue": 199893.0,
+      "quantity": 107,
+      "transactions": 38
+    },
+    {
+      "store": "F037",
+      "category": "Jewellery",
+      "revenue": 199015.0,
+      "quantity": 162,
+      "transactions": 78
+    },
+    {
+      "store": "F037",
+      "category": "Lights & Decor",
+      "revenue": 125261.0,
+      "quantity": 627,
+      "transactions": 226
+    },
+    {
+      "store": "F037",
+      "category": "Sweets & Snacks",
+      "revenue": 210964.0,
+      "quantity": 524,
+      "transactions": 205
+    },
+    {
+      "store": "F038",
+      "category": "Festive Wear",
+      "revenue": 225878.0,
+      "quantity": 122,
+      "transactions": 68
+    },
+    {
+      "store": "F038",
+      "category": "Gifts",
+      "revenue": 142429.0,
+      "quantity": 71,
+      "transactions": 30
+    },
+    {
+      "store": "F038",
+      "category": "Jewellery",
+      "revenue": 144727.0,
+      "quantity": 129,
+      "transactions": 60
+    },
+    {
+      "store": "F038",
+      "category": "Lights & Decor",
+      "revenue": 107134.0,
+      "quantity": 538,
+      "transactions": 182
+    },
+    {
+      "store": "F038",
+      "category": "Sweets & Snacks",
+      "revenue": 190719.0,
+      "quantity": 408,
+      "transactions": 161
+    },
+    {
+      "store": "F039",
+      "category": "Festive Wear",
+      "revenue": 193106.0,
+      "quantity": 94,
+      "transactions": 55
+    },
+    {
+      "store": "F039",
+      "category": "Gifts",
+      "revenue": 192392.0,
+      "quantity": 108,
+      "transactions": 35
+    },
+    {
+      "store": "F039",
+      "category": "Jewellery",
+      "revenue": 130551.0,
+      "quantity": 97,
+      "transactions": 50
+    },
+    {
+      "store": "F039",
+      "category": "Lights & Decor",
+      "revenue": 84897.0,
+      "quantity": 422,
+      "transactions": 150
+    },
+    {
+      "store": "F039",
+      "category": "Sweets & Snacks",
+      "revenue": 143341.0,
+      "quantity": 326,
+      "transactions": 132
+    },
+    {
+      "store": "F040",
+      "category": "Festive Wear",
+      "revenue": 208401.0,
+      "quantity": 99,
+      "transactions": 51
+    },
+    {
+      "store": "F040",
+      "category": "Gifts",
+      "revenue": 198888.0,
+      "quantity": 112,
+      "transactions": 41
+    },
+    {
+      "store": "F040",
+      "category": "Jewellery",
+      "revenue": 123794.0,
+      "quantity": 100,
+      "transactions": 51
+    },
+    {
+      "store": "F040",
+      "category": "Lights & Decor",
+      "revenue": 96268.0,
+      "quantity": 464,
+      "transactions": 156
+    },
+    {
+      "store": "F040",
+      "category": "Sweets & Snacks",
+      "revenue": 126771.0,
+      "quantity": 324,
+      "transactions": 124
+    },
+    {
+      "store": "F041",
+      "category": "Festive Wear",
+      "revenue": 238682.0,
+      "quantity": 118,
+      "transactions": 62
+    },
+    {
+      "store": "F041",
+      "category": "Gifts",
+      "revenue": 156416.0,
+      "quantity": 84,
+      "transactions": 29
+    },
+    {
+      "store": "F041",
+      "category": "Jewellery",
+      "revenue": 119745.0,
+      "quantity": 105,
+      "transactions": 50
+    },
+    {
+      "store": "F041",
+      "category": "Lights & Decor",
+      "revenue": 94909.0,
+      "quantity": 490,
+      "transactions": 168
+    },
+    {
+      "store": "F041",
+      "category": "Sweets & Snacks",
+      "revenue": 173388.0,
+      "quantity": 414,
+      "transactions": 168
+    },
+    {
+      "store": "F042",
+      "category": "Festive Wear",
+      "revenue": 125825.0,
+      "quantity": 75,
+      "transactions": 40
+    },
+    {
+      "store": "F042",
+      "category": "Gifts",
+      "revenue": 159915.0,
+      "quantity": 85,
+      "transactions": 31
+    },
+    {
+      "store": "F042",
+      "category": "Jewellery",
+      "revenue": 84168.0,
+      "quantity": 66,
+      "transactions": 34
+    },
+    {
+      "store": "F042",
+      "category": "Lights & Decor",
+      "revenue": 59581.0,
+      "quantity": 332,
+      "transactions": 126
+    },
+    {
+      "store": "F042",
+      "category": "Sweets & Snacks",
+      "revenue": 132934.0,
+      "quantity": 311,
+      "transactions": 125
+    },
+    {
+      "store": "F043",
+      "category": "Festive Wear",
+      "revenue": 249488.0,
+      "quantity": 112,
+      "transactions": 55
+    },
+    {
+      "store": "F043",
+      "category": "Gifts",
+      "revenue": 225889.0,
+      "quantity": 111,
+      "transactions": 46
+    },
+    {
+      "store": "F043",
+      "category": "Jewellery",
+      "revenue": 194853.0,
+      "quantity": 166,
+      "transactions": 72
+    },
+    {
+      "store": "F043",
+      "category": "Lights & Decor",
+      "revenue": 103619.0,
+      "quantity": 535,
+      "transactions": 183
+    },
+    {
+      "store": "F043",
+      "category": "Sweets & Snacks",
+      "revenue": 170542.0,
+      "quantity": 404,
+      "transactions": 167
+    },
+    {
+      "store": "F044",
+      "category": "Festive Wear",
+      "revenue": 250389.0,
+      "quantity": 111,
+      "transactions": 63
+    },
+    {
+      "store": "F044",
+      "category": "Gifts",
+      "revenue": 159420.0,
+      "quantity": 80,
+      "transactions": 34
+    },
+    {
+      "store": "F044",
+      "category": "Jewellery",
+      "revenue": 103593.0,
+      "quantity": 91,
+      "transactions": 46
+    },
+    {
+      "store": "F044",
+      "category": "Lights & Decor",
+      "revenue": 98004.0,
+      "quantity": 476,
+      "transactions": 173
+    },
+    {
+      "store": "F044",
+      "category": "Sweets & Snacks",
+      "revenue": 182307.0,
+      "quantity": 405,
+      "transactions": 164
+    },
+    {
+      "store": "F045",
+      "category": "Festive Wear",
+      "revenue": 161902.0,
+      "quantity": 98,
+      "transactions": 51
+    },
+    {
+      "store": "F045",
+      "category": "Gifts",
+      "revenue": 118929.0,
+      "quantity": 71,
+      "transactions": 27
+    },
+    {
+      "store": "F045",
+      "category": "Jewellery",
+      "revenue": 96202.0,
+      "quantity": 91,
+      "transactions": 39
+    },
+    {
+      "store": "F045",
+      "category": "Lights & Decor",
+      "revenue": 87969.0,
+      "quantity": 476,
+      "transactions": 162
+    },
+    {
+      "store": "F045",
+      "category": "Sweets & Snacks",
+      "revenue": 156974.0,
+      "quantity": 379,
+      "transactions": 147
+    },
+    {
+      "store": "F046",
+      "category": "Festive Wear",
+      "revenue": 181595.0,
+      "quantity": 105,
+      "transactions": 57
+    },
+    {
+      "store": "F046",
+      "category": "Gifts",
+      "revenue": 244863.0,
+      "quantity": 137,
+      "transactions": 54
+    },
+    {
+      "store": "F046",
+      "category": "Jewellery",
+      "revenue": 156122.0,
+      "quantity": 129,
+      "transactions": 63
+    },
+    {
+      "store": "F046",
+      "category": "Lights & Decor",
+      "revenue": 116103.0,
+      "quantity": 559,
+      "transactions": 191
+    },
+    {
+      "store": "F046",
+      "category": "Sweets & Snacks",
+      "revenue": 196322.0,
+      "quantity": 439,
+      "transactions": 171
+    },
+    {
+      "store": "F047",
+      "category": "Festive Wear",
+      "revenue": 183995.0,
+      "quantity": 105,
+      "transactions": 55
+    },
+    {
+      "store": "F047",
+      "category": "Gifts",
+      "revenue": 165416.0,
+      "quantity": 84,
+      "transactions": 35
+    },
+    {
+      "store": "F047",
+      "category": "Jewellery",
+      "revenue": 105889.0,
+      "quantity": 101,
+      "transactions": 49
+    },
+    {
+      "store": "F047",
+      "category": "Lights & Decor",
+      "revenue": 120729.0,
+      "quantity": 604,
+      "transactions": 205
+    },
+    {
+      "store": "F047",
+      "category": "Sweets & Snacks",
+      "revenue": 177388.0,
+      "quantity": 416,
+      "transactions": 161
+    },
+    {
+      "store": "F048",
+      "category": "Festive Wear",
+      "revenue": 293981.0,
+      "quantity": 119,
+      "transactions": 68
+    },
+    {
+      "store": "F048",
+      "category": "Gifts",
+      "revenue": 245860.0,
+      "quantity": 140,
+      "transactions": 55
+    },
+    {
+      "store": "F048",
+      "category": "Jewellery",
+      "revenue": 119499.0,
+      "quantity": 95,
+      "transactions": 47
+    },
+    {
+      "store": "F048",
+      "category": "Lights & Decor",
+      "revenue": 104753.0,
+      "quantity": 550,
+      "transactions": 213
+    },
+    {
+      "store": "F048",
+      "category": "Sweets & Snacks",
+      "revenue": 204884.0,
+      "quantity": 460,
+      "transactions": 183
+    },
+    {
+      "store": "F049",
+      "category": "Festive Wear",
+      "revenue": 185805.0,
+      "quantity": 95,
+      "transactions": 55
+    },
+    {
+      "store": "F049",
+      "category": "Gifts",
+      "revenue": 147912.0,
+      "quantity": 88,
+      "transactions": 31
+    },
+    {
+      "store": "F049",
+      "category": "Jewellery",
+      "revenue": 80013.0,
+      "quantity": 68,
+      "transactions": 32
+    },
+    {
+      "store": "F049",
+      "category": "Lights & Decor",
+      "revenue": 95381.0,
+      "quantity": 481,
+      "transactions": 162
+    },
+    {
+      "store": "F049",
+      "category": "Sweets & Snacks",
+      "revenue": 161322.0,
+      "quantity": 387,
+      "transactions": 146
+    },
+    {
+      "store": "F050",
+      "category": "Festive Wear",
+      "revenue": 204591.0,
+      "quantity": 109,
+      "transactions": 54
+    },
+    {
+      "store": "F050",
+      "category": "Gifts",
+      "revenue": 128932.0,
+      "quantity": 68,
+      "transactions": 26
+    },
+    {
+      "store": "F050",
+      "category": "Jewellery",
+      "revenue": 118101.0,
+      "quantity": 87,
+      "transactions": 49
+    },
+    {
+      "store": "F050",
+      "category": "Lights & Decor",
+      "revenue": 99260.0,
+      "quantity": 491,
+      "transactions": 175
+    },
+    {
+      "store": "F050",
+      "category": "Sweets & Snacks",
+      "revenue": 151006.0,
+      "quantity": 353,
+      "transactions": 135
+    },
+    {
+      "store": "F051",
+      "category": "Festive Wear",
+      "revenue": 191411.0,
+      "quantity": 89,
+      "transactions": 50
+    },
+    {
+      "store": "F051",
+      "category": "Gifts",
+      "revenue": 114438.0,
+      "quantity": 62,
+      "transactions": 25
+    },
+    {
+      "store": "F051",
+      "category": "Jewellery",
+      "revenue": 86131.0,
+      "quantity": 83,
+      "transactions": 47
+    },
+    {
+      "store": "F051",
+      "category": "Lights & Decor",
+      "revenue": 81876.0,
+      "quantity": 420,
+      "transactions": 139
+    },
+    {
+      "store": "F051",
+      "category": "Sweets & Snacks",
+      "revenue": 186150.0,
+      "quantity": 414,
+      "transactions": 166
+    },
+    {
+      "store": "F052",
+      "category": "Festive Wear",
+      "revenue": 270856.0,
+      "quantity": 144,
+      "transactions": 80
+    },
+    {
+      "store": "F052",
+      "category": "Gifts",
+      "revenue": 179904.0,
+      "quantity": 96,
+      "transactions": 38
+    },
+    {
+      "store": "F052",
+      "category": "Jewellery",
+      "revenue": 125847.0,
+      "quantity": 105,
+      "transactions": 52
+    },
+    {
+      "store": "F052",
+      "category": "Lights & Decor",
+      "revenue": 108356.0,
+      "quantity": 515,
+      "transactions": 181
+    },
+    {
+      "store": "F052",
+      "category": "Sweets & Snacks",
+      "revenue": 192682.0,
+      "quantity": 434,
+      "transactions": 174
+    },
+    {
+      "store": "F053",
+      "category": "Festive Wear",
+      "revenue": 204286.0,
+      "quantity": 114,
+      "transactions": 59
+    },
+    {
+      "store": "F053",
+      "category": "Gifts",
+      "revenue": 123921.0,
+      "quantity": 79,
+      "transactions": 26
+    },
+    {
+      "store": "F053",
+      "category": "Jewellery",
+      "revenue": 125475.0,
+      "quantity": 127,
+      "transactions": 57
+    },
+    {
+      "store": "F053",
+      "category": "Lights & Decor",
+      "revenue": 103410.0,
+      "quantity": 503,
+      "transactions": 181
+    },
+    {
+      "store": "F053",
+      "category": "Sweets & Snacks",
+      "revenue": 155822.0,
+      "quantity": 346,
+      "transactions": 142
+    },
+    {
+      "store": "F054",
+      "category": "Festive Wear",
+      "revenue": 217387.0,
+      "quantity": 113,
+      "transactions": 61
+    },
+    {
+      "store": "F054",
+      "category": "Gifts",
+      "revenue": 207382.0,
+      "quantity": 118,
+      "transactions": 42
+    },
+    {
+      "store": "F054",
+      "category": "Jewellery",
+      "revenue": 103689.0,
+      "quantity": 91,
+      "transactions": 46
+    },
+    {
+      "store": "F054",
+      "category": "Lights & Decor",
+      "revenue": 79205.0,
+      "quantity": 392,
+      "transactions": 144
+    },
+    {
+      "store": "F054",
+      "category": "Sweets & Snacks",
+      "revenue": 150099.0,
+      "quantity": 357,
+      "transactions": 138
+    },
+    {
+      "store": "F055",
+      "category": "Festive Wear",
+      "revenue": 183815.0,
+      "quantity": 85,
+      "transactions": 49
+    },
+    {
+      "store": "F055",
+      "category": "Gifts",
+      "revenue": 133428.0,
+      "quantity": 72,
+      "transactions": 30
+    },
+    {
+      "store": "F055",
+      "category": "Jewellery",
+      "revenue": 101153.0,
+      "quantity": 81,
+      "transactions": 38
+    },
+    {
+      "store": "F055",
+      "category": "Lights & Decor",
+      "revenue": 85787.0,
+      "quantity": 424,
+      "transactions": 146
+    },
+    {
+      "store": "F055",
+      "category": "Sweets & Snacks",
+      "revenue": 162400.0,
+      "quantity": 377,
+      "transactions": 145
+    },
+    {
+      "store": "F056",
+      "category": "Festive Wear",
+      "revenue": 201680.0,
+      "quantity": 120,
+      "transactions": 60
+    },
+    {
+      "store": "F056",
+      "category": "Gifts",
+      "revenue": 128938.0,
+      "quantity": 62,
+      "transactions": 27
+    },
+    {
+      "store": "F056",
+      "category": "Jewellery",
+      "revenue": 116393.0,
+      "quantity": 97,
+      "transactions": 44
+    },
+    {
+      "store": "F056",
+      "category": "Lights & Decor",
+      "revenue": 87671.0,
+      "quantity": 452,
+      "transactions": 155
+    },
+    {
+      "store": "F056",
+      "category": "Sweets & Snacks",
+      "revenue": 164859.0,
+      "quantity": 372,
+      "transactions": 148
+    },
+    {
+      "store": "F057",
+      "category": "Festive Wear",
+      "revenue": 185714.0,
+      "quantity": 86,
+      "transactions": 47
+    },
+    {
+      "store": "F057",
+      "category": "Gifts",
+      "revenue": 83951.0,
+      "quantity": 49,
+      "transactions": 21
+    },
+    {
+      "store": "F057",
+      "category": "Jewellery",
+      "revenue": 76108.0,
+      "quantity": 73,
+      "transactions": 36
+    },
+    {
+      "store": "F057",
+      "category": "Lights & Decor",
+      "revenue": 64485.0,
+      "quantity": 334,
+      "transactions": 117
+    },
+    {
+      "store": "F057",
+      "category": "Sweets & Snacks",
+      "revenue": 112066.0,
+      "quantity": 269,
+      "transactions": 115
+    },
+    {
+      "store": "F058",
+      "category": "Festive Wear",
+      "revenue": 173019.0,
+      "quantity": 81,
+      "transactions": 48
+    },
+    {
+      "store": "F058",
+      "category": "Gifts",
+      "revenue": 147916.0,
+      "quantity": 84,
+      "transactions": 28
+    },
+    {
+      "store": "F058",
+      "category": "Jewellery",
+      "revenue": 138034.0,
+      "quantity": 104,
+      "transactions": 56
+    },
+    {
+      "store": "F058",
+      "category": "Lights & Decor",
+      "revenue": 87045.0,
+      "quantity": 460,
+      "transactions": 163
+    },
+    {
+      "store": "F058",
+      "category": "Sweets & Snacks",
+      "revenue": 185197.0,
+      "quantity": 425,
+      "transactions": 166
+    },
+    {
+      "store": "F059",
+      "category": "Festive Wear",
+      "revenue": 158225.0,
+      "quantity": 75,
+      "transactions": 45
+    },
+    {
+      "store": "F059",
+      "category": "Gifts",
+      "revenue": 131422.0,
+      "quantity": 78,
+      "transactions": 26
+    },
+    {
+      "store": "F059",
+      "category": "Jewellery",
+      "revenue": 80709.0,
+      "quantity": 67,
+      "transactions": 33
+    },
+    {
+      "store": "F059",
+      "category": "Lights & Decor",
+      "revenue": 74246.0,
+      "quantity": 373,
+      "transactions": 132
+    },
+    {
+      "store": "F059",
+      "category": "Sweets & Snacks",
+      "revenue": 94988.0,
+      "quantity": 277,
+      "transactions": 111
+    },
+    {
+      "store": "F060",
+      "category": "Festive Wear",
+      "revenue": 198199.0,
+      "quantity": 101,
+      "transactions": 53
+    },
+    {
+      "store": "F060",
+      "category": "Gifts",
+      "revenue": 110933.0,
+      "quantity": 67,
+      "transactions": 27
+    },
+    {
+      "store": "F060",
+      "category": "Jewellery",
+      "revenue": 73846.0,
+      "quantity": 67,
+      "transactions": 34
+    },
+    {
+      "store": "F060",
+      "category": "Lights & Decor",
+      "revenue": 90635.0,
+      "quantity": 445,
+      "transactions": 149
+    },
+    {
+      "store": "F060",
+      "category": "Sweets & Snacks",
+      "revenue": 142912.0,
+      "quantity": 290,
+      "transactions": 124
+    },
+    {
+      "store": "F061",
+      "category": "Festive Wear",
+      "revenue": 164027.0,
+      "quantity": 73,
+      "transactions": 43
+    },
+    {
+      "store": "F061",
+      "category": "Gifts",
+      "revenue": 91946.0,
+      "quantity": 54,
+      "transactions": 18
+    },
+    {
+      "store": "F061",
+      "category": "Jewellery",
+      "revenue": 96645.0,
+      "quantity": 82,
+      "transactions": 41
+    },
+    {
+      "store": "F061",
+      "category": "Lights & Decor",
+      "revenue": 72982.0,
+      "quantity": 393,
+      "transactions": 148
+    },
+    {
+      "store": "F061",
+      "category": "Sweets & Snacks",
+      "revenue": 141076.0,
+      "quantity": 314,
+      "transactions": 123
+    },
+    {
+      "store": "F062",
+      "category": "Festive Wear",
+      "revenue": 142324.0,
+      "quantity": 76,
+      "transactions": 39
+    },
+    {
+      "store": "F062",
+      "category": "Gifts",
+      "revenue": 122434.0,
+      "quantity": 66,
+      "transactions": 27
+    },
+    {
+      "store": "F062",
+      "category": "Jewellery",
+      "revenue": 113993.0,
+      "quantity": 101,
+      "transactions": 55
+    },
+    {
+      "store": "F062",
+      "category": "Lights & Decor",
+      "revenue": 103640.0,
+      "quantity": 535,
+      "transactions": 172
+    },
+    {
+      "store": "F062",
+      "category": "Sweets & Snacks",
+      "revenue": 197895.0,
+      "quantity": 447,
+      "transactions": 173
+    },
+    {
+      "store": "F063",
+      "category": "Festive Wear",
+      "revenue": 173724.0,
+      "quantity": 76,
+      "transactions": 45
+    },
+    {
+      "store": "F063",
+      "category": "Gifts",
+      "revenue": 89964.0,
+      "quantity": 36,
+      "transactions": 18
+    },
+    {
+      "store": "F063",
+      "category": "Jewellery",
+      "revenue": 50759.0,
+      "quantity": 52,
+      "transactions": 31
+    },
+    {
+      "store": "F063",
+      "category": "Lights & Decor",
+      "revenue": 70597.0,
+      "quantity": 322,
+      "transactions": 109
+    },
+    {
+      "store": "F063",
+      "category": "Sweets & Snacks",
+      "revenue": 119294.0,
+      "quantity": 241,
+      "transactions": 96
+    },
+    {
+      "store": "F064",
+      "category": "Festive Wear",
+      "revenue": 216199.0,
+      "quantity": 101,
+      "transactions": 55
+    },
+    {
+      "store": "F064",
+      "category": "Gifts",
+      "revenue": 137413.0,
+      "quantity": 87,
+      "transactions": 30
+    },
+    {
+      "store": "F064",
+      "category": "Jewellery",
+      "revenue": 114597.0,
+      "quantity": 93,
+      "transactions": 46
+    },
+    {
+      "store": "F064",
+      "category": "Lights & Decor",
+      "revenue": 87358.0,
+      "quantity": 439,
+      "transactions": 156
+    },
+    {
+      "store": "F064",
+      "category": "Sweets & Snacks",
+      "revenue": 164377.0,
+      "quantity": 380,
+      "transactions": 154
+    },
+    {
+      "store": "F065",
+      "category": "Festive Wear",
+      "revenue": 218118.0,
+      "quantity": 82,
+      "transactions": 48
+    },
+    {
+      "store": "F065",
+      "category": "Gifts",
+      "revenue": 130431.0,
+      "quantity": 69,
+      "transactions": 28
+    },
+    {
+      "store": "F065",
+      "category": "Jewellery",
+      "revenue": 114188.0,
+      "quantity": 106,
+      "transactions": 46
+    },
+    {
+      "store": "F065",
+      "category": "Lights & Decor",
+      "revenue": 85158.0,
+      "quantity": 435,
+      "transactions": 148
+    },
+    {
+      "store": "F065",
+      "category": "Sweets & Snacks",
+      "revenue": 148852.0,
+      "quantity": 335,
+      "transactions": 135
+    },
+    {
+      "store": "F066",
+      "category": "Festive Wear",
+      "revenue": 130936.0,
+      "quantity": 64,
+      "transactions": 36
+    },
+    {
+      "store": "F066",
+      "category": "Gifts",
+      "revenue": 99448.0,
+      "quantity": 52,
+      "transactions": 24
+    },
+    {
+      "store": "F066",
+      "category": "Jewellery",
+      "revenue": 80609.0,
+      "quantity": 74,
+      "transactions": 34
+    },
+    {
+      "store": "F066",
+      "category": "Lights & Decor",
+      "revenue": 70753.0,
+      "quantity": 342,
+      "transactions": 112
+    },
+    {
+      "store": "F066",
+      "category": "Sweets & Snacks",
+      "revenue": 134729.0,
+      "quantity": 265,
+      "transactions": 111
+    },
+    {
+      "store": "F067",
+      "category": "Festive Wear",
+      "revenue": 188916.0,
+      "quantity": 84,
+      "transactions": 47
+    },
+    {
+      "store": "F067",
+      "category": "Gifts",
+      "revenue": 138923.0,
+      "quantity": 77,
+      "transactions": 27
+    },
+    {
+      "store": "F067",
+      "category": "Jewellery",
+      "revenue": 104097.0,
+      "quantity": 90,
+      "transactions": 44
+    },
+    {
+      "store": "F067",
+      "category": "Lights & Decor",
+      "revenue": 53988.0,
+      "quantity": 258,
+      "transactions": 97
+    },
+    {
+      "store": "F067",
+      "category": "Sweets & Snacks",
+      "revenue": 113189.0,
+      "quantity": 253,
+      "transactions": 101
+    },
+    {
+      "store": "F068",
+      "category": "Festive Wear",
+      "revenue": 174009.0,
+      "quantity": 91,
+      "transactions": 48
+    },
+    {
+      "store": "F068",
+      "category": "Gifts",
+      "revenue": 126931.0,
+      "quantity": 69,
+      "transactions": 24
+    },
+    {
+      "store": "F068",
+      "category": "Jewellery",
+      "revenue": 101753.0,
+      "quantity": 80,
+      "transactions": 39
+    },
+    {
+      "store": "F068",
+      "category": "Lights & Decor",
+      "revenue": 99583.0,
+      "quantity": 484,
+      "transactions": 168
+    },
+    {
+      "store": "F068",
+      "category": "Sweets & Snacks",
+      "revenue": 134439.0,
+      "quantity": 324,
+      "transactions": 130
+    },
+    {
+      "store": "F069",
+      "category": "Festive Wear",
+      "revenue": 208989.0,
+      "quantity": 111,
+      "transactions": 61
+    },
+    {
+      "store": "F069",
+      "category": "Gifts",
+      "revenue": 184893.0,
+      "quantity": 107,
+      "transactions": 40
+    },
+    {
+      "store": "F069",
+      "category": "Jewellery",
+      "revenue": 96055.0,
+      "quantity": 86,
+      "transactions": 42
+    },
+    {
+      "store": "F069",
+      "category": "Lights & Decor",
+      "revenue": 94203.0,
+      "quantity": 478,
+      "transactions": 158
+    },
+    {
+      "store": "F069",
+      "category": "Sweets & Snacks",
+      "revenue": 173853.0,
+      "quantity": 402,
+      "transactions": 161
+    },
+    {
+      "store": "F070",
+      "category": "Festive Wear",
+      "revenue": 124437.0,
+      "quantity": 63,
+      "transactions": 38
+    },
+    {
+      "store": "F070",
+      "category": "Gifts",
+      "revenue": 73953.0,
+      "quantity": 47,
+      "transactions": 18
+    },
+    {
+      "store": "F070",
+      "category": "Jewellery",
+      "revenue": 114001.0,
+      "quantity": 87,
+      "transactions": 46
+    },
+    {
+      "store": "F070",
+      "category": "Lights & Decor",
+      "revenue": 79199.0,
+      "quantity": 351,
+      "transactions": 119
+    },
+    {
+      "store": "F070",
+      "category": "Sweets & Snacks",
+      "revenue": 126447.0,
+      "quantity": 273,
+      "transactions": 104
+    },
+    {
+      "store": "F071",
+      "category": "Festive Wear",
+      "revenue": 184813.0,
+      "quantity": 87,
+      "transactions": 48
+    },
+    {
+      "store": "F071",
+      "category": "Gifts",
+      "revenue": 155930.0,
+      "quantity": 70,
+      "transactions": 34
+    },
+    {
+      "store": "F071",
+      "category": "Jewellery",
+      "revenue": 108440.0,
+      "quantity": 95,
+      "transactions": 52
+    },
+    {
+      "store": "F071",
+      "category": "Lights & Decor",
+      "revenue": 78421.0,
+      "quantity": 425,
+      "transactions": 148
+    },
+    {
+      "store": "F071",
+      "category": "Sweets & Snacks",
+      "revenue": 143479.0,
+      "quantity": 329,
+      "transactions": 128
+    },
+    {
+      "store": "F072",
+      "category": "Festive Wear",
+      "revenue": 165621.0,
+      "quantity": 79,
+      "transactions": 47
+    },
+    {
+      "store": "F072",
+      "category": "Gifts",
+      "revenue": 131929.0,
+      "quantity": 71,
+      "transactions": 29
+    },
+    {
+      "store": "F072",
+      "category": "Jewellery",
+      "revenue": 123147.0,
+      "quantity": 89,
+      "transactions": 40
+    },
+    {
+      "store": "F072",
+      "category": "Lights & Decor",
+      "revenue": 54637.0,
+      "quantity": 298,
+      "transactions": 107
+    },
+    {
+      "store": "F072",
+      "category": "Sweets & Snacks",
+      "revenue": 146248.0,
+      "quantity": 317,
+      "transactions": 128
+    },
+    {
+      "store": "F073",
+      "category": "Festive Wear",
+      "revenue": 182803.0,
+      "quantity": 97,
+      "transactions": 50
+    },
+    {
+      "store": "F073",
+      "category": "Gifts",
+      "revenue": 102947.0,
+      "quantity": 53,
+      "transactions": 22
+    },
+    {
+      "store": "F073",
+      "category": "Jewellery",
+      "revenue": 83811.0,
+      "quantity": 72,
+      "transactions": 35
+    },
+    {
+      "store": "F073",
+      "category": "Lights & Decor",
+      "revenue": 71916.0,
+      "quantity": 386,
+      "transactions": 128
+    },
+    {
+      "store": "F073",
+      "category": "Sweets & Snacks",
+      "revenue": 117904.0,
+      "quantity": 287,
+      "transactions": 114
+    },
+    {
+      "store": "F074",
+      "category": "Festive Wear",
+      "revenue": 196900.0,
+      "quantity": 100,
+      "transactions": 56
+    },
+    {
+      "store": "F074",
+      "category": "Gifts",
+      "revenue": 146914.0,
+      "quantity": 86,
+      "transactions": 33
+    },
+    {
+      "store": "F074",
+      "category": "Jewellery",
+      "revenue": 88250.0,
+      "quantity": 77,
+      "transactions": 39
+    },
+    {
+      "store": "F074",
+      "category": "Lights & Decor",
+      "revenue": 81241.0,
+      "quantity": 359,
+      "transactions": 137
+    },
+    {
+      "store": "F074",
+      "category": "Sweets & Snacks",
+      "revenue": 154439.0,
+      "quantity": 343,
+      "transactions": 139
+    },
+    {
+      "store": "F075",
+      "category": "Festive Wear",
+      "revenue": 114241.0,
+      "quantity": 59,
+      "transactions": 33
+    },
+    {
+      "store": "F075",
+      "category": "Gifts",
+      "revenue": 136928.0,
+      "quantity": 72,
+      "transactions": 27
+    },
+    {
+      "store": "F075",
+      "category": "Jewellery",
+      "revenue": 50722.0,
+      "quantity": 43,
+      "transactions": 21
+    },
+    {
+      "store": "F075",
+      "category": "Lights & Decor",
+      "revenue": 59038.0,
+      "quantity": 289,
+      "transactions": 96
+    },
+    {
+      "store": "F075",
+      "category": "Sweets & Snacks",
+      "revenue": 109848.0,
+      "quantity": 225,
+      "transactions": 90
+    },
+    {
+      "store": "F076",
+      "category": "Festive Wear",
+      "revenue": 120144.0,
+      "quantity": 56,
+      "transactions": 31
+    },
+    {
+      "store": "F076",
+      "category": "Gifts",
+      "revenue": 86954.0,
+      "quantity": 46,
+      "transactions": 18
+    },
+    {
+      "store": "F076",
+      "category": "Jewellery",
+      "revenue": 41017.0,
+      "quantity": 44,
+      "transactions": 22
+    },
+    {
+      "store": "F076",
+      "category": "Lights & Decor",
+      "revenue": 55955.0,
+      "quantity": 300,
+      "transactions": 106
+    },
+    {
+      "store": "F076",
+      "category": "Sweets & Snacks",
+      "revenue": 117660.0,
+      "quantity": 261,
+      "transactions": 109
+    },
+    {
+      "store": "F077",
+      "category": "Festive Wear",
+      "revenue": 224510.0,
+      "quantity": 90,
+      "transactions": 58
+    },
+    {
+      "store": "F077",
+      "category": "Gifts",
+      "revenue": 165426.0,
+      "quantity": 74,
+      "transactions": 33
+    },
+    {
+      "store": "F077",
+      "category": "Jewellery",
+      "revenue": 73009.0,
+      "quantity": 73,
+      "transactions": 35
+    },
+    {
+      "store": "F077",
+      "category": "Lights & Decor",
+      "revenue": 96049.0,
+      "quantity": 450,
+      "transactions": 155
+    },
+    {
+      "store": "F077",
+      "category": "Sweets & Snacks",
+      "revenue": 161405.0,
+      "quantity": 379,
+      "transactions": 149
+    },
+    {
+      "store": "F078",
+      "category": "Festive Wear",
+      "revenue": 175524.0,
+      "quantity": 76,
+      "transactions": 45
+    },
+    {
+      "store": "F078",
+      "category": "Gifts",
+      "revenue": 91445.0,
+      "quantity": 55,
+      "transactions": 18
+    },
+    {
+      "store": "F078",
+      "category": "Jewellery",
+      "revenue": 100950.0,
+      "quantity": 90,
+      "transactions": 41
+    },
+    {
+      "store": "F078",
+      "category": "Lights & Decor",
+      "revenue": 84841.0,
+      "quantity": 410,
+      "transactions": 133
+    },
+    {
+      "store": "F078",
+      "category": "Sweets & Snacks",
+      "revenue": 100795.0,
+      "quantity": 257,
+      "transactions": 106
+    },
+    {
+      "store": "F079",
+      "category": "Festive Wear",
+      "revenue": 195787.0,
+      "quantity": 113,
+      "transactions": 55
+    },
+    {
+      "store": "F079",
+      "category": "Gifts",
+      "revenue": 147415.0,
+      "quantity": 85,
+      "transactions": 27
+    },
+    {
+      "store": "F079",
+      "category": "Jewellery",
+      "revenue": 93951.0,
+      "quantity": 76,
+      "transactions": 35
+    },
+    {
+      "store": "F079",
+      "category": "Lights & Decor",
+      "revenue": 88959.0,
+      "quantity": 422,
+      "transactions": 145
+    },
+    {
+      "store": "F079",
+      "category": "Sweets & Snacks",
+      "revenue": 157492.0,
+      "quantity": 344,
+      "transactions": 136
+    },
+    {
+      "store": "F080",
+      "category": "Festive Wear",
+      "revenue": 195013.0,
+      "quantity": 87,
+      "transactions": 52
+    },
+    {
+      "store": "F080",
+      "category": "Gifts",
+      "revenue": 150432.0,
+      "quantity": 68,
+      "transactions": 30
+    },
+    {
+      "store": "F080",
+      "category": "Jewellery",
+      "revenue": 82357.0,
+      "quantity": 78,
+      "transactions": 40
+    },
+    {
+      "store": "F080",
+      "category": "Lights & Decor",
+      "revenue": 66413.0,
+      "quantity": 371,
+      "transactions": 130
+    },
+    {
+      "store": "F080",
+      "category": "Sweets & Snacks",
+      "revenue": 137010.0,
+      "quantity": 345,
+      "transactions": 131
+    }
+  ]
+}

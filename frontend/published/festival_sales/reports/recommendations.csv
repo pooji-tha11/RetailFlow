@@ -1,0 +1,7 @@
+﻿Priority,Title,Finding,Action
+High,Look into the sales drop on 2026-11-08,Revenue fell 57.54% from the previous trading day.,"Check for stock-outs, store closures or missing data on that date."
+High,Support store F076,"It earned ₹4,21,730, which is 48.6% below the store average.",Compare its product mix and stock levels with a store near the average.
+Medium,Keep Clay Diya Pack in stock,"It is the best seller by volume, at about 2,579 units a day across all stores.","Plan for roughly 18,053 units a week if demand stays the same."
+Medium,Match staffing to the busiest hours,"The hours starting 17:00, 18:00, 19:00 bring in 32.9% of revenue.","Put more staff on billing in those hours, and restock shelves before they begin."
+Low,Learn from store F007,"It earned ₹15,31,816, which is 86.6% above the store average.","Review what it stocks and how it sells, then trial that in weaker stores."
+Low,Simplify stock control for 4 Class C products,Together they bring in only 7.6% of revenue.,"Use simple reorder rules for these, and keep close tracking for Class A products."

@@ -1,0 +1,79 @@
+[
+  {
+    "name": "2026-12-14",
+    "revenue": 27629811.0,
+    "quantity": 26225,
+    "transactions": 12686,
+    "average_unit_price": 1481.02,
+    "average_transaction_value": 2177.98,
+    "minimum_transaction": 62.0,
+    "maximum_transaction": 48999.0,
+    "change_percent": null
+  },
+  {
+    "name": "2026-12-15",
+    "revenue": 26399349.0,
+    "quantity": 26282,
+    "transactions": 12699,
+    "average_unit_price": 1474.6,
+    "average_transaction_value": 2078.85,
+    "minimum_transaction": 62.0,
+    "maximum_transaction": 48999.0,
+    "change_percent": -4.45
+  },
+  {
+    "name": "2026-12-16",
+    "revenue": 18837993.0,
+    "quantity": 18907,
+    "transactions": 9052,
+    "average_unit_price": 1474.14,
+    "average_transaction_value": 2081.09,
+    "minimum_transaction": 62.0,
+    "maximum_transaction": 48999.0,
+    "change_percent": -28.64
+  },
+  {
+    "name": "2026-12-17",
+    "revenue": 26732704.0,
+    "quantity": 26014,
+    "transactions": 12498,
+    "average_unit_price": 1474.89,
+    "average_transaction_value": 2138.96,
+    "minimum_transaction": 62.0,
+    "maximum_transaction": 48999.0,
+    "change_percent": 41.91
+  },
+  {
+    "name": "2026-12-18",
+    "revenue": 29539802.0,
+    "quantity": 29779,
+    "transactions": 14262,
+    "average_unit_price": 1405.64,
+    "average_transaction_value": 2071.22,
+    "minimum_transaction": 62.0,
+    "maximum_transaction": 48999.0,
+    "change_percent": 10.5
+  },
+  {
+    "name": "2026-12-19",
+    "revenue": 40179757.0,
+    "quantity": 39777,
+    "transactions": 19076,
+    "average_unit_price": 1450.72,
+    "average_transaction_value": 2106.3,
+    "minimum_transaction": 62.0,
+    "maximum_transaction": 48999.0,
+    "change_percent": 36.02
+  },
+  {
+    "name": "2026-12-20",
+    "revenue": 40633751.0,
+    "quantity": 41100,
+    "transactions": 19727,
+    "average_unit_price": 1414.69,
+    "average_transaction_value": 2059.8,
+    "minimum_transaction": 62.0,
+    "maximum_transaction": 48999.0,
+    "change_percent": 1.13
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "mkdir -p frontend/data && cp retail_sales.csv festival_sales.csv frontend/data/",
+  "outputDirectory": "frontend",
+  "functions": {
+    "api/process.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{frontend/**,reports/**,dashboard_data/**,*.csv,results.txt}"
+    }
+  }
+}

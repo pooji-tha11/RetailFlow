@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Festive Wear",
+    "revenue": 18439393.0,
+    "quantity": 9107,
+    "transactions": 5020,
+    "average_unit_price": 2357.96,
+    "average_transaction_value": 3673.19,
+    "minimum_transaction": 1099.0,
+    "maximum_transaction": 14998.0,
+    "revenue_share_percent": 28.08
+  },
+  {
+    "name": "Sweets & Snacks",
+    "revenue": 14621280.0,
+    "quantity": 33663,
+    "transactions": 13294,
+    "average_unit_price": 468.28,
+    "average_transaction_value": 1099.84,
+    "minimum_transaction": 140.0,
+    "maximum_transaction": 2697.0,
+    "revenue_share_percent": 22.27
+  },
+  {
+    "name": "Gifts",
+    "revenue": 14004439.0,
+    "quantity": 7561,
+    "transactions": 2915,
+    "average_unit_price": 2415.12,
+    "average_transaction_value": 4804.27,
+    "minimum_transaction": 1499.0,
+    "maximum_transaction": 7495.0,
+    "revenue_share_percent": 21.33
+  },
+  {
+    "name": "Jewellery",
+    "revenue": 10275935.0,
+    "quantity": 8924,
+    "transactions": 4286,
+    "average_unit_price": 1191.49,
+    "average_transaction_value": 2397.56,
+    "minimum_transaction": 449.0,
+    "maximum_transaction": 5800.0,
+    "revenue_share_percent": 15.65
+  },
+  {
+    "name": "Lights & Decor",
+    "revenue": 8326482.0,
+    "quantity": 41785,
+    "transactions": 14485,
+    "average_unit_price": 200.7,
+    "average_transaction_value": 574.83,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 1745.0,
+    "revenue_share_percent": 12.68
+  }
+]

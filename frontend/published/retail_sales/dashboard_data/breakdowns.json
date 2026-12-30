@@ -1,0 +1,9339 @@
+{
+  "day_hour": [
+    {
+      "day": "2026-12-14",
+      "hour": "09",
+      "revenue": 410997.0,
+      "quantity": 522,
+      "transactions": 243
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "10",
+      "revenue": 1031657.0,
+      "quantity": 1099,
+      "transactions": 526
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "11",
+      "revenue": 1542951.0,
+      "quantity": 1623,
+      "transactions": 772
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "12",
+      "revenue": 2099169.0,
+      "quantity": 2020,
+      "transactions": 977
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "13",
+      "revenue": 2081910.0,
+      "quantity": 2085,
+      "transactions": 1020
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "14",
+      "revenue": 1420065.0,
+      "quantity": 1380,
+      "transactions": 660
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "15",
+      "revenue": 1244624.0,
+      "quantity": 1209,
+      "transactions": 593
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "16",
+      "revenue": 1819365.0,
+      "quantity": 1644,
+      "transactions": 799
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "17",
+      "revenue": 2423640.0,
+      "quantity": 2497,
+      "transactions": 1175
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "18",
+      "revenue": 3955641.0,
+      "quantity": 3319,
+      "transactions": 1609
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "19",
+      "revenue": 4550167.0,
+      "quantity": 3934,
+      "transactions": 1932
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "20",
+      "revenue": 3161479.0,
+      "quantity": 3087,
+      "transactions": 1521
+    },
+    {
+      "day": "2026-12-14",
+      "hour": "21",
+      "revenue": 1888146.0,
+      "quantity": 1806,
+      "transactions": 859
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "09",
+      "revenue": 494911.0,
+      "quantity": 537,
+      "transactions": 259
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "10",
+      "revenue": 1069945.0,
+      "quantity": 1150,
+      "transactions": 539
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "11",
+      "revenue": 1708553.0,
+      "quantity": 1614,
+      "transactions": 789
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "12",
+      "revenue": 2152226.0,
+      "quantity": 2158,
+      "transactions": 1033
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "13",
+      "revenue": 2052929.0,
+      "quantity": 2026,
+      "transactions": 976
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "14",
+      "revenue": 1139259.0,
+      "quantity": 1306,
+      "transactions": 647
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "15",
+      "revenue": 1600170.0,
+      "quantity": 1275,
+      "transactions": 638
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "16",
+      "revenue": 1426943.0,
+      "quantity": 1501,
+      "transactions": 732
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "17",
+      "revenue": 2265117.0,
+      "quantity": 2360,
+      "transactions": 1136
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "18",
+      "revenue": 3233429.0,
+      "quantity": 3597,
+      "transactions": 1694
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "19",
+      "revenue": 3961640.0,
+      "quantity": 3892,
+      "transactions": 1862
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "20",
+      "revenue": 3363987.0,
+      "quantity": 3083,
+      "transactions": 1524
+    },
+    {
+      "day": "2026-12-15",
+      "hour": "21",
+      "revenue": 1930240.0,
+      "quantity": 1783,
+      "transactions": 870
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "09",
+      "revenue": 459361.0,
+      "quantity": 325,
+      "transactions": 170
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "10",
+      "revenue": 852891.0,
+      "quantity": 791,
+      "transactions": 367
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "11",
+      "revenue": 1051067.0,
+      "quantity": 1164,
+      "transactions": 546
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "12",
+      "revenue": 1369483.0,
+      "quantity": 1502,
+      "transactions": 713
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "13",
+      "revenue": 1601440.0,
+      "quantity": 1448,
+      "transactions": 695
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "14",
+      "revenue": 1020289.0,
+      "quantity": 954,
+      "transactions": 443
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "15",
+      "revenue": 796504.0,
+      "quantity": 995,
+      "transactions": 469
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "16",
+      "revenue": 1243884.0,
+      "quantity": 1167,
+      "transactions": 563
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "17",
+      "revenue": 1412032.0,
+      "quantity": 1652,
+      "transactions": 807
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "18",
+      "revenue": 2654522.0,
+      "quantity": 2574,
+      "transactions": 1218
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "19",
+      "revenue": 3171365.0,
+      "quantity": 2880,
+      "transactions": 1378
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "20",
+      "revenue": 1968825.0,
+      "quantity": 2184,
+      "transactions": 1054
+    },
+    {
+      "day": "2026-12-16",
+      "hour": "21",
+      "revenue": 1236330.0,
+      "quantity": 1271,
+      "transactions": 629
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "09",
+      "revenue": 605359.0,
+      "quantity": 545,
+      "transactions": 254
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "10",
+      "revenue": 1003285.0,
+      "quantity": 1046,
+      "transactions": 502
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "11",
+      "revenue": 1522699.0,
+      "quantity": 1598,
+      "transactions": 757
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "12",
+      "revenue": 2036184.0,
+      "quantity": 1992,
+      "transactions": 987
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "13",
+      "revenue": 2041927.0,
+      "quantity": 2159,
+      "transactions": 988
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "14",
+      "revenue": 1579977.0,
+      "quantity": 1342,
+      "transactions": 650
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "15",
+      "revenue": 1140119.0,
+      "quantity": 1308,
+      "transactions": 619
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "16",
+      "revenue": 1947784.0,
+      "quantity": 1578,
+      "transactions": 744
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "17",
+      "revenue": 2519572.0,
+      "quantity": 2341,
+      "transactions": 1122
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "18",
+      "revenue": 3578070.0,
+      "quantity": 3351,
+      "transactions": 1623
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "19",
+      "revenue": 4053362.0,
+      "quantity": 3964,
+      "transactions": 1929
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "20",
+      "revenue": 3047600.0,
+      "quantity": 2960,
+      "transactions": 1438
+    },
+    {
+      "day": "2026-12-17",
+      "hour": "21",
+      "revenue": 1656766.0,
+      "quantity": 1830,
+      "transactions": 885
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "09",
+      "revenue": 587942.0,
+      "quantity": 552,
+      "transactions": 270
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "10",
+      "revenue": 1178084.0,
+      "quantity": 1157,
+      "transactions": 566
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "11",
+      "revenue": 1560287.0,
+      "quantity": 1691,
+      "transactions": 815
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "12",
+      "revenue": 2101419.0,
+      "quantity": 2468,
+      "transactions": 1161
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "13",
+      "revenue": 2052147.0,
+      "quantity": 2364,
+      "transactions": 1119
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "14",
+      "revenue": 1580749.0,
+      "quantity": 1446,
+      "transactions": 699
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "15",
+      "revenue": 1786983.0,
+      "quantity": 1591,
+      "transactions": 741
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "16",
+      "revenue": 1885397.0,
+      "quantity": 1614,
+      "transactions": 791
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "17",
+      "revenue": 3091612.0,
+      "quantity": 2887,
+      "transactions": 1379
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "18",
+      "revenue": 3991321.0,
+      "quantity": 4025,
+      "transactions": 1895
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "19",
+      "revenue": 4153102.0,
+      "quantity": 4508,
+      "transactions": 2181
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "20",
+      "revenue": 3598640.0,
+      "quantity": 3502,
+      "transactions": 1678
+    },
+    {
+      "day": "2026-12-18",
+      "hour": "21",
+      "revenue": 1972119.0,
+      "quantity": 1974,
+      "transactions": 967
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "09",
+      "revenue": 772033.0,
+      "quantity": 831,
+      "transactions": 397
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "10",
+      "revenue": 2103567.0,
+      "quantity": 1570,
+      "transactions": 770
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "11",
+      "revenue": 2263870.0,
+      "quantity": 2307,
+      "transactions": 1096
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "12",
+      "revenue": 3287381.0,
+      "quantity": 3151,
+      "transactions": 1521
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "13",
+      "revenue": 3364009.0,
+      "quantity": 3128,
+      "transactions": 1532
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "14",
+      "revenue": 1826007.0,
+      "quantity": 2039,
+      "transactions": 943
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "15",
+      "revenue": 2204744.0,
+      "quantity": 1979,
+      "transactions": 938
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "16",
+      "revenue": 2252999.0,
+      "quantity": 2483,
+      "transactions": 1172
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "17",
+      "revenue": 3455917.0,
+      "quantity": 3541,
+      "transactions": 1720
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "18",
+      "revenue": 4655747.0,
+      "quantity": 5117,
+      "transactions": 2454
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "19",
+      "revenue": 5865298.0,
+      "quantity": 5967,
+      "transactions": 2838
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "20",
+      "revenue": 4755768.0,
+      "quantity": 4892,
+      "transactions": 2348
+    },
+    {
+      "day": "2026-12-19",
+      "hour": "21",
+      "revenue": 3372417.0,
+      "quantity": 2772,
+      "transactions": 1347
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "09",
+      "revenue": 920706.0,
+      "quantity": 836,
+      "transactions": 404
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "10",
+      "revenue": 1509979.0,
+      "quantity": 1719,
+      "transactions": 832
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "11",
+      "revenue": 2520831.0,
+      "quantity": 2552,
+      "transactions": 1222
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "12",
+      "revenue": 3174368.0,
+      "quantity": 3243,
+      "transactions": 1569
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "13",
+      "revenue": 2979344.0,
+      "quantity": 3089,
+      "transactions": 1493
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "14",
+      "revenue": 2318530.0,
+      "quantity": 1987,
+      "transactions": 994
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "15",
+      "revenue": 1943698.0,
+      "quantity": 2033,
+      "transactions": 960
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "16",
+      "revenue": 2386405.0,
+      "quantity": 2542,
+      "transactions": 1207
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "17",
+      "revenue": 3642898.0,
+      "quantity": 3699,
+      "transactions": 1774
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "18",
+      "revenue": 5643433.0,
+      "quantity": 5510,
+      "transactions": 2650
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "19",
+      "revenue": 6115621.0,
+      "quantity": 6136,
+      "transactions": 2963
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "20",
+      "revenue": 4807890.0,
+      "quantity": 4769,
+      "transactions": 2250
+    },
+    {
+      "day": "2026-12-20",
+      "hour": "21",
+      "revenue": 2670048.0,
+      "quantity": 2985,
+      "transactions": 1409
+    }
+  ],
+  "day_category": [
+    {
+      "day": "2026-12-14",
+      "category": "Electronics",
+      "revenue": 13740493.0,
+      "quantity": 1407,
+      "transactions": 950
+    },
+    {
+      "day": "2026-12-14",
+      "category": "Fashion",
+      "revenue": 4802791.0,
+      "quantity": 2509,
+      "transactions": 1499
+    },
+    {
+      "day": "2026-12-14",
+      "category": "Grocery",
+      "revenue": 2914154.0,
+      "quantity": 13626,
+      "transactions": 5329
+    },
+    {
+      "day": "2026-12-14",
+      "category": "Home & Kitchen",
+      "revenue": 3219875.0,
+      "quantity": 3025,
+      "transactions": 1677
+    },
+    {
+      "day": "2026-12-14",
+      "category": "Personal Care",
+      "revenue": 1142570.0,
+      "quantity": 4086,
+      "transactions": 2179
+    },
+    {
+      "day": "2026-12-14",
+      "category": "Sports",
+      "revenue": 1809928.0,
+      "quantity": 1572,
+      "transactions": 1052
+    },
+    {
+      "day": "2026-12-15",
+      "category": "Electronics",
+      "revenue": 12812634.0,
+      "quantity": 1366,
+      "transactions": 964
+    },
+    {
+      "day": "2026-12-15",
+      "category": "Fashion",
+      "revenue": 4580911.0,
+      "quantity": 2489,
+      "transactions": 1487
+    },
+    {
+      "day": "2026-12-15",
+      "category": "Grocery",
+      "revenue": 2835559.0,
+      "quantity": 13636,
+      "transactions": 5282
+    },
+    {
+      "day": "2026-12-15",
+      "category": "Home & Kitchen",
+      "revenue": 3218731.0,
+      "quantity": 3069,
+      "transactions": 1697
+    },
+    {
+      "day": "2026-12-15",
+      "category": "Personal Care",
+      "revenue": 1204465.0,
+      "quantity": 4271,
+      "transactions": 2277
+    },
+    {
+      "day": "2026-12-15",
+      "category": "Sports",
+      "revenue": 1747049.0,
+      "quantity": 1451,
+      "transactions": 992
+    },
+    {
+      "day": "2026-12-16",
+      "category": "Electronics",
+      "revenue": 9242624.0,
+      "quantity": 976,
+      "transactions": 677
+    },
+    {
+      "day": "2026-12-16",
+      "category": "Fashion",
+      "revenue": 3069731.0,
+      "quantity": 1669,
+      "transactions": 993
+    },
+    {
+      "day": "2026-12-16",
+      "category": "Grocery",
+      "revenue": 2044903.0,
+      "quantity": 9947,
+      "transactions": 3816
+    },
+    {
+      "day": "2026-12-16",
+      "category": "Home & Kitchen",
+      "revenue": 2298681.0,
+      "quantity": 2219,
+      "transactions": 1222
+    },
+    {
+      "day": "2026-12-16",
+      "category": "Personal Care",
+      "revenue": 831386.0,
+      "quantity": 2964,
+      "transactions": 1580
+    },
+    {
+      "day": "2026-12-16",
+      "category": "Sports",
+      "revenue": 1350668.0,
+      "quantity": 1132,
+      "transactions": 764
+    },
+    {
+      "day": "2026-12-17",
+      "category": "Electronics",
+      "revenue": 13315878.0,
+      "quantity": 1422,
+      "transactions": 983
+    },
+    {
+      "day": "2026-12-17",
+      "category": "Fashion",
+      "revenue": 4449639.0,
+      "quantity": 2361,
+      "transactions": 1408
+    },
+    {
+      "day": "2026-12-17",
+      "category": "Grocery",
+      "revenue": 2799389.0,
+      "quantity": 13501,
+      "transactions": 5224
+    },
+    {
+      "day": "2026-12-17",
+      "category": "Home & Kitchen",
+      "revenue": 3298858.0,
+      "quantity": 3242,
+      "transactions": 1747
+    },
+    {
+      "day": "2026-12-17",
+      "category": "Personal Care",
+      "revenue": 1127695.0,
+      "quantity": 4033,
+      "transactions": 2148
+    },
+    {
+      "day": "2026-12-17",
+      "category": "Sports",
+      "revenue": 1741245.0,
+      "quantity": 1455,
+      "transactions": 988
+    },
+    {
+      "day": "2026-12-18",
+      "category": "Electronics",
+      "revenue": 14000469.0,
+      "quantity": 1531,
+      "transactions": 1045
+    },
+    {
+      "day": "2026-12-18",
+      "category": "Fashion",
+      "revenue": 5177650.0,
+      "quantity": 2750,
+      "transactions": 1628
+    },
+    {
+      "day": "2026-12-18",
+      "category": "Grocery",
+      "revenue": 3247546.0,
+      "quantity": 15561,
+      "transactions": 6024
+    },
+    {
+      "day": "2026-12-18",
+      "category": "Home & Kitchen",
+      "revenue": 3731111.0,
+      "quantity": 3589,
+      "transactions": 1953
+    },
+    {
+      "day": "2026-12-18",
+      "category": "Personal Care",
+      "revenue": 1312458.0,
+      "quantity": 4616,
+      "transactions": 2460
+    },
+    {
+      "day": "2026-12-18",
+      "category": "Sports",
+      "revenue": 2070568.0,
+      "quantity": 1732,
+      "transactions": 1152
+    },
+    {
+      "day": "2026-12-19",
+      "category": "Electronics",
+      "revenue": 19878641.0,
+      "quantity": 2059,
+      "transactions": 1422
+    },
+    {
+      "day": "2026-12-19",
+      "category": "Fashion",
+      "revenue": 6723701.0,
+      "quantity": 3699,
+      "transactions": 2214
+    },
+    {
+      "day": "2026-12-19",
+      "category": "Grocery",
+      "revenue": 4310826.0,
+      "quantity": 20792,
+      "transactions": 8015
+    },
+    {
+      "day": "2026-12-19",
+      "category": "Home & Kitchen",
+      "revenue": 4870532.0,
+      "quantity": 4868,
+      "transactions": 2613
+    },
+    {
+      "day": "2026-12-19",
+      "category": "Personal Care",
+      "revenue": 1717621.0,
+      "quantity": 6095,
+      "transactions": 3289
+    },
+    {
+      "day": "2026-12-19",
+      "category": "Sports",
+      "revenue": 2678436.0,
+      "quantity": 2264,
+      "transactions": 1523
+    },
+    {
+      "day": "2026-12-20",
+      "category": "Electronics",
+      "revenue": 19387446.0,
+      "quantity": 2154,
+      "transactions": 1458
+    },
+    {
+      "day": "2026-12-20",
+      "category": "Fashion",
+      "revenue": 7101805.0,
+      "quantity": 3895,
+      "transactions": 2292
+    },
+    {
+      "day": "2026-12-20",
+      "category": "Grocery",
+      "revenue": 4449968.0,
+      "quantity": 21291,
+      "transactions": 8285
+    },
+    {
+      "day": "2026-12-20",
+      "category": "Home & Kitchen",
+      "revenue": 4956734.0,
+      "quantity": 4866,
+      "transactions": 2623
+    },
+    {
+      "day": "2026-12-20",
+      "category": "Personal Care",
+      "revenue": 1810859.0,
+      "quantity": 6433,
+      "transactions": 3438
+    },
+    {
+      "day": "2026-12-20",
+      "category": "Sports",
+      "revenue": 2926939.0,
+      "quantity": 2461,
+      "transactions": 1631
+    }
+  ],
+  "store_category": [
+    {
+      "store": "S001",
+      "category": "Electronics",
+      "revenue": 573236.0,
+      "quantity": 64,
+      "transactions": 41
+    },
+    {
+      "store": "S001",
+      "category": "Fashion",
+      "revenue": 181297.0,
+      "quantity": 103,
+      "transactions": 60
+    },
+    {
+      "store": "S001",
+      "category": "Grocery",
+      "revenue": 119303.0,
+      "quantity": 558,
+      "transactions": 211
+    },
+    {
+      "store": "S001",
+      "category": "Home & Kitchen",
+      "revenue": 136263.0,
+      "quantity": 137,
+      "transactions": 73
+    },
+    {
+      "store": "S001",
+      "category": "Personal Care",
+      "revenue": 46806.0,
+      "quantity": 160,
+      "transactions": 89
+    },
+    {
+      "store": "S001",
+      "category": "Sports",
+      "revenue": 80032.0,
+      "quantity": 68,
+      "transactions": 45
+    },
+    {
+      "store": "S002",
+      "category": "Electronics",
+      "revenue": 626240.0,
+      "quantity": 60,
+      "transactions": 44
+    },
+    {
+      "store": "S002",
+      "category": "Fashion",
+      "revenue": 203695.0,
+      "quantity": 105,
+      "transactions": 66
+    },
+    {
+      "store": "S002",
+      "category": "Grocery",
+      "revenue": 132149.0,
+      "quantity": 679,
+      "transactions": 266
+    },
+    {
+      "store": "S002",
+      "category": "Home & Kitchen",
+      "revenue": 134968.0,
+      "quantity": 132,
+      "transactions": 70
+    },
+    {
+      "store": "S002",
+      "category": "Personal Care",
+      "revenue": 68377.0,
+      "quantity": 249,
+      "transactions": 128
+    },
+    {
+      "store": "S002",
+      "category": "Sports",
+      "revenue": 93530.0,
+      "quantity": 70,
+      "transactions": 49
+    },
+    {
+      "store": "S003",
+      "category": "Electronics",
+      "revenue": 744024.0,
+      "quantity": 76,
+      "transactions": 52
+    },
+    {
+      "store": "S003",
+      "category": "Fashion",
+      "revenue": 221783.0,
+      "quantity": 117,
+      "transactions": 71
+    },
+    {
+      "store": "S003",
+      "category": "Grocery",
+      "revenue": 140810.0,
+      "quantity": 738,
+      "transactions": 294
+    },
+    {
+      "store": "S003",
+      "category": "Home & Kitchen",
+      "revenue": 137864.0,
+      "quantity": 136,
+      "transactions": 71
+    },
+    {
+      "store": "S003",
+      "category": "Personal Care",
+      "revenue": 57621.0,
+      "quantity": 203,
+      "transactions": 108
+    },
+    {
+      "store": "S003",
+      "category": "Sports",
+      "revenue": 96812.0,
+      "quantity": 88,
+      "transactions": 61
+    },
+    {
+      "store": "S004",
+      "category": "Electronics",
+      "revenue": 1261698.0,
+      "quantity": 102,
+      "transactions": 70
+    },
+    {
+      "store": "S004",
+      "category": "Fashion",
+      "revenue": 257970.0,
+      "quantity": 130,
+      "transactions": 82
+    },
+    {
+      "store": "S004",
+      "category": "Grocery",
+      "revenue": 173351.0,
+      "quantity": 812,
+      "transactions": 309
+    },
+    {
+      "store": "S004",
+      "category": "Home & Kitchen",
+      "revenue": 172125.0,
+      "quantity": 175,
+      "transactions": 92
+    },
+    {
+      "store": "S004",
+      "category": "Personal Care",
+      "revenue": 68767.0,
+      "quantity": 255,
+      "transactions": 132
+    },
+    {
+      "store": "S004",
+      "category": "Sports",
+      "revenue": 79624.0,
+      "quantity": 76,
+      "transactions": 50
+    },
+    {
+      "store": "S005",
+      "category": "Electronics",
+      "revenue": 382450.0,
+      "quantity": 50,
+      "transactions": 31
+    },
+    {
+      "store": "S005",
+      "category": "Fashion",
+      "revenue": 164815.0,
+      "quantity": 85,
+      "transactions": 49
+    },
+    {
+      "store": "S005",
+      "category": "Grocery",
+      "revenue": 111342.0,
+      "quantity": 588,
+      "transactions": 225
+    },
+    {
+      "store": "S005",
+      "category": "Home & Kitchen",
+      "revenue": 135563.0,
+      "quantity": 137,
+      "transactions": 72
+    },
+    {
+      "store": "S005",
+      "category": "Personal Care",
+      "revenue": 41981.0,
+      "quantity": 159,
+      "transactions": 74
+    },
+    {
+      "store": "S005",
+      "category": "Sports",
+      "revenue": 58047.0,
+      "quantity": 53,
+      "transactions": 35
+    },
+    {
+      "store": "S006",
+      "category": "Electronics",
+      "revenue": 468052.0,
+      "quantity": 48,
+      "transactions": 32
+    },
+    {
+      "store": "S006",
+      "category": "Fashion",
+      "revenue": 190404.0,
+      "quantity": 96,
+      "transactions": 54
+    },
+    {
+      "store": "S006",
+      "category": "Grocery",
+      "revenue": 133441.0,
+      "quantity": 626,
+      "transactions": 246
+    },
+    {
+      "store": "S006",
+      "category": "Home & Kitchen",
+      "revenue": 118001.0,
+      "quantity": 99,
+      "transactions": 59
+    },
+    {
+      "store": "S006",
+      "category": "Personal Care",
+      "revenue": 58124.0,
+      "quantity": 206,
+      "transactions": 103
+    },
+    {
+      "store": "S006",
+      "category": "Sports",
+      "revenue": 79530.0,
+      "quantity": 70,
+      "transactions": 48
+    },
+    {
+      "store": "S007",
+      "category": "Electronics",
+      "revenue": 636731.0,
+      "quantity": 69,
+      "transactions": 46
+    },
+    {
+      "store": "S007",
+      "category": "Fashion",
+      "revenue": 217990.0,
+      "quantity": 110,
+      "transactions": 64
+    },
+    {
+      "store": "S007",
+      "category": "Grocery",
+      "revenue": 125967.0,
+      "quantity": 644,
+      "transactions": 238
+    },
+    {
+      "store": "S007",
+      "category": "Home & Kitchen",
+      "revenue": 173230.0,
+      "quantity": 170,
+      "transactions": 95
+    },
+    {
+      "store": "S007",
+      "category": "Personal Care",
+      "revenue": 67094.0,
+      "quantity": 240,
+      "transactions": 124
+    },
+    {
+      "store": "S007",
+      "category": "Sports",
+      "revenue": 94321.0,
+      "quantity": 79,
+      "transactions": 56
+    },
+    {
+      "store": "S008",
+      "category": "Electronics",
+      "revenue": 735524.0,
+      "quantity": 76,
+      "transactions": 53
+    },
+    {
+      "store": "S008",
+      "category": "Fashion",
+      "revenue": 220194.0,
+      "quantity": 106,
+      "transactions": 67
+    },
+    {
+      "store": "S008",
+      "category": "Grocery",
+      "revenue": 159342.0,
+      "quantity": 746,
+      "transactions": 294
+    },
+    {
+      "store": "S008",
+      "category": "Home & Kitchen",
+      "revenue": 150566.0,
+      "quantity": 134,
+      "transactions": 78
+    },
+    {
+      "store": "S008",
+      "category": "Personal Care",
+      "revenue": 53827.0,
+      "quantity": 189,
+      "transactions": 104
+    },
+    {
+      "store": "S008",
+      "category": "Sports",
+      "revenue": 72939.0,
+      "quantity": 61,
+      "transactions": 44
+    },
+    {
+      "store": "S009",
+      "category": "Electronics",
+      "revenue": 788016.0,
+      "quantity": 84,
+      "transactions": 55
+    },
+    {
+      "store": "S009",
+      "category": "Fashion",
+      "revenue": 258065.0,
+      "quantity": 135,
+      "transactions": 80
+    },
+    {
+      "store": "S009",
+      "category": "Grocery",
+      "revenue": 148307.0,
+      "quantity": 732,
+      "transactions": 290
+    },
+    {
+      "store": "S009",
+      "category": "Home & Kitchen",
+      "revenue": 172107.0,
+      "quantity": 193,
+      "transactions": 101
+    },
+    {
+      "store": "S009",
+      "category": "Personal Care",
+      "revenue": 56175.0,
+      "quantity": 203,
+      "transactions": 114
+    },
+    {
+      "store": "S009",
+      "category": "Sports",
+      "revenue": 102907.0,
+      "quantity": 93,
+      "transactions": 63
+    },
+    {
+      "store": "S010",
+      "category": "Electronics",
+      "revenue": 462139.0,
+      "quantity": 61,
+      "transactions": 40
+    },
+    {
+      "store": "S010",
+      "category": "Fashion",
+      "revenue": 224069.0,
+      "quantity": 131,
+      "transactions": 76
+    },
+    {
+      "store": "S010",
+      "category": "Grocery",
+      "revenue": 130165.0,
+      "quantity": 681,
+      "transactions": 263
+    },
+    {
+      "store": "S010",
+      "category": "Home & Kitchen",
+      "revenue": 149049.0,
+      "quantity": 151,
+      "transactions": 82
+    },
+    {
+      "store": "S010",
+      "category": "Personal Care",
+      "revenue": 57452.0,
+      "quantity": 210,
+      "transactions": 106
+    },
+    {
+      "store": "S010",
+      "category": "Sports",
+      "revenue": 85328.0,
+      "quantity": 72,
+      "transactions": 49
+    },
+    {
+      "store": "S011",
+      "category": "Electronics",
+      "revenue": 751327.0,
+      "quantity": 73,
+      "transactions": 54
+    },
+    {
+      "store": "S011",
+      "category": "Fashion",
+      "revenue": 239968.0,
+      "quantity": 132,
+      "transactions": 80
+    },
+    {
+      "store": "S011",
+      "category": "Grocery",
+      "revenue": 175351.0,
+      "quantity": 789,
+      "transactions": 306
+    },
+    {
+      "store": "S011",
+      "category": "Home & Kitchen",
+      "revenue": 156240.0,
+      "quantity": 160,
+      "transactions": 86
+    },
+    {
+      "store": "S011",
+      "category": "Personal Care",
+      "revenue": 56898.0,
+      "quantity": 204,
+      "transactions": 111
+    },
+    {
+      "store": "S011",
+      "category": "Sports",
+      "revenue": 95516.0,
+      "quantity": 84,
+      "transactions": 59
+    },
+    {
+      "store": "S012",
+      "category": "Electronics",
+      "revenue": 681623.0,
+      "quantity": 77,
+      "transactions": 51
+    },
+    {
+      "store": "S012",
+      "category": "Fashion",
+      "revenue": 203783.0,
+      "quantity": 117,
+      "transactions": 69
+    },
+    {
+      "store": "S012",
+      "category": "Grocery",
+      "revenue": 146882.0,
+      "quantity": 750,
+      "transactions": 278
+    },
+    {
+      "store": "S012",
+      "category": "Home & Kitchen",
+      "revenue": 214609.0,
+      "quantity": 191,
+      "transactions": 110
+    },
+    {
+      "store": "S012",
+      "category": "Personal Care",
+      "revenue": 69511.0,
+      "quantity": 243,
+      "transactions": 131
+    },
+    {
+      "store": "S012",
+      "category": "Sports",
+      "revenue": 126103.0,
+      "quantity": 97,
+      "transactions": 64
+    },
+    {
+      "store": "S013",
+      "category": "Electronics",
+      "revenue": 856712.0,
+      "quantity": 88,
+      "transactions": 59
+    },
+    {
+      "store": "S013",
+      "category": "Fashion",
+      "revenue": 224570.0,
+      "quantity": 130,
+      "transactions": 80
+    },
+    {
+      "store": "S013",
+      "category": "Grocery",
+      "revenue": 154727.0,
+      "quantity": 797,
+      "transactions": 295
+    },
+    {
+      "store": "S013",
+      "category": "Home & Kitchen",
+      "revenue": 185731.0,
+      "quantity": 169,
+      "transactions": 93
+    },
+    {
+      "store": "S013",
+      "category": "Personal Care",
+      "revenue": 58057.0,
+      "quantity": 201,
+      "transactions": 114
+    },
+    {
+      "store": "S013",
+      "category": "Sports",
+      "revenue": 72339.0,
+      "quantity": 61,
+      "transactions": 43
+    },
+    {
+      "store": "S014",
+      "category": "Electronics",
+      "revenue": 481036.0,
+      "quantity": 64,
+      "transactions": 43
+    },
+    {
+      "store": "S014",
+      "category": "Fashion",
+      "revenue": 155008.0,
+      "quantity": 92,
+      "transactions": 54
+    },
+    {
+      "store": "S014",
+      "category": "Grocery",
+      "revenue": 152781.0,
+      "quantity": 761,
+      "transactions": 292
+    },
+    {
+      "store": "S014",
+      "category": "Home & Kitchen",
+      "revenue": 136252.0,
+      "quantity": 148,
+      "transactions": 80
+    },
+    {
+      "store": "S014",
+      "category": "Personal Care",
+      "revenue": 51341.0,
+      "quantity": 197,
+      "transactions": 100
+    },
+    {
+      "store": "S014",
+      "category": "Sports",
+      "revenue": 86231.0,
+      "quantity": 69,
+      "transactions": 47
+    },
+    {
+      "store": "S015",
+      "category": "Electronics",
+      "revenue": 528544.0,
+      "quantity": 56,
+      "transactions": 38
+    },
+    {
+      "store": "S015",
+      "category": "Fashion",
+      "revenue": 162600.0,
+      "quantity": 100,
+      "transactions": 56
+    },
+    {
+      "store": "S015",
+      "category": "Grocery",
+      "revenue": 133390.0,
+      "quantity": 677,
+      "transactions": 257
+    },
+    {
+      "store": "S015",
+      "category": "Home & Kitchen",
+      "revenue": 156359.0,
+      "quantity": 141,
+      "transactions": 79
+    },
+    {
+      "store": "S015",
+      "category": "Personal Care",
+      "revenue": 59003.0,
+      "quantity": 203,
+      "transactions": 107
+    },
+    {
+      "store": "S015",
+      "category": "Sports",
+      "revenue": 69338.0,
+      "quantity": 62,
+      "transactions": 43
+    },
+    {
+      "store": "S016",
+      "category": "Electronics",
+      "revenue": 719436.0,
+      "quantity": 64,
+      "transactions": 43
+    },
+    {
+      "store": "S016",
+      "category": "Fashion",
+      "revenue": 188993.0,
+      "quantity": 107,
+      "transactions": 57
+    },
+    {
+      "store": "S016",
+      "category": "Grocery",
+      "revenue": 140713.0,
+      "quantity": 676,
+      "transactions": 268
+    },
+    {
+      "store": "S016",
+      "category": "Home & Kitchen",
+      "revenue": 178136.0,
+      "quantity": 164,
+      "transactions": 90
+    },
+    {
+      "store": "S016",
+      "category": "Personal Care",
+      "revenue": 69065.0,
+      "quantity": 247,
+      "transactions": 125
+    },
+    {
+      "store": "S016",
+      "category": "Sports",
+      "revenue": 90923.0,
+      "quantity": 77,
+      "transactions": 53
+    },
+    {
+      "store": "S017",
+      "category": "Electronics",
+      "revenue": 505549.0,
+      "quantity": 51,
+      "transactions": 35
+    },
+    {
+      "store": "S017",
+      "category": "Fashion",
+      "revenue": 168722.0,
+      "quantity": 78,
+      "transactions": 49
+    },
+    {
+      "store": "S017",
+      "category": "Grocery",
+      "revenue": 117770.0,
+      "quantity": 589,
+      "transactions": 238
+    },
+    {
+      "store": "S017",
+      "category": "Home & Kitchen",
+      "revenue": 136563.0,
+      "quantity": 137,
+      "transactions": 76
+    },
+    {
+      "store": "S017",
+      "category": "Personal Care",
+      "revenue": 49878.0,
+      "quantity": 186,
+      "transactions": 89
+    },
+    {
+      "store": "S017",
+      "category": "Sports",
+      "revenue": 59446.0,
+      "quantity": 54,
+      "transactions": 40
+    },
+    {
+      "store": "S018",
+      "category": "Electronics",
+      "revenue": 494924.0,
+      "quantity": 76,
+      "transactions": 52
+    },
+    {
+      "store": "S018",
+      "category": "Fashion",
+      "revenue": 256154.0,
+      "quantity": 146,
+      "transactions": 85
+    },
+    {
+      "store": "S018",
+      "category": "Grocery",
+      "revenue": 153665.0,
+      "quantity": 692,
+      "transactions": 271
+    },
+    {
+      "store": "S018",
+      "category": "Home & Kitchen",
+      "revenue": 197486.0,
+      "quantity": 214,
+      "transactions": 112
+    },
+    {
+      "store": "S018",
+      "category": "Personal Care",
+      "revenue": 62776.0,
+      "quantity": 230,
+      "transactions": 124
+    },
+    {
+      "store": "S018",
+      "category": "Sports",
+      "revenue": 94122.0,
+      "quantity": 78,
+      "transactions": 51
+    },
+    {
+      "store": "S019",
+      "category": "Electronics",
+      "revenue": 443658.0,
+      "quantity": 42,
+      "transactions": 31
+    },
+    {
+      "store": "S019",
+      "category": "Fashion",
+      "revenue": 233668.0,
+      "quantity": 132,
+      "transactions": 80
+    },
+    {
+      "store": "S019",
+      "category": "Grocery",
+      "revenue": 152618.0,
+      "quantity": 700,
+      "transactions": 264
+    },
+    {
+      "store": "S019",
+      "category": "Home & Kitchen",
+      "revenue": 169945.0,
+      "quantity": 155,
+      "transactions": 90
+    },
+    {
+      "store": "S019",
+      "category": "Personal Care",
+      "revenue": 58444.0,
+      "quantity": 212,
+      "transactions": 109
+    },
+    {
+      "store": "S019",
+      "category": "Sports",
+      "revenue": 102919.0,
+      "quantity": 81,
+      "transactions": 54
+    },
+    {
+      "store": "S020",
+      "category": "Electronics",
+      "revenue": 713720.0,
+      "quantity": 80,
+      "transactions": 55
+    },
+    {
+      "store": "S020",
+      "category": "Fashion",
+      "revenue": 263843.0,
+      "quantity": 157,
+      "transactions": 86
+    },
+    {
+      "store": "S020",
+      "category": "Grocery",
+      "revenue": 172493.0,
+      "quantity": 787,
+      "transactions": 311
+    },
+    {
+      "store": "S020",
+      "category": "Home & Kitchen",
+      "revenue": 195412.0,
+      "quantity": 188,
+      "transactions": 104
+    },
+    {
+      "store": "S020",
+      "category": "Personal Care",
+      "revenue": 72275.0,
+      "quantity": 259,
+      "transactions": 142
+    },
+    {
+      "store": "S020",
+      "category": "Sports",
+      "revenue": 108011.0,
+      "quantity": 89,
+      "transactions": 58
+    },
+    {
+      "store": "S021",
+      "category": "Electronics",
+      "revenue": 1070423.0,
+      "quantity": 77,
+      "transactions": 56
+    },
+    {
+      "store": "S021",
+      "category": "Fashion",
+      "revenue": 237867.0,
+      "quantity": 133,
+      "transactions": 81
+    },
+    {
+      "store": "S021",
+      "category": "Grocery",
+      "revenue": 167189.0,
+      "quantity": 769,
+      "transactions": 301
+    },
+    {
+      "store": "S021",
+      "category": "Home & Kitchen",
+      "revenue": 136574.0,
+      "quantity": 126,
+      "transactions": 75
+    },
+    {
+      "store": "S021",
+      "category": "Personal Care",
+      "revenue": 60996.0,
+      "quantity": 220,
+      "transactions": 115
+    },
+    {
+      "store": "S021",
+      "category": "Sports",
+      "revenue": 90017.0,
+      "quantity": 83,
+      "transactions": 55
+    },
+    {
+      "store": "S022",
+      "category": "Electronics",
+      "revenue": 744718.0,
+      "quantity": 82,
+      "transactions": 51
+    },
+    {
+      "store": "S022",
+      "category": "Fashion",
+      "revenue": 218586.0,
+      "quantity": 114,
+      "transactions": 69
+    },
+    {
+      "store": "S022",
+      "category": "Grocery",
+      "revenue": 132050.0,
+      "quantity": 668,
+      "transactions": 263
+    },
+    {
+      "store": "S022",
+      "category": "Home & Kitchen",
+      "revenue": 179530.0,
+      "quantity": 170,
+      "transactions": 90
+    },
+    {
+      "store": "S022",
+      "category": "Personal Care",
+      "revenue": 60468.0,
+      "quantity": 214,
+      "transactions": 109
+    },
+    {
+      "store": "S022",
+      "category": "Sports",
+      "revenue": 81128.0,
+      "quantity": 72,
+      "transactions": 48
+    },
+    {
+      "store": "S023",
+      "category": "Electronics",
+      "revenue": 400651.0,
+      "quantity": 49,
+      "transactions": 37
+    },
+    {
+      "store": "S023",
+      "category": "Fashion",
+      "revenue": 170009.0,
+      "quantity": 91,
+      "transactions": 58
+    },
+    {
+      "store": "S023",
+      "category": "Grocery",
+      "revenue": 130029.0,
+      "quantity": 606,
+      "transactions": 243
+    },
+    {
+      "store": "S023",
+      "category": "Home & Kitchen",
+      "revenue": 117073.0,
+      "quantity": 127,
+      "transactions": 63
+    },
+    {
+      "store": "S023",
+      "category": "Personal Care",
+      "revenue": 47059.0,
+      "quantity": 165,
+      "transactions": 88
+    },
+    {
+      "store": "S023",
+      "category": "Sports",
+      "revenue": 83634.0,
+      "quantity": 66,
+      "transactions": 43
+    },
+    {
+      "store": "S024",
+      "category": "Electronics",
+      "revenue": 316951.0,
+      "quantity": 49,
+      "transactions": 34
+    },
+    {
+      "store": "S024",
+      "category": "Fashion",
+      "revenue": 161610.0,
+      "quantity": 90,
+      "transactions": 54
+    },
+    {
+      "store": "S024",
+      "category": "Grocery",
+      "revenue": 110874.0,
+      "quantity": 531,
+      "transactions": 210
+    },
+    {
+      "store": "S024",
+      "category": "Home & Kitchen",
+      "revenue": 137852.0,
+      "quantity": 148,
+      "transactions": 74
+    },
+    {
+      "store": "S024",
+      "category": "Personal Care",
+      "revenue": 43674.0,
+      "quantity": 150,
+      "transactions": 84
+    },
+    {
+      "store": "S024",
+      "category": "Sports",
+      "revenue": 78836.0,
+      "quantity": 64,
+      "transactions": 45
+    },
+    {
+      "store": "S025",
+      "category": "Electronics",
+      "revenue": 652935.0,
+      "quantity": 65,
+      "transactions": 45
+    },
+    {
+      "store": "S025",
+      "category": "Fashion",
+      "revenue": 286739.0,
+      "quantity": 161,
+      "transactions": 97
+    },
+    {
+      "store": "S025",
+      "category": "Grocery",
+      "revenue": 168946.0,
+      "quantity": 774,
+      "transactions": 305
+    },
+    {
+      "store": "S025",
+      "category": "Home & Kitchen",
+      "revenue": 190213.0,
+      "quantity": 187,
+      "transactions": 104
+    },
+    {
+      "store": "S025",
+      "category": "Personal Care",
+      "revenue": 73663.0,
+      "quantity": 265,
+      "transactions": 141
+    },
+    {
+      "store": "S025",
+      "category": "Sports",
+      "revenue": 94223.0,
+      "quantity": 77,
+      "transactions": 48
+    },
+    {
+      "store": "S026",
+      "category": "Electronics",
+      "revenue": 826707.0,
+      "quantity": 93,
+      "transactions": 60
+    },
+    {
+      "store": "S026",
+      "category": "Fashion",
+      "revenue": 277661.0,
+      "quantity": 139,
+      "transactions": 81
+    },
+    {
+      "store": "S026",
+      "category": "Grocery",
+      "revenue": 153137.0,
+      "quantity": 775,
+      "transactions": 304
+    },
+    {
+      "store": "S026",
+      "category": "Home & Kitchen",
+      "revenue": 197513.0,
+      "quantity": 187,
+      "transactions": 101
+    },
+    {
+      "store": "S026",
+      "category": "Personal Care",
+      "revenue": 75247.0,
+      "quantity": 277,
+      "transactions": 146
+    },
+    {
+      "store": "S026",
+      "category": "Sports",
+      "revenue": 120793.0,
+      "quantity": 107,
+      "transactions": 67
+    },
+    {
+      "store": "S027",
+      "category": "Electronics",
+      "revenue": 738015.0,
+      "quantity": 85,
+      "transactions": 57
+    },
+    {
+      "store": "S027",
+      "category": "Fashion",
+      "revenue": 255160.0,
+      "quantity": 140,
+      "transactions": 84
+    },
+    {
+      "store": "S027",
+      "category": "Grocery",
+      "revenue": 170254.0,
+      "quantity": 828,
+      "transactions": 311
+    },
+    {
+      "store": "S027",
+      "category": "Home & Kitchen",
+      "revenue": 193406.0,
+      "quantity": 194,
+      "transactions": 103
+    },
+    {
+      "store": "S027",
+      "category": "Personal Care",
+      "revenue": 61837.0,
+      "quantity": 221,
+      "transactions": 113
+    },
+    {
+      "store": "S027",
+      "category": "Sports",
+      "revenue": 114800.0,
+      "quantity": 100,
+      "transactions": 63
+    },
+    {
+      "store": "S028",
+      "category": "Electronics",
+      "revenue": 738823.0,
+      "quantity": 77,
+      "transactions": 53
+    },
+    {
+      "store": "S028",
+      "category": "Fashion",
+      "revenue": 224075.0,
+      "quantity": 125,
+      "transactions": 72
+    },
+    {
+      "store": "S028",
+      "category": "Grocery",
+      "revenue": 169297.0,
+      "quantity": 904,
+      "transactions": 340
+    },
+    {
+      "store": "S028",
+      "category": "Home & Kitchen",
+      "revenue": 204135.0,
+      "quantity": 165,
+      "transactions": 99
+    },
+    {
+      "store": "S028",
+      "category": "Personal Care",
+      "revenue": 69702.0,
+      "quantity": 250,
+      "transactions": 128
+    },
+    {
+      "store": "S028",
+      "category": "Sports",
+      "revenue": 131998.0,
+      "quantity": 102,
+      "transactions": 72
+    },
+    {
+      "store": "S029",
+      "category": "Electronics",
+      "revenue": 510439.0,
+      "quantity": 61,
+      "transactions": 38
+    },
+    {
+      "store": "S029",
+      "category": "Fashion",
+      "revenue": 229184.0,
+      "quantity": 116,
+      "transactions": 69
+    },
+    {
+      "store": "S029",
+      "category": "Grocery",
+      "revenue": 136892.0,
+      "quantity": 692,
+      "transactions": 255
+    },
+    {
+      "store": "S029",
+      "category": "Home & Kitchen",
+      "revenue": 138448.0,
+      "quantity": 152,
+      "transactions": 77
+    },
+    {
+      "store": "S029",
+      "category": "Personal Care",
+      "revenue": 52292.0,
+      "quantity": 186,
+      "transactions": 102
+    },
+    {
+      "store": "S029",
+      "category": "Sports",
+      "revenue": 97116.0,
+      "quantity": 84,
+      "transactions": 56
+    },
+    {
+      "store": "S030",
+      "category": "Electronics",
+      "revenue": 581138.0,
+      "quantity": 62,
+      "transactions": 40
+    },
+    {
+      "store": "S030",
+      "category": "Fashion",
+      "revenue": 147508.0,
+      "quantity": 92,
+      "transactions": 49
+    },
+    {
+      "store": "S030",
+      "category": "Grocery",
+      "revenue": 96809.0,
+      "quantity": 515,
+      "transactions": 186
+    },
+    {
+      "store": "S030",
+      "category": "Home & Kitchen",
+      "revenue": 121194.0,
+      "quantity": 106,
+      "transactions": 63
+    },
+    {
+      "store": "S030",
+      "category": "Personal Care",
+      "revenue": 38999.0,
+      "quantity": 141,
+      "transactions": 74
+    },
+    {
+      "store": "S030",
+      "category": "Sports",
+      "revenue": 61549.0,
+      "quantity": 51,
+      "transactions": 36
+    },
+    {
+      "store": "S031",
+      "category": "Electronics",
+      "revenue": 535940.0,
+      "quantity": 60,
+      "transactions": 41
+    },
+    {
+      "store": "S031",
+      "category": "Fashion",
+      "revenue": 191009.0,
+      "quantity": 91,
+      "transactions": 57
+    },
+    {
+      "store": "S031",
+      "category": "Grocery",
+      "revenue": 121903.0,
+      "quantity": 541,
+      "transactions": 215
+    },
+    {
+      "store": "S031",
+      "category": "Home & Kitchen",
+      "revenue": 108795.0,
+      "quantity": 105,
+      "transactions": 55
+    },
+    {
+      "store": "S031",
+      "category": "Personal Care",
+      "revenue": 43986.0,
+      "quantity": 154,
+      "transactions": 87
+    },
+    {
+      "store": "S031",
+      "category": "Sports",
+      "revenue": 76632.0,
+      "quantity": 68,
+      "transactions": 46
+    },
+    {
+      "store": "S032",
+      "category": "Electronics",
+      "revenue": 626631.0,
+      "quantity": 69,
+      "transactions": 47
+    },
+    {
+      "store": "S032",
+      "category": "Fashion",
+      "revenue": 211778.0,
+      "quantity": 122,
+      "transactions": 76
+    },
+    {
+      "store": "S032",
+      "category": "Grocery",
+      "revenue": 130588.0,
+      "quantity": 675,
+      "transactions": 274
+    },
+    {
+      "store": "S032",
+      "category": "Home & Kitchen",
+      "revenue": 176326.0,
+      "quantity": 174,
+      "transactions": 85
+    },
+    {
+      "store": "S032",
+      "category": "Personal Care",
+      "revenue": 56456.0,
+      "quantity": 192,
+      "transactions": 108
+    },
+    {
+      "store": "S032",
+      "category": "Sports",
+      "revenue": 106310.0,
+      "quantity": 90,
+      "transactions": 61
+    },
+    {
+      "store": "S033",
+      "category": "Electronics",
+      "revenue": 451431.0,
+      "quantity": 69,
+      "transactions": 45
+    },
+    {
+      "store": "S033",
+      "category": "Fashion",
+      "revenue": 202878.0,
+      "quantity": 122,
+      "transactions": 65
+    },
+    {
+      "store": "S033",
+      "category": "Grocery",
+      "revenue": 125427.0,
+      "quantity": 599,
+      "transactions": 229
+    },
+    {
+      "store": "S033",
+      "category": "Home & Kitchen",
+      "revenue": 175223.0,
+      "quantity": 177,
+      "transactions": 93
+    },
+    {
+      "store": "S033",
+      "category": "Personal Care",
+      "revenue": 38359.0,
+      "quantity": 141,
+      "transactions": 77
+    },
+    {
+      "store": "S033",
+      "category": "Sports",
+      "revenue": 79331.0,
+      "quantity": 69,
+      "transactions": 44
+    },
+    {
+      "store": "S034",
+      "category": "Electronics",
+      "revenue": 699239.0,
+      "quantity": 61,
+      "transactions": 47
+    },
+    {
+      "store": "S034",
+      "category": "Fashion",
+      "revenue": 189306.0,
+      "quantity": 94,
+      "transactions": 53
+    },
+    {
+      "store": "S034",
+      "category": "Grocery",
+      "revenue": 112949.0,
+      "quantity": 566,
+      "transactions": 210
+    },
+    {
+      "store": "S034",
+      "category": "Home & Kitchen",
+      "revenue": 145548.0,
+      "quantity": 152,
+      "transactions": 84
+    },
+    {
+      "store": "S034",
+      "category": "Personal Care",
+      "revenue": 55179.0,
+      "quantity": 185,
+      "transactions": 98
+    },
+    {
+      "store": "S034",
+      "category": "Sports",
+      "revenue": 77831.0,
+      "quantity": 69,
+      "transactions": 46
+    },
+    {
+      "store": "S035",
+      "category": "Electronics",
+      "revenue": 717513.0,
+      "quantity": 87,
+      "transactions": 60
+    },
+    {
+      "store": "S035",
+      "category": "Fashion",
+      "revenue": 236671.0,
+      "quantity": 129,
+      "transactions": 79
+    },
+    {
+      "store": "S035",
+      "category": "Grocery",
+      "revenue": 157613.0,
+      "quantity": 794,
+      "transactions": 302
+    },
+    {
+      "store": "S035",
+      "category": "Home & Kitchen",
+      "revenue": 201121.0,
+      "quantity": 179,
+      "transactions": 102
+    },
+    {
+      "store": "S035",
+      "category": "Personal Care",
+      "revenue": 67709.0,
+      "quantity": 229,
+      "transactions": 126
+    },
+    {
+      "store": "S035",
+      "category": "Sports",
+      "revenue": 123107.0,
+      "quantity": 93,
+      "transactions": 64
+    },
+    {
+      "store": "S036",
+      "category": "Electronics",
+      "revenue": 808123.0,
+      "quantity": 77,
+      "transactions": 54
+    },
+    {
+      "store": "S036",
+      "category": "Fashion",
+      "revenue": 282962.0,
+      "quantity": 138,
+      "transactions": 83
+    },
+    {
+      "store": "S036",
+      "category": "Grocery",
+      "revenue": 131387.0,
+      "quantity": 669,
+      "transactions": 260
+    },
+    {
+      "store": "S036",
+      "category": "Home & Kitchen",
+      "revenue": 171334.0,
+      "quantity": 166,
+      "transactions": 86
+    },
+    {
+      "store": "S036",
+      "category": "Personal Care",
+      "revenue": 65647.0,
+      "quantity": 235,
+      "transactions": 120
+    },
+    {
+      "store": "S036",
+      "category": "Sports",
+      "revenue": 91114.0,
+      "quantity": 86,
+      "transactions": 58
+    },
+    {
+      "store": "S037",
+      "category": "Electronics",
+      "revenue": 613433.0,
+      "quantity": 67,
+      "transactions": 43
+    },
+    {
+      "store": "S037",
+      "category": "Fashion",
+      "revenue": 256487.0,
+      "quantity": 113,
+      "transactions": 66
+    },
+    {
+      "store": "S037",
+      "category": "Grocery",
+      "revenue": 144027.0,
+      "quantity": 675,
+      "transactions": 259
+    },
+    {
+      "store": "S037",
+      "category": "Home & Kitchen",
+      "revenue": 170744.0,
+      "quantity": 156,
+      "transactions": 85
+    },
+    {
+      "store": "S037",
+      "category": "Personal Care",
+      "revenue": 63687.0,
+      "quantity": 231,
+      "transactions": 121
+    },
+    {
+      "store": "S037",
+      "category": "Sports",
+      "revenue": 83737.0,
+      "quantity": 63,
+      "transactions": 44
+    },
+    {
+      "store": "S038",
+      "category": "Electronics",
+      "revenue": 528334.0,
+      "quantity": 66,
+      "transactions": 43
+    },
+    {
+      "store": "S038",
+      "category": "Fashion",
+      "revenue": 164022.0,
+      "quantity": 78,
+      "transactions": 50
+    },
+    {
+      "store": "S038",
+      "category": "Grocery",
+      "revenue": 99788.0,
+      "quantity": 537,
+      "transactions": 196
+    },
+    {
+      "store": "S038",
+      "category": "Home & Kitchen",
+      "revenue": 108989.0,
+      "quantity": 111,
+      "transactions": 53
+    },
+    {
+      "store": "S038",
+      "category": "Personal Care",
+      "revenue": 43148.0,
+      "quantity": 162,
+      "transactions": 87
+    },
+    {
+      "store": "S038",
+      "category": "Sports",
+      "revenue": 65236.0,
+      "quantity": 64,
+      "transactions": 43
+    },
+    {
+      "store": "S039",
+      "category": "Electronics",
+      "revenue": 910616.0,
+      "quantity": 84,
+      "transactions": 60
+    },
+    {
+      "store": "S039",
+      "category": "Fashion",
+      "revenue": 245284.0,
+      "quantity": 116,
+      "transactions": 70
+    },
+    {
+      "store": "S039",
+      "category": "Grocery",
+      "revenue": 145751.0,
+      "quantity": 679,
+      "transactions": 270
+    },
+    {
+      "store": "S039",
+      "category": "Home & Kitchen",
+      "revenue": 178312.0,
+      "quantity": 188,
+      "transactions": 94
+    },
+    {
+      "store": "S039",
+      "category": "Personal Care",
+      "revenue": 59742.0,
+      "quantity": 204,
+      "transactions": 117
+    },
+    {
+      "store": "S039",
+      "category": "Sports",
+      "revenue": 101917.0,
+      "quantity": 83,
+      "transactions": 58
+    },
+    {
+      "store": "S040",
+      "category": "Electronics",
+      "revenue": 458557.0,
+      "quantity": 43,
+      "transactions": 33
+    },
+    {
+      "store": "S040",
+      "category": "Fashion",
+      "revenue": 157007.0,
+      "quantity": 93,
+      "transactions": 56
+    },
+    {
+      "store": "S040",
+      "category": "Grocery",
+      "revenue": 126855.0,
+      "quantity": 547,
+      "transactions": 221
+    },
+    {
+      "store": "S040",
+      "category": "Home & Kitchen",
+      "revenue": 165860.0,
+      "quantity": 140,
+      "transactions": 80
+    },
+    {
+      "store": "S040",
+      "category": "Personal Care",
+      "revenue": 55959.0,
+      "quantity": 199,
+      "transactions": 102
+    },
+    {
+      "store": "S040",
+      "category": "Sports",
+      "revenue": 116101.0,
+      "quantity": 99,
+      "transactions": 63
+    },
+    {
+      "store": "S041",
+      "category": "Electronics",
+      "revenue": 533226.0,
+      "quantity": 74,
+      "transactions": 48
+    },
+    {
+      "store": "S041",
+      "category": "Fashion",
+      "revenue": 244670.0,
+      "quantity": 130,
+      "transactions": 77
+    },
+    {
+      "store": "S041",
+      "category": "Grocery",
+      "revenue": 138218.0,
+      "quantity": 659,
+      "transactions": 258
+    },
+    {
+      "store": "S041",
+      "category": "Home & Kitchen",
+      "revenue": 146154.0,
+      "quantity": 146,
+      "transactions": 77
+    },
+    {
+      "store": "S041",
+      "category": "Personal Care",
+      "revenue": 50743.0,
+      "quantity": 177,
+      "transactions": 94
+    },
+    {
+      "store": "S041",
+      "category": "Sports",
+      "revenue": 101416.0,
+      "quantity": 84,
+      "transactions": 57
+    },
+    {
+      "store": "S042",
+      "category": "Electronics",
+      "revenue": 614226.0,
+      "quantity": 74,
+      "transactions": 51
+    },
+    {
+      "store": "S042",
+      "category": "Fashion",
+      "revenue": 225573.0,
+      "quantity": 127,
+      "transactions": 76
+    },
+    {
+      "store": "S042",
+      "category": "Grocery",
+      "revenue": 139308.0,
+      "quantity": 657,
+      "transactions": 259
+    },
+    {
+      "store": "S042",
+      "category": "Home & Kitchen",
+      "revenue": 170842.0,
+      "quantity": 158,
+      "transactions": 89
+    },
+    {
+      "store": "S042",
+      "category": "Personal Care",
+      "revenue": 55169.0,
+      "quantity": 199,
+      "transactions": 103
+    },
+    {
+      "store": "S042",
+      "category": "Sports",
+      "revenue": 69846.0,
+      "quantity": 54,
+      "transactions": 36
+    },
+    {
+      "store": "S043",
+      "category": "Electronics",
+      "revenue": 761618.0,
+      "quantity": 82,
+      "transactions": 54
+    },
+    {
+      "store": "S043",
+      "category": "Fashion",
+      "revenue": 222068.0,
+      "quantity": 132,
+      "transactions": 80
+    },
+    {
+      "store": "S043",
+      "category": "Grocery",
+      "revenue": 158491.0,
+      "quantity": 715,
+      "transactions": 283
+    },
+    {
+      "store": "S043",
+      "category": "Home & Kitchen",
+      "revenue": 176640.0,
+      "quantity": 160,
+      "transactions": 92
+    },
+    {
+      "store": "S043",
+      "category": "Personal Care",
+      "revenue": 70293.0,
+      "quantity": 245,
+      "transactions": 133
+    },
+    {
+      "store": "S043",
+      "category": "Sports",
+      "revenue": 77829.0,
+      "quantity": 71,
+      "transactions": 49
+    },
+    {
+      "store": "S044",
+      "category": "Electronics",
+      "revenue": 445147.0,
+      "quantity": 53,
+      "transactions": 39
+    },
+    {
+      "store": "S044",
+      "category": "Fashion",
+      "revenue": 247271.0,
+      "quantity": 129,
+      "transactions": 78
+    },
+    {
+      "store": "S044",
+      "category": "Grocery",
+      "revenue": 155206.0,
+      "quantity": 788,
+      "transactions": 287
+    },
+    {
+      "store": "S044",
+      "category": "Home & Kitchen",
+      "revenue": 159647.0,
+      "quantity": 153,
+      "transactions": 84
+    },
+    {
+      "store": "S044",
+      "category": "Personal Care",
+      "revenue": 66424.0,
+      "quantity": 228,
+      "transactions": 121
+    },
+    {
+      "store": "S044",
+      "category": "Sports",
+      "revenue": 77025.0,
+      "quantity": 75,
+      "transactions": 51
+    },
+    {
+      "store": "S045",
+      "category": "Electronics",
+      "revenue": 730731.0,
+      "quantity": 69,
+      "transactions": 46
+    },
+    {
+      "store": "S045",
+      "category": "Fashion",
+      "revenue": 210696.0,
+      "quantity": 104,
+      "transactions": 59
+    },
+    {
+      "store": "S045",
+      "category": "Grocery",
+      "revenue": 134066.0,
+      "quantity": 638,
+      "transactions": 237
+    },
+    {
+      "store": "S045",
+      "category": "Home & Kitchen",
+      "revenue": 149859.0,
+      "quantity": 141,
+      "transactions": 81
+    },
+    {
+      "store": "S045",
+      "category": "Personal Care",
+      "revenue": 45839.0,
+      "quantity": 171,
+      "transactions": 89
+    },
+    {
+      "store": "S045",
+      "category": "Sports",
+      "revenue": 86034.0,
+      "quantity": 66,
+      "transactions": 46
+    },
+    {
+      "store": "S046",
+      "category": "Electronics",
+      "revenue": 616938.0,
+      "quantity": 62,
+      "transactions": 44
+    },
+    {
+      "store": "S046",
+      "category": "Fashion",
+      "revenue": 258461.0,
+      "quantity": 139,
+      "transactions": 75
+    },
+    {
+      "store": "S046",
+      "category": "Grocery",
+      "revenue": 146714.0,
+      "quantity": 684,
+      "transactions": 267
+    },
+    {
+      "store": "S046",
+      "category": "Home & Kitchen",
+      "revenue": 151542.0,
+      "quantity": 158,
+      "transactions": 84
+    },
+    {
+      "store": "S046",
+      "category": "Personal Care",
+      "revenue": 66757.0,
+      "quantity": 229,
+      "transactions": 120
+    },
+    {
+      "store": "S046",
+      "category": "Sports",
+      "revenue": 97920.0,
+      "quantity": 80,
+      "transactions": 56
+    },
+    {
+      "store": "S047",
+      "category": "Electronics",
+      "revenue": 682530.0,
+      "quantity": 70,
+      "transactions": 50
+    },
+    {
+      "store": "S047",
+      "category": "Fashion",
+      "revenue": 266650.0,
+      "quantity": 150,
+      "transactions": 89
+    },
+    {
+      "store": "S047",
+      "category": "Grocery",
+      "revenue": 157480.0,
+      "quantity": 739,
+      "transactions": 288
+    },
+    {
+      "store": "S047",
+      "category": "Home & Kitchen",
+      "revenue": 192920.0,
+      "quantity": 180,
+      "transactions": 106
+    },
+    {
+      "store": "S047",
+      "category": "Personal Care",
+      "revenue": 63103.0,
+      "quantity": 221,
+      "transactions": 118
+    },
+    {
+      "store": "S047",
+      "category": "Sports",
+      "revenue": 94424.0,
+      "quantity": 76,
+      "transactions": 53
+    },
+    {
+      "store": "S048",
+      "category": "Electronics",
+      "revenue": 491941.0,
+      "quantity": 59,
+      "transactions": 40
+    },
+    {
+      "store": "S048",
+      "category": "Fashion",
+      "revenue": 276053.0,
+      "quantity": 147,
+      "transactions": 93
+    },
+    {
+      "store": "S048",
+      "category": "Grocery",
+      "revenue": 147389.0,
+      "quantity": 770,
+      "transactions": 286
+    },
+    {
+      "store": "S048",
+      "category": "Home & Kitchen",
+      "revenue": 202310.0,
+      "quantity": 190,
+      "transactions": 102
+    },
+    {
+      "store": "S048",
+      "category": "Personal Care",
+      "revenue": 72027.0,
+      "quantity": 251,
+      "transactions": 135
+    },
+    {
+      "store": "S048",
+      "category": "Sports",
+      "revenue": 116911.0,
+      "quantity": 89,
+      "transactions": 56
+    },
+    {
+      "store": "S049",
+      "category": "Electronics",
+      "revenue": 516835.0,
+      "quantity": 65,
+      "transactions": 47
+    },
+    {
+      "store": "S049",
+      "category": "Fashion",
+      "revenue": 196294.0,
+      "quantity": 106,
+      "transactions": 63
+    },
+    {
+      "store": "S049",
+      "category": "Grocery",
+      "revenue": 164442.0,
+      "quantity": 665,
+      "transactions": 267
+    },
+    {
+      "store": "S049",
+      "category": "Home & Kitchen",
+      "revenue": 164719.0,
+      "quantity": 181,
+      "transactions": 90
+    },
+    {
+      "store": "S049",
+      "category": "Personal Care",
+      "revenue": 57419.0,
+      "quantity": 197,
+      "transactions": 106
+    },
+    {
+      "store": "S049",
+      "category": "Sports",
+      "revenue": 86426.0,
+      "quantity": 74,
+      "transactions": 48
+    },
+    {
+      "store": "S050",
+      "category": "Electronics",
+      "revenue": 730219.0,
+      "quantity": 81,
+      "transactions": 59
+    },
+    {
+      "store": "S050",
+      "category": "Fashion",
+      "revenue": 255869.0,
+      "quantity": 131,
+      "transactions": 81
+    },
+    {
+      "store": "S050",
+      "category": "Grocery",
+      "revenue": 167459.0,
+      "quantity": 870,
+      "transactions": 329
+    },
+    {
+      "store": "S050",
+      "category": "Home & Kitchen",
+      "revenue": 200701.0,
+      "quantity": 199,
+      "transactions": 101
+    },
+    {
+      "store": "S050",
+      "category": "Personal Care",
+      "revenue": 82661.0,
+      "quantity": 319,
+      "transactions": 163
+    },
+    {
+      "store": "S050",
+      "category": "Sports",
+      "revenue": 103308.0,
+      "quantity": 92,
+      "transactions": 59
+    },
+    {
+      "store": "S051",
+      "category": "Electronics",
+      "revenue": 638639.0,
+      "quantity": 61,
+      "transactions": 44
+    },
+    {
+      "store": "S051",
+      "category": "Fashion",
+      "revenue": 180100.0,
+      "quantity": 100,
+      "transactions": 62
+    },
+    {
+      "store": "S051",
+      "category": "Grocery",
+      "revenue": 127083.0,
+      "quantity": 611,
+      "transactions": 236
+    },
+    {
+      "store": "S051",
+      "category": "Home & Kitchen",
+      "revenue": 141880.0,
+      "quantity": 120,
+      "transactions": 72
+    },
+    {
+      "store": "S051",
+      "category": "Personal Care",
+      "revenue": 58161.0,
+      "quantity": 203,
+      "transactions": 111
+    },
+    {
+      "store": "S051",
+      "category": "Sports",
+      "revenue": 84627.0,
+      "quantity": 73,
+      "transactions": 52
+    },
+    {
+      "store": "S052",
+      "category": "Electronics",
+      "revenue": 535641.0,
+      "quantity": 59,
+      "transactions": 39
+    },
+    {
+      "store": "S052",
+      "category": "Fashion",
+      "revenue": 228673.0,
+      "quantity": 127,
+      "transactions": 80
+    },
+    {
+      "store": "S052",
+      "category": "Grocery",
+      "revenue": 146162.0,
+      "quantity": 660,
+      "transactions": 253
+    },
+    {
+      "store": "S052",
+      "category": "Home & Kitchen",
+      "revenue": 179945.0,
+      "quantity": 155,
+      "transactions": 83
+    },
+    {
+      "store": "S052",
+      "category": "Personal Care",
+      "revenue": 62622.0,
+      "quantity": 218,
+      "transactions": 110
+    },
+    {
+      "store": "S052",
+      "category": "Sports",
+      "revenue": 80732.0,
+      "quantity": 68,
+      "transactions": 47
+    },
+    {
+      "store": "S053",
+      "category": "Electronics",
+      "revenue": 921021.0,
+      "quantity": 79,
+      "transactions": 55
+    },
+    {
+      "store": "S053",
+      "category": "Fashion",
+      "revenue": 271546.0,
+      "quantity": 154,
+      "transactions": 92
+    },
+    {
+      "store": "S053",
+      "category": "Grocery",
+      "revenue": 185972.0,
+      "quantity": 788,
+      "transactions": 316
+    },
+    {
+      "store": "S053",
+      "category": "Home & Kitchen",
+      "revenue": 189616.0,
+      "quantity": 184,
+      "transactions": 100
+    },
+    {
+      "store": "S053",
+      "category": "Personal Care",
+      "revenue": 89960.0,
+      "quantity": 326,
+      "transactions": 167
+    },
+    {
+      "store": "S053",
+      "category": "Sports",
+      "revenue": 109904.0,
+      "quantity": 96,
+      "transactions": 67
+    },
+    {
+      "store": "S054",
+      "category": "Electronics",
+      "revenue": 554024.0,
+      "quantity": 76,
+      "transactions": 48
+    },
+    {
+      "store": "S054",
+      "category": "Fashion",
+      "revenue": 284742.0,
+      "quantity": 158,
+      "transactions": 89
+    },
+    {
+      "store": "S054",
+      "category": "Grocery",
+      "revenue": 163861.0,
+      "quantity": 763,
+      "transactions": 280
+    },
+    {
+      "store": "S054",
+      "category": "Home & Kitchen",
+      "revenue": 169533.0,
+      "quantity": 167,
+      "transactions": 87
+    },
+    {
+      "store": "S054",
+      "category": "Personal Care",
+      "revenue": 49095.0,
+      "quantity": 171,
+      "transactions": 101
+    },
+    {
+      "store": "S054",
+      "category": "Sports",
+      "revenue": 89225.0,
+      "quantity": 75,
+      "transactions": 55
+    },
+    {
+      "store": "S055",
+      "category": "Electronics",
+      "revenue": 598928.0,
+      "quantity": 72,
+      "transactions": 52
+    },
+    {
+      "store": "S055",
+      "category": "Fashion",
+      "revenue": 221480.0,
+      "quantity": 120,
+      "transactions": 76
+    },
+    {
+      "store": "S055",
+      "category": "Grocery",
+      "revenue": 135644.0,
+      "quantity": 668,
+      "transactions": 253
+    },
+    {
+      "store": "S055",
+      "category": "Home & Kitchen",
+      "revenue": 173618.0,
+      "quantity": 182,
+      "transactions": 96
+    },
+    {
+      "store": "S055",
+      "category": "Personal Care",
+      "revenue": 67368.0,
+      "quantity": 242,
+      "transactions": 126
+    },
+    {
+      "store": "S055",
+      "category": "Sports",
+      "revenue": 85330.0,
+      "quantity": 70,
+      "transactions": 47
+    },
+    {
+      "store": "S056",
+      "category": "Electronics",
+      "revenue": 718943.0,
+      "quantity": 57,
+      "transactions": 36
+    },
+    {
+      "store": "S056",
+      "category": "Fashion",
+      "revenue": 165811.0,
+      "quantity": 89,
+      "transactions": 53
+    },
+    {
+      "store": "S056",
+      "category": "Grocery",
+      "revenue": 127464.0,
+      "quantity": 587,
+      "transactions": 238
+    },
+    {
+      "store": "S056",
+      "category": "Home & Kitchen",
+      "revenue": 134544.0,
+      "quantity": 156,
+      "transactions": 76
+    },
+    {
+      "store": "S056",
+      "category": "Personal Care",
+      "revenue": 40744.0,
+      "quantity": 148,
+      "transactions": 76
+    },
+    {
+      "store": "S056",
+      "category": "Sports",
+      "revenue": 75249.0,
+      "quantity": 51,
+      "transactions": 36
+    },
+    {
+      "store": "S057",
+      "category": "Electronics",
+      "revenue": 457635.0,
+      "quantity": 65,
+      "transactions": 44
+    },
+    {
+      "store": "S057",
+      "category": "Fashion",
+      "revenue": 183213.0,
+      "quantity": 87,
+      "transactions": 60
+    },
+    {
+      "store": "S057",
+      "category": "Grocery",
+      "revenue": 130184.0,
+      "quantity": 570,
+      "transactions": 232
+    },
+    {
+      "store": "S057",
+      "category": "Home & Kitchen",
+      "revenue": 147728.0,
+      "quantity": 172,
+      "transactions": 80
+    },
+    {
+      "store": "S057",
+      "category": "Personal Care",
+      "revenue": 56309.0,
+      "quantity": 199,
+      "transactions": 109
+    },
+    {
+      "store": "S057",
+      "category": "Sports",
+      "revenue": 82730.0,
+      "quantity": 70,
+      "transactions": 48
+    },
+    {
+      "store": "S058",
+      "category": "Electronics",
+      "revenue": 484644.0,
+      "quantity": 56,
+      "transactions": 43
+    },
+    {
+      "store": "S058",
+      "category": "Fashion",
+      "revenue": 197289.0,
+      "quantity": 111,
+      "transactions": 65
+    },
+    {
+      "store": "S058",
+      "category": "Grocery",
+      "revenue": 118697.0,
+      "quantity": 597,
+      "transactions": 231
+    },
+    {
+      "store": "S058",
+      "category": "Home & Kitchen",
+      "revenue": 160464.0,
+      "quantity": 136,
+      "transactions": 80
+    },
+    {
+      "store": "S058",
+      "category": "Personal Care",
+      "revenue": 49840.0,
+      "quantity": 180,
+      "transactions": 97
+    },
+    {
+      "store": "S058",
+      "category": "Sports",
+      "revenue": 94735.0,
+      "quantity": 65,
+      "transactions": 43
+    },
+    {
+      "store": "S059",
+      "category": "Electronics",
+      "revenue": 572839.0,
+      "quantity": 61,
+      "transactions": 40
+    },
+    {
+      "store": "S059",
+      "category": "Fashion",
+      "revenue": 202790.0,
+      "quantity": 110,
+      "transactions": 61
+    },
+    {
+      "store": "S059",
+      "category": "Grocery",
+      "revenue": 99406.0,
+      "quantity": 564,
+      "transactions": 208
+    },
+    {
+      "store": "S059",
+      "category": "Home & Kitchen",
+      "revenue": 121885.0,
+      "quantity": 115,
+      "transactions": 61
+    },
+    {
+      "store": "S059",
+      "category": "Personal Care",
+      "revenue": 51504.0,
+      "quantity": 184,
+      "transactions": 99
+    },
+    {
+      "store": "S059",
+      "category": "Sports",
+      "revenue": 81332.0,
+      "quantity": 68,
+      "transactions": 48
+    },
+    {
+      "store": "S060",
+      "category": "Electronics",
+      "revenue": 821224.0,
+      "quantity": 76,
+      "transactions": 56
+    },
+    {
+      "store": "S060",
+      "category": "Fashion",
+      "revenue": 252461.0,
+      "quantity": 139,
+      "transactions": 80
+    },
+    {
+      "store": "S060",
+      "category": "Grocery",
+      "revenue": 152875.0,
+      "quantity": 799,
+      "transactions": 292
+    },
+    {
+      "store": "S060",
+      "category": "Home & Kitchen",
+      "revenue": 163138.0,
+      "quantity": 162,
+      "transactions": 83
+    },
+    {
+      "store": "S060",
+      "category": "Personal Care",
+      "revenue": 62459.0,
+      "quantity": 229,
+      "transactions": 127
+    },
+    {
+      "store": "S060",
+      "category": "Sports",
+      "revenue": 119903.0,
+      "quantity": 97,
+      "transactions": 68
+    },
+    {
+      "store": "S061",
+      "category": "Electronics",
+      "revenue": 663143.0,
+      "quantity": 57,
+      "transactions": 41
+    },
+    {
+      "store": "S061",
+      "category": "Fashion",
+      "revenue": 263666.0,
+      "quantity": 134,
+      "transactions": 74
+    },
+    {
+      "store": "S061",
+      "category": "Grocery",
+      "revenue": 154113.0,
+      "quantity": 753,
+      "transactions": 303
+    },
+    {
+      "store": "S061",
+      "category": "Home & Kitchen",
+      "revenue": 188199.0,
+      "quantity": 201,
+      "transactions": 102
+    },
+    {
+      "store": "S061",
+      "category": "Personal Care",
+      "revenue": 55022.0,
+      "quantity": 212,
+      "transactions": 106
+    },
+    {
+      "store": "S061",
+      "category": "Sports",
+      "revenue": 84817.0,
+      "quantity": 83,
+      "transactions": 51
+    },
+    {
+      "store": "S062",
+      "category": "Electronics",
+      "revenue": 277066.0,
+      "quantity": 34,
+      "transactions": 26
+    },
+    {
+      "store": "S062",
+      "category": "Fashion",
+      "revenue": 220095.0,
+      "quantity": 105,
+      "transactions": 64
+    },
+    {
+      "store": "S062",
+      "category": "Grocery",
+      "revenue": 104094.0,
+      "quantity": 507,
+      "transactions": 192
+    },
+    {
+      "store": "S062",
+      "category": "Home & Kitchen",
+      "revenue": 123178.0,
+      "quantity": 122,
+      "transactions": 72
+    },
+    {
+      "store": "S062",
+      "category": "Personal Care",
+      "revenue": 46696.0,
+      "quantity": 158,
+      "transactions": 82
+    },
+    {
+      "store": "S062",
+      "category": "Sports",
+      "revenue": 68149.0,
+      "quantity": 51,
+      "transactions": 37
+    },
+    {
+      "store": "S063",
+      "category": "Electronics",
+      "revenue": 778627.0,
+      "quantity": 73,
+      "transactions": 52
+    },
+    {
+      "store": "S063",
+      "category": "Fashion",
+      "revenue": 219073.0,
+      "quantity": 127,
+      "transactions": 74
+    },
+    {
+      "store": "S063",
+      "category": "Grocery",
+      "revenue": 135553.0,
+      "quantity": 652,
+      "transactions": 257
+    },
+    {
+      "store": "S063",
+      "category": "Home & Kitchen",
+      "revenue": 179537.0,
+      "quantity": 163,
+      "transactions": 97
+    },
+    {
+      "store": "S063",
+      "category": "Personal Care",
+      "revenue": 47186.0,
+      "quantity": 168,
+      "transactions": 91
+    },
+    {
+      "store": "S063",
+      "category": "Sports",
+      "revenue": 80130.0,
+      "quantity": 70,
+      "transactions": 47
+    },
+    {
+      "store": "S064",
+      "category": "Electronics",
+      "revenue": 505838.0,
+      "quantity": 62,
+      "transactions": 42
+    },
+    {
+      "store": "S064",
+      "category": "Fashion",
+      "revenue": 222471.0,
+      "quantity": 129,
+      "transactions": 72
+    },
+    {
+      "store": "S064",
+      "category": "Grocery",
+      "revenue": 114817.0,
+      "quantity": 552,
+      "transactions": 214
+    },
+    {
+      "store": "S064",
+      "category": "Home & Kitchen",
+      "revenue": 139365.0,
+      "quantity": 135,
+      "transactions": 75
+    },
+    {
+      "store": "S064",
+      "category": "Personal Care",
+      "revenue": 53875.0,
+      "quantity": 183,
+      "transactions": 96
+    },
+    {
+      "store": "S064",
+      "category": "Sports",
+      "revenue": 89134.0,
+      "quantity": 66,
+      "transactions": 43
+    },
+    {
+      "store": "S065",
+      "category": "Electronics",
+      "revenue": 535946.0,
+      "quantity": 54,
+      "transactions": 39
+    },
+    {
+      "store": "S065",
+      "category": "Fashion",
+      "revenue": 201798.0,
+      "quantity": 102,
+      "transactions": 65
+    },
+    {
+      "store": "S065",
+      "category": "Grocery",
+      "revenue": 125679.0,
+      "quantity": 664,
+      "transactions": 260
+    },
+    {
+      "store": "S065",
+      "category": "Home & Kitchen",
+      "revenue": 118599.0,
+      "quantity": 101,
+      "transactions": 63
+    },
+    {
+      "store": "S065",
+      "category": "Personal Care",
+      "revenue": 44675.0,
+      "quantity": 163,
+      "transactions": 96
+    },
+    {
+      "store": "S065",
+      "category": "Sports",
+      "revenue": 86532.0,
+      "quantity": 68,
+      "transactions": 43
+    },
+    {
+      "store": "S066",
+      "category": "Electronics",
+      "revenue": 472242.0,
+      "quantity": 58,
+      "transactions": 39
+    },
+    {
+      "store": "S066",
+      "category": "Fashion",
+      "revenue": 156898.0,
+      "quantity": 102,
+      "transactions": 63
+    },
+    {
+      "store": "S066",
+      "category": "Grocery",
+      "revenue": 110782.0,
+      "quantity": 471,
+      "transactions": 194
+    },
+    {
+      "store": "S066",
+      "category": "Home & Kitchen",
+      "revenue": 155439.0,
+      "quantity": 161,
+      "transactions": 84
+    },
+    {
+      "store": "S066",
+      "category": "Personal Care",
+      "revenue": 41370.0,
+      "quantity": 146,
+      "transactions": 83
+    },
+    {
+      "store": "S066",
+      "category": "Sports",
+      "revenue": 58447.0,
+      "quantity": 53,
+      "transactions": 36
+    },
+    {
+      "store": "S067",
+      "category": "Electronics",
+      "revenue": 741524.0,
+      "quantity": 76,
+      "transactions": 51
+    },
+    {
+      "store": "S067",
+      "category": "Fashion",
+      "revenue": 263064.0,
+      "quantity": 136,
+      "transactions": 82
+    },
+    {
+      "store": "S067",
+      "category": "Grocery",
+      "revenue": 151145.0,
+      "quantity": 738,
+      "transactions": 286
+    },
+    {
+      "store": "S067",
+      "category": "Home & Kitchen",
+      "revenue": 206920.0,
+      "quantity": 180,
+      "transactions": 99
+    },
+    {
+      "store": "S067",
+      "category": "Personal Care",
+      "revenue": 75636.0,
+      "quantity": 264,
+      "transactions": 143
+    },
+    {
+      "store": "S067",
+      "category": "Sports",
+      "revenue": 113419.0,
+      "quantity": 81,
+      "transactions": 54
+    },
+    {
+      "store": "S068",
+      "category": "Electronics",
+      "revenue": 579137.0,
+      "quantity": 63,
+      "transactions": 44
+    },
+    {
+      "store": "S068",
+      "category": "Fashion",
+      "revenue": 201285.0,
+      "quantity": 115,
+      "transactions": 67
+    },
+    {
+      "store": "S068",
+      "category": "Grocery",
+      "revenue": 155836.0,
+      "quantity": 682,
+      "transactions": 284
+    },
+    {
+      "store": "S068",
+      "category": "Home & Kitchen",
+      "revenue": 158149.0,
+      "quantity": 151,
+      "transactions": 87
+    },
+    {
+      "store": "S068",
+      "category": "Personal Care",
+      "revenue": 54104.0,
+      "quantity": 190,
+      "transactions": 96
+    },
+    {
+      "store": "S068",
+      "category": "Sports",
+      "revenue": 104613.0,
+      "quantity": 87,
+      "transactions": 57
+    },
+    {
+      "store": "S069",
+      "category": "Electronics",
+      "revenue": 388853.0,
+      "quantity": 47,
+      "transactions": 34
+    },
+    {
+      "store": "S069",
+      "category": "Fashion",
+      "revenue": 203094.0,
+      "quantity": 106,
+      "transactions": 62
+    },
+    {
+      "store": "S069",
+      "category": "Grocery",
+      "revenue": 138622.0,
+      "quantity": 613,
+      "transactions": 249
+    },
+    {
+      "store": "S069",
+      "category": "Home & Kitchen",
+      "revenue": 164339.0,
+      "quantity": 161,
+      "transactions": 88
+    },
+    {
+      "store": "S069",
+      "category": "Personal Care",
+      "revenue": 57481.0,
+      "quantity": 203,
+      "transactions": 106
+    },
+    {
+      "store": "S069",
+      "category": "Sports",
+      "revenue": 95324.0,
+      "quantity": 76,
+      "transactions": 48
+    },
+    {
+      "store": "S070",
+      "category": "Electronics",
+      "revenue": 597443.0,
+      "quantity": 57,
+      "transactions": 40
+    },
+    {
+      "store": "S070",
+      "category": "Fashion",
+      "revenue": 174297.0,
+      "quantity": 103,
+      "transactions": 57
+    },
+    {
+      "store": "S070",
+      "category": "Grocery",
+      "revenue": 137592.0,
+      "quantity": 618,
+      "transactions": 245
+    },
+    {
+      "store": "S070",
+      "category": "Home & Kitchen",
+      "revenue": 150655.0,
+      "quantity": 145,
+      "transactions": 79
+    },
+    {
+      "store": "S070",
+      "category": "Personal Care",
+      "revenue": 51139.0,
+      "quantity": 187,
+      "transactions": 99
+    },
+    {
+      "store": "S070",
+      "category": "Sports",
+      "revenue": 100216.0,
+      "quantity": 84,
+      "transactions": 56
+    },
+    {
+      "store": "S071",
+      "category": "Electronics",
+      "revenue": 664736.0,
+      "quantity": 64,
+      "transactions": 43
+    },
+    {
+      "store": "S071",
+      "category": "Fashion",
+      "revenue": 236064.0,
+      "quantity": 136,
+      "transactions": 85
+    },
+    {
+      "store": "S071",
+      "category": "Grocery",
+      "revenue": 141776.0,
+      "quantity": 687,
+      "transactions": 275
+    },
+    {
+      "store": "S071",
+      "category": "Home & Kitchen",
+      "revenue": 199211.0,
+      "quantity": 189,
+      "transactions": 101
+    },
+    {
+      "store": "S071",
+      "category": "Personal Care",
+      "revenue": 56229.0,
+      "quantity": 209,
+      "transactions": 112
+    },
+    {
+      "store": "S071",
+      "category": "Sports",
+      "revenue": 88933.0,
+      "quantity": 67,
+      "transactions": 46
+    },
+    {
+      "store": "S072",
+      "category": "Electronics",
+      "revenue": 662827.0,
+      "quantity": 73,
+      "transactions": 51
+    },
+    {
+      "store": "S072",
+      "category": "Fashion",
+      "revenue": 289747.0,
+      "quantity": 153,
+      "transactions": 90
+    },
+    {
+      "store": "S072",
+      "category": "Grocery",
+      "revenue": 156683.0,
+      "quantity": 780,
+      "transactions": 311
+    },
+    {
+      "store": "S072",
+      "category": "Home & Kitchen",
+      "revenue": 174332.0,
+      "quantity": 168,
+      "transactions": 98
+    },
+    {
+      "store": "S072",
+      "category": "Personal Care",
+      "revenue": 63695.0,
+      "quantity": 223,
+      "transactions": 114
+    },
+    {
+      "store": "S072",
+      "category": "Sports",
+      "revenue": 93121.0,
+      "quantity": 79,
+      "transactions": 54
+    },
+    {
+      "store": "S073",
+      "category": "Electronics",
+      "revenue": 393049.0,
+      "quantity": 51,
+      "transactions": 33
+    },
+    {
+      "store": "S073",
+      "category": "Fashion",
+      "revenue": 210091.0,
+      "quantity": 109,
+      "transactions": 67
+    },
+    {
+      "store": "S073",
+      "category": "Grocery",
+      "revenue": 120125.0,
+      "quantity": 602,
+      "transactions": 225
+    },
+    {
+      "store": "S073",
+      "category": "Home & Kitchen",
+      "revenue": 143653.0,
+      "quantity": 147,
+      "transactions": 75
+    },
+    {
+      "store": "S073",
+      "category": "Personal Care",
+      "revenue": 53037.0,
+      "quantity": 189,
+      "transactions": 104
+    },
+    {
+      "store": "S073",
+      "category": "Sports",
+      "revenue": 80730.0,
+      "quantity": 70,
+      "transactions": 48
+    },
+    {
+      "store": "S074",
+      "category": "Electronics",
+      "revenue": 548135.0,
+      "quantity": 65,
+      "transactions": 43
+    },
+    {
+      "store": "S074",
+      "category": "Fashion",
+      "revenue": 194600.0,
+      "quantity": 100,
+      "transactions": 56
+    },
+    {
+      "store": "S074",
+      "category": "Grocery",
+      "revenue": 116894.0,
+      "quantity": 584,
+      "transactions": 231
+    },
+    {
+      "store": "S074",
+      "category": "Home & Kitchen",
+      "revenue": 160860.0,
+      "quantity": 140,
+      "transactions": 79
+    },
+    {
+      "store": "S074",
+      "category": "Personal Care",
+      "revenue": 45683.0,
+      "quantity": 167,
+      "transactions": 93
+    },
+    {
+      "store": "S074",
+      "category": "Sports",
+      "revenue": 97306.0,
+      "quantity": 94,
+      "transactions": 60
+    },
+    {
+      "store": "S075",
+      "category": "Electronics",
+      "revenue": 527746.0,
+      "quantity": 54,
+      "transactions": 41
+    },
+    {
+      "store": "S075",
+      "category": "Fashion",
+      "revenue": 220483.0,
+      "quantity": 117,
+      "transactions": 68
+    },
+    {
+      "store": "S075",
+      "category": "Grocery",
+      "revenue": 153011.0,
+      "quantity": 679,
+      "transactions": 266
+    },
+    {
+      "store": "S075",
+      "category": "Home & Kitchen",
+      "revenue": 170047.0,
+      "quantity": 153,
+      "transactions": 86
+    },
+    {
+      "store": "S075",
+      "category": "Personal Care",
+      "revenue": 53948.0,
+      "quantity": 188,
+      "transactions": 103
+    },
+    {
+      "store": "S075",
+      "category": "Sports",
+      "revenue": 82721.0,
+      "quantity": 79,
+      "transactions": 52
+    },
+    {
+      "store": "S076",
+      "category": "Electronics",
+      "revenue": 694933.0,
+      "quantity": 67,
+      "transactions": 47
+    },
+    {
+      "store": "S076",
+      "category": "Fashion",
+      "revenue": 206701.0,
+      "quantity": 99,
+      "transactions": 63
+    },
+    {
+      "store": "S076",
+      "category": "Grocery",
+      "revenue": 110658.0,
+      "quantity": 541,
+      "transactions": 215
+    },
+    {
+      "store": "S076",
+      "category": "Home & Kitchen",
+      "revenue": 125388.0,
+      "quantity": 112,
+      "transactions": 69
+    },
+    {
+      "store": "S076",
+      "category": "Personal Care",
+      "revenue": 44925.0,
+      "quantity": 165,
+      "transactions": 86
+    },
+    {
+      "store": "S076",
+      "category": "Sports",
+      "revenue": 78432.0,
+      "quantity": 68,
+      "transactions": 45
+    },
+    {
+      "store": "S077",
+      "category": "Electronics",
+      "revenue": 513235.0,
+      "quantity": 65,
+      "transactions": 45
+    },
+    {
+      "store": "S077",
+      "category": "Fashion",
+      "revenue": 262261.0,
+      "quantity": 139,
+      "transactions": 86
+    },
+    {
+      "store": "S077",
+      "category": "Grocery",
+      "revenue": 156654.0,
+      "quantity": 728,
+      "transactions": 282
+    },
+    {
+      "store": "S077",
+      "category": "Home & Kitchen",
+      "revenue": 172222.0,
+      "quantity": 178,
+      "transactions": 93
+    },
+    {
+      "store": "S077",
+      "category": "Personal Care",
+      "revenue": 63184.0,
+      "quantity": 224,
+      "transactions": 125
+    },
+    {
+      "store": "S077",
+      "category": "Sports",
+      "revenue": 106410.0,
+      "quantity": 90,
+      "transactions": 58
+    },
+    {
+      "store": "S078",
+      "category": "Electronics",
+      "revenue": 605533.0,
+      "quantity": 67,
+      "transactions": 42
+    },
+    {
+      "store": "S078",
+      "category": "Fashion",
+      "revenue": 172199.0,
+      "quantity": 101,
+      "transactions": 61
+    },
+    {
+      "store": "S078",
+      "category": "Grocery",
+      "revenue": 126072.0,
+      "quantity": 631,
+      "transactions": 245
+    },
+    {
+      "store": "S078",
+      "category": "Home & Kitchen",
+      "revenue": 176531.0,
+      "quantity": 169,
+      "transactions": 89
+    },
+    {
+      "store": "S078",
+      "category": "Personal Care",
+      "revenue": 53274.0,
+      "quantity": 200,
+      "transactions": 99
+    },
+    {
+      "store": "S078",
+      "category": "Sports",
+      "revenue": 73335.0,
+      "quantity": 65,
+      "transactions": 43
+    },
+    {
+      "store": "S079",
+      "category": "Electronics",
+      "revenue": 512239.0,
+      "quantity": 61,
+      "transactions": 42
+    },
+    {
+      "store": "S079",
+      "category": "Fashion",
+      "revenue": 188696.0,
+      "quantity": 104,
+      "transactions": 65
+    },
+    {
+      "store": "S079",
+      "category": "Grocery",
+      "revenue": 126714.0,
+      "quantity": 583,
+      "transactions": 229
+    },
+    {
+      "store": "S079",
+      "category": "Home & Kitchen",
+      "revenue": 149971.0,
+      "quantity": 129,
+      "transactions": 77
+    },
+    {
+      "store": "S079",
+      "category": "Personal Care",
+      "revenue": 47134.0,
+      "quantity": 158,
+      "transactions": 86
+    },
+    {
+      "store": "S079",
+      "category": "Sports",
+      "revenue": 82730.0,
+      "quantity": 70,
+      "transactions": 46
+    },
+    {
+      "store": "S080",
+      "category": "Electronics",
+      "revenue": 676931.0,
+      "quantity": 69,
+      "transactions": 50
+    },
+    {
+      "store": "S080",
+      "category": "Fashion",
+      "revenue": 246269.0,
+      "quantity": 131,
+      "transactions": 75
+    },
+    {
+      "store": "S080",
+      "category": "Grocery",
+      "revenue": 154718.0,
+      "quantity": 742,
+      "transactions": 286
+    },
+    {
+      "store": "S080",
+      "category": "Home & Kitchen",
+      "revenue": 154543.0,
+      "quantity": 157,
+      "transactions": 82
+    },
+    {
+      "store": "S080",
+      "category": "Personal Care",
+      "revenue": 65962.0,
+      "quantity": 236,
+      "transactions": 124
+    },
+    {
+      "store": "S080",
+      "category": "Sports",
+      "revenue": 76528.0,
+      "quantity": 72,
+      "transactions": 47
+    },
+    {
+      "store": "S081",
+      "category": "Electronics",
+      "revenue": 480538.0,
+      "quantity": 62,
+      "transactions": 40
+    },
+    {
+      "store": "S081",
+      "category": "Fashion",
+      "revenue": 203601.0,
+      "quantity": 99,
+      "transactions": 58
+    },
+    {
+      "store": "S081",
+      "category": "Grocery",
+      "revenue": 106088.0,
+      "quantity": 515,
+      "transactions": 203
+    },
+    {
+      "store": "S081",
+      "category": "Home & Kitchen",
+      "revenue": 102983.0,
+      "quantity": 117,
+      "transactions": 66
+    },
+    {
+      "store": "S081",
+      "category": "Personal Care",
+      "revenue": 52396.0,
+      "quantity": 172,
+      "transactions": 97
+    },
+    {
+      "store": "S081",
+      "category": "Sports",
+      "revenue": 69041.0,
+      "quantity": 59,
+      "transactions": 42
+    },
+    {
+      "store": "S082",
+      "category": "Electronics",
+      "revenue": 479155.0,
+      "quantity": 45,
+      "transactions": 29
+    },
+    {
+      "store": "S082",
+      "category": "Fashion",
+      "revenue": 155904.0,
+      "quantity": 96,
+      "transactions": 57
+    },
+    {
+      "store": "S082",
+      "category": "Grocery",
+      "revenue": 113567.0,
+      "quantity": 472,
+      "transactions": 188
+    },
+    {
+      "store": "S082",
+      "category": "Home & Kitchen",
+      "revenue": 114693.0,
+      "quantity": 107,
+      "transactions": 62
+    },
+    {
+      "store": "S082",
+      "category": "Personal Care",
+      "revenue": 39686.0,
+      "quantity": 134,
+      "transactions": 77
+    },
+    {
+      "store": "S082",
+      "category": "Sports",
+      "revenue": 48858.0,
+      "quantity": 42,
+      "transactions": 29
+    },
+    {
+      "store": "S083",
+      "category": "Electronics",
+      "revenue": 456846.0,
+      "quantity": 54,
+      "transactions": 37
+    },
+    {
+      "store": "S083",
+      "category": "Fashion",
+      "revenue": 194411.0,
+      "quantity": 89,
+      "transactions": 62
+    },
+    {
+      "store": "S083",
+      "category": "Grocery",
+      "revenue": 75422.0,
+      "quantity": 447,
+      "transactions": 164
+    },
+    {
+      "store": "S083",
+      "category": "Home & Kitchen",
+      "revenue": 119206.0,
+      "quantity": 94,
+      "transactions": 62
+    },
+    {
+      "store": "S083",
+      "category": "Personal Care",
+      "revenue": 39039.0,
+      "quantity": 143,
+      "transactions": 78
+    },
+    {
+      "store": "S083",
+      "category": "Sports",
+      "revenue": 52852.0,
+      "quantity": 48,
+      "transactions": 31
+    },
+    {
+      "store": "S084",
+      "category": "Electronics",
+      "revenue": 451948.0,
+      "quantity": 52,
+      "transactions": 34
+    },
+    {
+      "store": "S084",
+      "category": "Fashion",
+      "revenue": 178818.0,
+      "quantity": 82,
+      "transactions": 52
+    },
+    {
+      "store": "S084",
+      "category": "Grocery",
+      "revenue": 93065.0,
+      "quantity": 434,
+      "transactions": 161
+    },
+    {
+      "store": "S084",
+      "category": "Home & Kitchen",
+      "revenue": 87529.0,
+      "quantity": 71,
+      "transactions": 46
+    },
+    {
+      "store": "S084",
+      "category": "Personal Care",
+      "revenue": 33573.0,
+      "quantity": 125,
+      "transactions": 67
+    },
+    {
+      "store": "S084",
+      "category": "Sports",
+      "revenue": 78339.0,
+      "quantity": 61,
+      "transactions": 39
+    },
+    {
+      "store": "S085",
+      "category": "Electronics",
+      "revenue": 462743.0,
+      "quantity": 57,
+      "transactions": 38
+    },
+    {
+      "store": "S085",
+      "category": "Fashion",
+      "revenue": 126819.0,
+      "quantity": 81,
+      "transactions": 46
+    },
+    {
+      "store": "S085",
+      "category": "Grocery",
+      "revenue": 149123.0,
+      "quantity": 641,
+      "transactions": 251
+    },
+    {
+      "store": "S085",
+      "category": "Home & Kitchen",
+      "revenue": 158643.0,
+      "quantity": 157,
+      "transactions": 83
+    },
+    {
+      "store": "S085",
+      "category": "Personal Care",
+      "revenue": 38187.0,
+      "quantity": 141,
+      "transactions": 74
+    },
+    {
+      "store": "S085",
+      "category": "Sports",
+      "revenue": 74731.0,
+      "quantity": 69,
+      "transactions": 48
+    },
+    {
+      "store": "S086",
+      "category": "Electronics",
+      "revenue": 455846.0,
+      "quantity": 54,
+      "transactions": 36
+    },
+    {
+      "store": "S086",
+      "category": "Fashion",
+      "revenue": 184402.0,
+      "quantity": 98,
+      "transactions": 62
+    },
+    {
+      "store": "S086",
+      "category": "Grocery",
+      "revenue": 125363.0,
+      "quantity": 620,
+      "transactions": 243
+    },
+    {
+      "store": "S086",
+      "category": "Home & Kitchen",
+      "revenue": 117982.0,
+      "quantity": 118,
+      "transactions": 63
+    },
+    {
+      "store": "S086",
+      "category": "Personal Care",
+      "revenue": 43110.0,
+      "quantity": 154,
+      "transactions": 89
+    },
+    {
+      "store": "S086",
+      "category": "Sports",
+      "revenue": 88725.0,
+      "quantity": 75,
+      "transactions": 48
+    },
+    {
+      "store": "S087",
+      "category": "Electronics",
+      "revenue": 395454.0,
+      "quantity": 46,
+      "transactions": 31
+    },
+    {
+      "store": "S087",
+      "category": "Fashion",
+      "revenue": 168405.0,
+      "quantity": 95,
+      "transactions": 56
+    },
+    {
+      "store": "S087",
+      "category": "Grocery",
+      "revenue": 110512.0,
+      "quantity": 603,
+      "transactions": 221
+    },
+    {
+      "store": "S087",
+      "category": "Home & Kitchen",
+      "revenue": 142471.0,
+      "quantity": 129,
+      "transactions": 72
+    },
+    {
+      "store": "S087",
+      "category": "Personal Care",
+      "revenue": 49625.0,
+      "quantity": 181,
+      "transactions": 92
+    },
+    {
+      "store": "S087",
+      "category": "Sports",
+      "revenue": 80729.0,
+      "quantity": 71,
+      "transactions": 47
+    },
+    {
+      "store": "S088",
+      "category": "Electronics",
+      "revenue": 511153.0,
+      "quantity": 47,
+      "transactions": 35
+    },
+    {
+      "store": "S088",
+      "category": "Fashion",
+      "revenue": 162994.0,
+      "quantity": 106,
+      "transactions": 59
+    },
+    {
+      "store": "S088",
+      "category": "Grocery",
+      "revenue": 121015.0,
+      "quantity": 554,
+      "transactions": 218
+    },
+    {
+      "store": "S088",
+      "category": "Home & Kitchen",
+      "revenue": 136677.0,
+      "quantity": 123,
+      "transactions": 73
+    },
+    {
+      "store": "S088",
+      "category": "Personal Care",
+      "revenue": 46979.0,
+      "quantity": 171,
+      "transactions": 88
+    },
+    {
+      "store": "S088",
+      "category": "Sports",
+      "revenue": 89924.0,
+      "quantity": 76,
+      "transactions": 48
+    },
+    {
+      "store": "S089",
+      "category": "Electronics",
+      "revenue": 514644.0,
+      "quantity": 56,
+      "transactions": 39
+    },
+    {
+      "store": "S089",
+      "category": "Fashion",
+      "revenue": 237274.0,
+      "quantity": 126,
+      "transactions": 75
+    },
+    {
+      "store": "S089",
+      "category": "Grocery",
+      "revenue": 110926.0,
+      "quantity": 490,
+      "transactions": 195
+    },
+    {
+      "store": "S089",
+      "category": "Home & Kitchen",
+      "revenue": 122377.0,
+      "quantity": 123,
+      "transactions": 65
+    },
+    {
+      "store": "S089",
+      "category": "Personal Care",
+      "revenue": 47711.0,
+      "quantity": 179,
+      "transactions": 94
+    },
+    {
+      "store": "S089",
+      "category": "Sports",
+      "revenue": 65749.0,
+      "quantity": 51,
+      "transactions": 35
+    },
+    {
+      "store": "S090",
+      "category": "Electronics",
+      "revenue": 610339.0,
+      "quantity": 61,
+      "transactions": 41
+    },
+    {
+      "store": "S090",
+      "category": "Fashion",
+      "revenue": 248571.0,
+      "quantity": 129,
+      "transactions": 76
+    },
+    {
+      "store": "S090",
+      "category": "Grocery",
+      "revenue": 109734.0,
+      "quantity": 590,
+      "transactions": 239
+    },
+    {
+      "store": "S090",
+      "category": "Home & Kitchen",
+      "revenue": 176632.0,
+      "quantity": 168,
+      "transactions": 92
+    },
+    {
+      "store": "S090",
+      "category": "Personal Care",
+      "revenue": 60164.0,
+      "quantity": 208,
+      "transactions": 104
+    },
+    {
+      "store": "S090",
+      "category": "Sports",
+      "revenue": 110318.0,
+      "quantity": 82,
+      "transactions": 54
+    },
+    {
+      "store": "S091",
+      "category": "Electronics",
+      "revenue": 720938.0,
+      "quantity": 62,
+      "transactions": 41
+    },
+    {
+      "store": "S091",
+      "category": "Fashion",
+      "revenue": 155724.0,
+      "quantity": 76,
+      "transactions": 48
+    },
+    {
+      "store": "S091",
+      "category": "Grocery",
+      "revenue": 94578.0,
+      "quantity": 477,
+      "transactions": 178
+    },
+    {
+      "store": "S091",
+      "category": "Home & Kitchen",
+      "revenue": 138561.0,
+      "quantity": 139,
+      "transactions": 73
+    },
+    {
+      "store": "S091",
+      "category": "Personal Care",
+      "revenue": 43174.0,
+      "quantity": 152,
+      "transactions": 81
+    },
+    {
+      "store": "S091",
+      "category": "Sports",
+      "revenue": 51352.0,
+      "quantity": 48,
+      "transactions": 37
+    },
+    {
+      "store": "S092",
+      "category": "Electronics",
+      "revenue": 593457.0,
+      "quantity": 43,
+      "transactions": 31
+    },
+    {
+      "store": "S092",
+      "category": "Fashion",
+      "revenue": 191393.0,
+      "quantity": 107,
+      "transactions": 67
+    },
+    {
+      "store": "S092",
+      "category": "Grocery",
+      "revenue": 85711.0,
+      "quantity": 482,
+      "transactions": 195
+    },
+    {
+      "store": "S092",
+      "category": "Home & Kitchen",
+      "revenue": 147956.0,
+      "quantity": 144,
+      "transactions": 74
+    },
+    {
+      "store": "S092",
+      "category": "Personal Care",
+      "revenue": 39289.0,
+      "quantity": 143,
+      "transactions": 78
+    },
+    {
+      "store": "S092",
+      "category": "Sports",
+      "revenue": 58748.0,
+      "quantity": 52,
+      "transactions": 32
+    },
+    {
+      "store": "S093",
+      "category": "Electronics",
+      "revenue": 466045.0,
+      "quantity": 55,
+      "transactions": 42
+    },
+    {
+      "store": "S093",
+      "category": "Fashion",
+      "revenue": 188895.0,
+      "quantity": 105,
+      "transactions": 58
+    },
+    {
+      "store": "S093",
+      "category": "Grocery",
+      "revenue": 110347.0,
+      "quantity": 524,
+      "transactions": 211
+    },
+    {
+      "store": "S093",
+      "category": "Home & Kitchen",
+      "revenue": 114403.0,
+      "quantity": 97,
+      "transactions": 59
+    },
+    {
+      "store": "S093",
+      "category": "Personal Care",
+      "revenue": 42537.0,
+      "quantity": 149,
+      "transactions": 79
+    },
+    {
+      "store": "S093",
+      "category": "Sports",
+      "revenue": 88028.0,
+      "quantity": 72,
+      "transactions": 48
+    },
+    {
+      "store": "S094",
+      "category": "Electronics",
+      "revenue": 660223.0,
+      "quantity": 77,
+      "transactions": 51
+    },
+    {
+      "store": "S094",
+      "category": "Fashion",
+      "revenue": 173892.0,
+      "quantity": 108,
+      "transactions": 61
+    },
+    {
+      "store": "S094",
+      "category": "Grocery",
+      "revenue": 140976.0,
+      "quantity": 686,
+      "transactions": 264
+    },
+    {
+      "store": "S094",
+      "category": "Home & Kitchen",
+      "revenue": 181051.0,
+      "quantity": 149,
+      "transactions": 93
+    },
+    {
+      "store": "S094",
+      "category": "Personal Care",
+      "revenue": 65228.0,
+      "quantity": 234,
+      "transactions": 120
+    },
+    {
+      "store": "S094",
+      "category": "Sports",
+      "revenue": 98509.0,
+      "quantity": 91,
+      "transactions": 61
+    },
+    {
+      "store": "S095",
+      "category": "Electronics",
+      "revenue": 553425.0,
+      "quantity": 75,
+      "transactions": 46
+    },
+    {
+      "store": "S095",
+      "category": "Fashion",
+      "revenue": 219567.0,
+      "quantity": 133,
+      "transactions": 80
+    },
+    {
+      "store": "S095",
+      "category": "Grocery",
+      "revenue": 142456.0,
+      "quantity": 664,
+      "transactions": 243
+    },
+    {
+      "store": "S095",
+      "category": "Home & Kitchen",
+      "revenue": 125674.0,
+      "quantity": 126,
+      "transactions": 74
+    },
+    {
+      "store": "S095",
+      "category": "Personal Care",
+      "revenue": 58455.0,
+      "quantity": 213,
+      "transactions": 117
+    },
+    {
+      "store": "S095",
+      "category": "Sports",
+      "revenue": 64848.0,
+      "quantity": 52,
+      "transactions": 37
+    },
+    {
+      "store": "S096",
+      "category": "Electronics",
+      "revenue": 732042.0,
+      "quantity": 58,
+      "transactions": 39
+    },
+    {
+      "store": "S096",
+      "category": "Fashion",
+      "revenue": 197300.0,
+      "quantity": 100,
+      "transactions": 62
+    },
+    {
+      "store": "S096",
+      "category": "Grocery",
+      "revenue": 131173.0,
+      "quantity": 614,
+      "transactions": 231
+    },
+    {
+      "store": "S096",
+      "category": "Home & Kitchen",
+      "revenue": 141068.0,
+      "quantity": 132,
+      "transactions": 72
+    },
+    {
+      "store": "S096",
+      "category": "Personal Care",
+      "revenue": 48323.0,
+      "quantity": 165,
+      "transactions": 86
+    },
+    {
+      "store": "S096",
+      "category": "Sports",
+      "revenue": 74938.0,
+      "quantity": 62,
+      "transactions": 41
+    },
+    {
+      "store": "S097",
+      "category": "Electronics",
+      "revenue": 459044.0,
+      "quantity": 56,
+      "transactions": 41
+    },
+    {
+      "store": "S097",
+      "category": "Fashion",
+      "revenue": 218493.0,
+      "quantity": 107,
+      "transactions": 70
+    },
+    {
+      "store": "S097",
+      "category": "Grocery",
+      "revenue": 160492.0,
+      "quantity": 690,
+      "transactions": 266
+    },
+    {
+      "store": "S097",
+      "category": "Home & Kitchen",
+      "revenue": 171135.0,
+      "quantity": 165,
+      "transactions": 93
+    },
+    {
+      "store": "S097",
+      "category": "Personal Care",
+      "revenue": 66540.0,
+      "quantity": 238,
+      "transactions": 125
+    },
+    {
+      "store": "S097",
+      "category": "Sports",
+      "revenue": 61544.0,
+      "quantity": 56,
+      "transactions": 37
+    },
+    {
+      "store": "S098",
+      "category": "Electronics",
+      "revenue": 717530.0,
+      "quantity": 70,
+      "transactions": 50
+    },
+    {
+      "store": "S098",
+      "category": "Fashion",
+      "revenue": 207188.0,
+      "quantity": 112,
+      "transactions": 71
+    },
+    {
+      "store": "S098",
+      "category": "Grocery",
+      "revenue": 126853.0,
+      "quantity": 622,
+      "transactions": 250
+    },
+    {
+      "store": "S098",
+      "category": "Home & Kitchen",
+      "revenue": 128168.0,
+      "quantity": 132,
+      "transactions": 72
+    },
+    {
+      "store": "S098",
+      "category": "Personal Care",
+      "revenue": 55725.0,
+      "quantity": 197,
+      "transactions": 103
+    },
+    {
+      "store": "S098",
+      "category": "Sports",
+      "revenue": 71040.0,
+      "quantity": 60,
+      "transactions": 43
+    },
+    {
+      "store": "S099",
+      "category": "Electronics",
+      "revenue": 574757.0,
+      "quantity": 43,
+      "transactions": 33
+    },
+    {
+      "store": "S099",
+      "category": "Fashion",
+      "revenue": 198898.0,
+      "quantity": 102,
+      "transactions": 62
+    },
+    {
+      "store": "S099",
+      "category": "Grocery",
+      "revenue": 105382.0,
+      "quantity": 534,
+      "transactions": 213
+    },
+    {
+      "store": "S099",
+      "category": "Home & Kitchen",
+      "revenue": 89308.0,
+      "quantity": 92,
+      "transactions": 51
+    },
+    {
+      "store": "S099",
+      "category": "Personal Care",
+      "revenue": 45484.0,
+      "quantity": 162,
+      "transactions": 81
+    },
+    {
+      "store": "S099",
+      "category": "Sports",
+      "revenue": 85727.0,
+      "quantity": 73,
+      "transactions": 46
+    },
+    {
+      "store": "S100",
+      "category": "Electronics",
+      "revenue": 744405.0,
+      "quantity": 95,
+      "transactions": 65
+    },
+    {
+      "store": "S100",
+      "category": "Fashion",
+      "revenue": 284562.0,
+      "quantity": 138,
+      "transactions": 79
+    },
+    {
+      "store": "S100",
+      "category": "Grocery",
+      "revenue": 154854.0,
+      "quantity": 699,
+      "transactions": 260
+    },
+    {
+      "store": "S100",
+      "category": "Home & Kitchen",
+      "revenue": 170028.0,
+      "quantity": 172,
+      "transactions": 96
+    },
+    {
+      "store": "S100",
+      "category": "Personal Care",
+      "revenue": 55661.0,
+      "quantity": 199,
+      "transactions": 110
+    },
+    {
+      "store": "S100",
+      "category": "Sports",
+      "revenue": 88824.0,
+      "quantity": 76,
+      "transactions": 48
+    },
+    {
+      "store": "S101",
+      "category": "Electronics",
+      "revenue": 321761.0,
+      "quantity": 39,
+      "transactions": 28
+    },
+    {
+      "store": "S101",
+      "category": "Fashion",
+      "revenue": 120426.0,
+      "quantity": 74,
+      "transactions": 44
+    },
+    {
+      "store": "S101",
+      "category": "Grocery",
+      "revenue": 93088.0,
+      "quantity": 443,
+      "transactions": 165
+    },
+    {
+      "store": "S101",
+      "category": "Home & Kitchen",
+      "revenue": 89415.0,
+      "quantity": 85,
+      "transactions": 45
+    },
+    {
+      "store": "S101",
+      "category": "Personal Care",
+      "revenue": 36326.0,
+      "quantity": 130,
+      "transactions": 71
+    },
+    {
+      "store": "S101",
+      "category": "Sports",
+      "revenue": 58048.0,
+      "quantity": 52,
+      "transactions": 30
+    },
+    {
+      "store": "S102",
+      "category": "Electronics",
+      "revenue": 561439.0,
+      "quantity": 61,
+      "transactions": 44
+    },
+    {
+      "store": "S102",
+      "category": "Fashion",
+      "revenue": 179012.0,
+      "quantity": 88,
+      "transactions": 55
+    },
+    {
+      "store": "S102",
+      "category": "Grocery",
+      "revenue": 113326.0,
+      "quantity": 517,
+      "transactions": 202
+    },
+    {
+      "store": "S102",
+      "category": "Home & Kitchen",
+      "revenue": 132366.0,
+      "quantity": 134,
+      "transactions": 73
+    },
+    {
+      "store": "S102",
+      "category": "Personal Care",
+      "revenue": 52316.0,
+      "quantity": 184,
+      "transactions": 100
+    },
+    {
+      "store": "S102",
+      "category": "Sports",
+      "revenue": 93029.0,
+      "quantity": 71,
+      "transactions": 48
+    },
+    {
+      "store": "S103",
+      "category": "Electronics",
+      "revenue": 592631.0,
+      "quantity": 69,
+      "transactions": 46
+    },
+    {
+      "store": "S103",
+      "category": "Fashion",
+      "revenue": 143219.0,
+      "quantity": 81,
+      "transactions": 44
+    },
+    {
+      "store": "S103",
+      "category": "Grocery",
+      "revenue": 146633.0,
+      "quantity": 648,
+      "transactions": 250
+    },
+    {
+      "store": "S103",
+      "category": "Home & Kitchen",
+      "revenue": 134478.0,
+      "quantity": 122,
+      "transactions": 77
+    },
+    {
+      "store": "S103",
+      "category": "Personal Care",
+      "revenue": 57202.0,
+      "quantity": 204,
+      "transactions": 105
+    },
+    {
+      "store": "S103",
+      "category": "Sports",
+      "revenue": 98715.0,
+      "quantity": 85,
+      "transactions": 55
+    },
+    {
+      "store": "S104",
+      "category": "Electronics",
+      "revenue": 529654.0,
+      "quantity": 46,
+      "transactions": 33
+    },
+    {
+      "store": "S104",
+      "category": "Fashion",
+      "revenue": 200398.0,
+      "quantity": 102,
+      "transactions": 61
+    },
+    {
+      "store": "S104",
+      "category": "Grocery",
+      "revenue": 121016.0,
+      "quantity": 533,
+      "transactions": 207
+    },
+    {
+      "store": "S104",
+      "category": "Home & Kitchen",
+      "revenue": 107305.0,
+      "quantity": 95,
+      "transactions": 53
+    },
+    {
+      "store": "S104",
+      "category": "Personal Care",
+      "revenue": 44704.0,
+      "quantity": 158,
+      "transactions": 81
+    },
+    {
+      "store": "S104",
+      "category": "Sports",
+      "revenue": 50157.0,
+      "quantity": 43,
+      "transactions": 34
+    },
+    {
+      "store": "S105",
+      "category": "Electronics",
+      "revenue": 255960.0,
+      "quantity": 40,
+      "transactions": 26
+    },
+    {
+      "store": "S105",
+      "category": "Fashion",
+      "revenue": 157025.0,
+      "quantity": 75,
+      "transactions": 47
+    },
+    {
+      "store": "S105",
+      "category": "Grocery",
+      "revenue": 101513.0,
+      "quantity": 431,
+      "transactions": 175
+    },
+    {
+      "store": "S105",
+      "category": "Home & Kitchen",
+      "revenue": 103674.0,
+      "quantity": 126,
+      "transactions": 64
+    },
+    {
+      "store": "S105",
+      "category": "Personal Care",
+      "revenue": 42690.0,
+      "quantity": 146,
+      "transactions": 80
+    },
+    {
+      "store": "S105",
+      "category": "Sports",
+      "revenue": 47558.0,
+      "quantity": 42,
+      "transactions": 30
+    },
+    {
+      "store": "S106",
+      "category": "Electronics",
+      "revenue": 459044.0,
+      "quantity": 56,
+      "transactions": 40
+    },
+    {
+      "store": "S106",
+      "category": "Fashion",
+      "revenue": 176595.0,
+      "quantity": 105,
+      "transactions": 63
+    },
+    {
+      "store": "S106",
+      "category": "Grocery",
+      "revenue": 116279.0,
+      "quantity": 555,
+      "transactions": 214
+    },
+    {
+      "store": "S106",
+      "category": "Home & Kitchen",
+      "revenue": 160339.0,
+      "quantity": 161,
+      "transactions": 88
+    },
+    {
+      "store": "S106",
+      "category": "Personal Care",
+      "revenue": 46221.0,
+      "quantity": 169,
+      "transactions": 87
+    },
+    {
+      "store": "S106",
+      "category": "Sports",
+      "revenue": 106419.0,
+      "quantity": 81,
+      "transactions": 50
+    },
+    {
+      "store": "S107",
+      "category": "Electronics",
+      "revenue": 520748.0,
+      "quantity": 52,
+      "transactions": 34
+    },
+    {
+      "store": "S107",
+      "category": "Fashion",
+      "revenue": 221277.0,
+      "quantity": 123,
+      "transactions": 72
+    },
+    {
+      "store": "S107",
+      "category": "Grocery",
+      "revenue": 134713.0,
+      "quantity": 653,
+      "transactions": 241
+    },
+    {
+      "store": "S107",
+      "category": "Home & Kitchen",
+      "revenue": 167634.0,
+      "quantity": 166,
+      "transactions": 92
+    },
+    {
+      "store": "S107",
+      "category": "Personal Care",
+      "revenue": 53440.0,
+      "quantity": 186,
+      "transactions": 104
+    },
+    {
+      "store": "S107",
+      "category": "Sports",
+      "revenue": 61240.0,
+      "quantity": 60,
+      "transactions": 40
+    },
+    {
+      "store": "S108",
+      "category": "Electronics",
+      "revenue": 822625.0,
+      "quantity": 75,
+      "transactions": 52
+    },
+    {
+      "store": "S108",
+      "category": "Fashion",
+      "revenue": 219494.0,
+      "quantity": 106,
+      "transactions": 64
+    },
+    {
+      "store": "S108",
+      "category": "Grocery",
+      "revenue": 112396.0,
+      "quantity": 545,
+      "transactions": 207
+    },
+    {
+      "store": "S108",
+      "category": "Home & Kitchen",
+      "revenue": 152349.0,
+      "quantity": 151,
+      "transactions": 79
+    },
+    {
+      "store": "S108",
+      "category": "Personal Care",
+      "revenue": 45303.0,
+      "quantity": 153,
+      "transactions": 88
+    },
+    {
+      "store": "S108",
+      "category": "Sports",
+      "revenue": 91925.0,
+      "quantity": 75,
+      "transactions": 53
+    },
+    {
+      "store": "S109",
+      "category": "Electronics",
+      "revenue": 406766.0,
+      "quantity": 34,
+      "transactions": 23
+    },
+    {
+      "store": "S109",
+      "category": "Fashion",
+      "revenue": 162814.0,
+      "quantity": 86,
+      "transactions": 52
+    },
+    {
+      "store": "S109",
+      "category": "Grocery",
+      "revenue": 109385.0,
+      "quantity": 513,
+      "transactions": 187
+    },
+    {
+      "store": "S109",
+      "category": "Home & Kitchen",
+      "revenue": 107883.0,
+      "quantity": 117,
+      "transactions": 61
+    },
+    {
+      "store": "S109",
+      "category": "Personal Care",
+      "revenue": 37439.0,
+      "quantity": 133,
+      "transactions": 74
+    },
+    {
+      "store": "S109",
+      "category": "Sports",
+      "revenue": 97022.0,
+      "quantity": 78,
+      "transactions": 53
+    },
+    {
+      "store": "S110",
+      "category": "Electronics",
+      "revenue": 305058.0,
+      "quantity": 42,
+      "transactions": 27
+    },
+    {
+      "store": "S110",
+      "category": "Fashion",
+      "revenue": 130030.0,
+      "quantity": 70,
+      "transactions": 42
+    },
+    {
+      "store": "S110",
+      "category": "Grocery",
+      "revenue": 83509.0,
+      "quantity": 413,
+      "transactions": 152
+    },
+    {
+      "store": "S110",
+      "category": "Home & Kitchen",
+      "revenue": 104092.0,
+      "quantity": 108,
+      "transactions": 57
+    },
+    {
+      "store": "S110",
+      "category": "Personal Care",
+      "revenue": 31935.0,
+      "quantity": 115,
+      "transactions": 64
+    },
+    {
+      "store": "S110",
+      "category": "Sports",
+      "revenue": 34468.0,
+      "quantity": 32,
+      "transactions": 24
+    },
+    {
+      "store": "S111",
+      "category": "Electronics",
+      "revenue": 410156.0,
+      "quantity": 44,
+      "transactions": 29
+    },
+    {
+      "store": "S111",
+      "category": "Fashion",
+      "revenue": 97142.0,
+      "quantity": 58,
+      "transactions": 42
+    },
+    {
+      "store": "S111",
+      "category": "Grocery",
+      "revenue": 83452.0,
+      "quantity": 362,
+      "transactions": 145
+    },
+    {
+      "store": "S111",
+      "category": "Home & Kitchen",
+      "revenue": 106800.0,
+      "quantity": 100,
+      "transactions": 56
+    },
+    {
+      "store": "S111",
+      "category": "Personal Care",
+      "revenue": 35463.0,
+      "quantity": 129,
+      "transactions": 70
+    },
+    {
+      "store": "S111",
+      "category": "Sports",
+      "revenue": 55749.0,
+      "quantity": 51,
+      "transactions": 37
+    },
+    {
+      "store": "S112",
+      "category": "Electronics",
+      "revenue": 489447.0,
+      "quantity": 53,
+      "transactions": 36
+    },
+    {
+      "store": "S112",
+      "category": "Fashion",
+      "revenue": 226773.0,
+      "quantity": 127,
+      "transactions": 72
+    },
+    {
+      "store": "S112",
+      "category": "Grocery",
+      "revenue": 86801.0,
+      "quantity": 417,
+      "transactions": 166
+    },
+    {
+      "store": "S112",
+      "category": "Home & Kitchen",
+      "revenue": 114792.0,
+      "quantity": 108,
+      "transactions": 59
+    },
+    {
+      "store": "S112",
+      "category": "Personal Care",
+      "revenue": 42265.0,
+      "quantity": 145,
+      "transactions": 81
+    },
+    {
+      "store": "S112",
+      "category": "Sports",
+      "revenue": 65243.0,
+      "quantity": 57,
+      "transactions": 41
+    },
+    {
+      "store": "S113",
+      "category": "Electronics",
+      "revenue": 257274.0,
+      "quantity": 26,
+      "transactions": 20
+    },
+    {
+      "store": "S113",
+      "category": "Fashion",
+      "revenue": 162915.0,
+      "quantity": 85,
+      "transactions": 48
+    },
+    {
+      "store": "S113",
+      "category": "Grocery",
+      "revenue": 80094.0,
+      "quantity": 364,
+      "transactions": 144
+    },
+    {
+      "store": "S113",
+      "category": "Home & Kitchen",
+      "revenue": 99018.0,
+      "quantity": 82,
+      "transactions": 51
+    },
+    {
+      "store": "S113",
+      "category": "Personal Care",
+      "revenue": 34355.0,
+      "quantity": 121,
+      "transactions": 62
+    },
+    {
+      "store": "S113",
+      "category": "Sports",
+      "revenue": 44161.0,
+      "quantity": 39,
+      "transactions": 24
+    },
+    {
+      "store": "S114",
+      "category": "Electronics",
+      "revenue": 652441.0,
+      "quantity": 59,
+      "transactions": 40
+    },
+    {
+      "store": "S114",
+      "category": "Fashion",
+      "revenue": 209501.0,
+      "quantity": 99,
+      "transactions": 61
+    },
+    {
+      "store": "S114",
+      "category": "Grocery",
+      "revenue": 113221.0,
+      "quantity": 569,
+      "transactions": 226
+    },
+    {
+      "store": "S114",
+      "category": "Home & Kitchen",
+      "revenue": 136370.0,
+      "quantity": 130,
+      "transactions": 73
+    },
+    {
+      "store": "S114",
+      "category": "Personal Care",
+      "revenue": 42025.0,
+      "quantity": 137,
+      "transactions": 77
+    },
+    {
+      "store": "S114",
+      "category": "Sports",
+      "revenue": 88624.0,
+      "quantity": 76,
+      "transactions": 49
+    },
+    {
+      "store": "S115",
+      "category": "Electronics",
+      "revenue": 310955.0,
+      "quantity": 45,
+      "transactions": 30
+    },
+    {
+      "store": "S115",
+      "category": "Fashion",
+      "revenue": 144626.0,
+      "quantity": 74,
+      "transactions": 47
+    },
+    {
+      "store": "S115",
+      "category": "Grocery",
+      "revenue": 96525.0,
+      "quantity": 457,
+      "transactions": 183
+    },
+    {
+      "store": "S115",
+      "category": "Home & Kitchen",
+      "revenue": 113289.0,
+      "quantity": 111,
+      "transactions": 63
+    },
+    {
+      "store": "S115",
+      "category": "Personal Care",
+      "revenue": 42467.0,
+      "quantity": 149,
+      "transactions": 85
+    },
+    {
+      "store": "S115",
+      "category": "Sports",
+      "revenue": 71035.0,
+      "quantity": 65,
+      "transactions": 44
+    },
+    {
+      "store": "S116",
+      "category": "Electronics",
+      "revenue": 289958.0,
+      "quantity": 42,
+      "transactions": 30
+    },
+    {
+      "store": "S116",
+      "category": "Fashion",
+      "revenue": 145133.0,
+      "quantity": 67,
+      "transactions": 40
+    },
+    {
+      "store": "S116",
+      "category": "Grocery",
+      "revenue": 99580.0,
+      "quantity": 461,
+      "transactions": 185
+    },
+    {
+      "store": "S116",
+      "category": "Home & Kitchen",
+      "revenue": 95489.0,
+      "quantity": 111,
+      "transactions": 58
+    },
+    {
+      "store": "S116",
+      "category": "Personal Care",
+      "revenue": 31940.0,
+      "quantity": 106,
+      "transactions": 64
+    },
+    {
+      "store": "S116",
+      "category": "Sports",
+      "revenue": 70036.0,
+      "quantity": 64,
+      "transactions": 43
+    },
+    {
+      "store": "S117",
+      "category": "Electronics",
+      "revenue": 532457.0,
+      "quantity": 43,
+      "transactions": 32
+    },
+    {
+      "store": "S117",
+      "category": "Fashion",
+      "revenue": 109635.0,
+      "quantity": 65,
+      "transactions": 41
+    },
+    {
+      "store": "S117",
+      "category": "Grocery",
+      "revenue": 99732.0,
+      "quantity": 458,
+      "transactions": 170
+    },
+    {
+      "store": "S117",
+      "category": "Home & Kitchen",
+      "revenue": 85419.0,
+      "quantity": 81,
+      "transactions": 43
+    },
+    {
+      "store": "S117",
+      "category": "Personal Care",
+      "revenue": 36299.0,
+      "quantity": 131,
+      "transactions": 67
+    },
+    {
+      "store": "S117",
+      "category": "Sports",
+      "revenue": 40266.0,
+      "quantity": 34,
+      "transactions": 20
+    },
+    {
+      "store": "S118",
+      "category": "Electronics",
+      "revenue": 412462.0,
+      "quantity": 38,
+      "transactions": 26
+    },
+    {
+      "store": "S118",
+      "category": "Fashion",
+      "revenue": 133720.0,
+      "quantity": 80,
+      "transactions": 43
+    },
+    {
+      "store": "S118",
+      "category": "Grocery",
+      "revenue": 83517.0,
+      "quantity": 370,
+      "transactions": 144
+    },
+    {
+      "store": "S118",
+      "category": "Home & Kitchen",
+      "revenue": 72228.0,
+      "quantity": 72,
+      "transactions": 37
+    },
+    {
+      "store": "S118",
+      "category": "Personal Care",
+      "revenue": 26350.0,
+      "quantity": 90,
+      "transactions": 51
+    },
+    {
+      "store": "S118",
+      "category": "Sports",
+      "revenue": 49557.0,
+      "quantity": 43,
+      "transactions": 29
+    },
+    {
+      "store": "S119",
+      "category": "Electronics",
+      "revenue": 378951.0,
+      "quantity": 49,
+      "transactions": 34
+    },
+    {
+      "store": "S119",
+      "category": "Fashion",
+      "revenue": 150803.0,
+      "quantity": 97,
+      "transactions": 51
+    },
+    {
+      "store": "S119",
+      "category": "Grocery",
+      "revenue": 107857.0,
+      "quantity": 506,
+      "transactions": 202
+    },
+    {
+      "store": "S119",
+      "category": "Home & Kitchen",
+      "revenue": 93700.0,
+      "quantity": 100,
+      "transactions": 54
+    },
+    {
+      "store": "S119",
+      "category": "Personal Care",
+      "revenue": 48482.0,
+      "quantity": 174,
+      "transactions": 92
+    },
+    {
+      "store": "S119",
+      "category": "Sports",
+      "revenue": 68448.0,
+      "quantity": 52,
+      "transactions": 37
+    },
+    {
+      "store": "S120",
+      "category": "Electronics",
+      "revenue": 742832.0,
+      "quantity": 68,
+      "transactions": 47
+    },
+    {
+      "store": "S120",
+      "category": "Fashion",
+      "revenue": 229589.0,
+      "quantity": 111,
+      "transactions": 66
+    },
+    {
+      "store": "S120",
+      "category": "Grocery",
+      "revenue": 128526.0,
+      "quantity": 604,
+      "transactions": 232
+    },
+    {
+      "store": "S120",
+      "category": "Home & Kitchen",
+      "revenue": 159448.0,
+      "quantity": 152,
+      "transactions": 79
+    },
+    {
+      "store": "S120",
+      "category": "Personal Care",
+      "revenue": 45646.0,
+      "quantity": 174,
+      "transactions": 92
+    },
+    {
+      "store": "S120",
+      "category": "Sports",
+      "revenue": 79831.0,
+      "quantity": 69,
+      "transactions": 51
+    },
+    {
+      "store": "S121",
+      "category": "Electronics",
+      "revenue": 300665.0,
+      "quantity": 35,
+      "transactions": 25
+    },
+    {
+      "store": "S121",
+      "category": "Fashion",
+      "revenue": 116836.0,
+      "quantity": 64,
+      "transactions": 40
+    },
+    {
+      "store": "S121",
+      "category": "Grocery",
+      "revenue": 81907.0,
+      "quantity": 394,
+      "transactions": 149
+    },
+    {
+      "store": "S121",
+      "category": "Home & Kitchen",
+      "revenue": 76728.0,
+      "quantity": 72,
+      "transactions": 37
+    },
+    {
+      "store": "S121",
+      "category": "Personal Care",
+      "revenue": 32774.0,
+      "quantity": 118,
+      "transactions": 61
+    },
+    {
+      "store": "S121",
+      "category": "Sports",
+      "revenue": 36470.0,
+      "quantity": 30,
+      "transactions": 22
+    },
+    {
+      "store": "S122",
+      "category": "Electronics",
+      "revenue": 526136.0,
+      "quantity": 64,
+      "transactions": 45
+    },
+    {
+      "store": "S122",
+      "category": "Fashion",
+      "revenue": 196694.0,
+      "quantity": 106,
+      "transactions": 63
+    },
+    {
+      "store": "S122",
+      "category": "Grocery",
+      "revenue": 115693.0,
+      "quantity": 486,
+      "transactions": 193
+    },
+    {
+      "store": "S122",
+      "category": "Home & Kitchen",
+      "revenue": 118675.0,
+      "quantity": 125,
+      "transactions": 69
+    },
+    {
+      "store": "S122",
+      "category": "Personal Care",
+      "revenue": 49622.0,
+      "quantity": 180,
+      "transactions": 99
+    },
+    {
+      "store": "S122",
+      "category": "Sports",
+      "revenue": 54350.0,
+      "quantity": 50,
+      "transactions": 33
+    },
+    {
+      "store": "S123",
+      "category": "Electronics",
+      "revenue": 411651.0,
+      "quantity": 49,
+      "transactions": 34
+    },
+    {
+      "store": "S123",
+      "category": "Fashion",
+      "revenue": 128224.0,
+      "quantity": 76,
+      "transactions": 45
+    },
+    {
+      "store": "S123",
+      "category": "Grocery",
+      "revenue": 91604.0,
+      "quantity": 452,
+      "transactions": 176
+    },
+    {
+      "store": "S123",
+      "category": "Home & Kitchen",
+      "revenue": 116109.0,
+      "quantity": 91,
+      "transactions": 55
+    },
+    {
+      "store": "S123",
+      "category": "Personal Care",
+      "revenue": 38081.0,
+      "quantity": 129,
+      "transactions": 69
+    },
+    {
+      "store": "S123",
+      "category": "Sports",
+      "revenue": 62553.0,
+      "quantity": 47,
+      "transactions": 34
+    },
+    {
+      "store": "S124",
+      "category": "Electronics",
+      "revenue": 545234.0,
+      "quantity": 66,
+      "transactions": 47
+    },
+    {
+      "store": "S124",
+      "category": "Fashion",
+      "revenue": 174612.0,
+      "quantity": 88,
+      "transactions": 51
+    },
+    {
+      "store": "S124",
+      "category": "Grocery",
+      "revenue": 110088.0,
+      "quantity": 556,
+      "transactions": 219
+    },
+    {
+      "store": "S124",
+      "category": "Home & Kitchen",
+      "revenue": 120272.0,
+      "quantity": 128,
+      "transactions": 71
+    },
+    {
+      "store": "S124",
+      "category": "Personal Care",
+      "revenue": 36167.0,
+      "quantity": 125,
+      "transactions": 69
+    },
+    {
+      "store": "S124",
+      "category": "Sports",
+      "revenue": 64944.0,
+      "quantity": 56,
+      "transactions": 36
+    },
+    {
+      "store": "S125",
+      "category": "Electronics",
+      "revenue": 825230.0,
+      "quantity": 70,
+      "transactions": 48
+    },
+    {
+      "store": "S125",
+      "category": "Fashion",
+      "revenue": 233687.0,
+      "quantity": 113,
+      "transactions": 70
+    },
+    {
+      "store": "S125",
+      "category": "Grocery",
+      "revenue": 132573.0,
+      "quantity": 568,
+      "transactions": 232
+    },
+    {
+      "store": "S125",
+      "category": "Home & Kitchen",
+      "revenue": 152059.0,
+      "quantity": 141,
+      "transactions": 78
+    },
+    {
+      "store": "S125",
+      "category": "Personal Care",
+      "revenue": 43717.0,
+      "quantity": 149,
+      "transactions": 84
+    },
+    {
+      "store": "S125",
+      "category": "Sports",
+      "revenue": 81625.0,
+      "quantity": 75,
+      "transactions": 50
+    },
+    {
+      "store": "S126",
+      "category": "Electronics",
+      "revenue": 767235.0,
+      "quantity": 65,
+      "transactions": 46
+    },
+    {
+      "store": "S126",
+      "category": "Fashion",
+      "revenue": 213375.0,
+      "quantity": 125,
+      "transactions": 70
+    },
+    {
+      "store": "S126",
+      "category": "Grocery",
+      "revenue": 116935.0,
+      "quantity": 564,
+      "transactions": 221
+    },
+    {
+      "store": "S126",
+      "category": "Home & Kitchen",
+      "revenue": 127398.0,
+      "quantity": 102,
+      "transactions": 68
+    },
+    {
+      "store": "S126",
+      "category": "Personal Care",
+      "revenue": 49369.0,
+      "quantity": 175,
+      "transactions": 101
+    },
+    {
+      "store": "S126",
+      "category": "Sports",
+      "revenue": 64240.0,
+      "quantity": 60,
+      "transactions": 39
+    },
+    {
+      "store": "S127",
+      "category": "Electronics",
+      "revenue": 601741.0,
+      "quantity": 59,
+      "transactions": 38
+    },
+    {
+      "store": "S127",
+      "category": "Fashion",
+      "revenue": 183303.0,
+      "quantity": 97,
+      "transactions": 58
+    },
+    {
+      "store": "S127",
+      "category": "Grocery",
+      "revenue": 114030.0,
+      "quantity": 552,
+      "transactions": 219
+    },
+    {
+      "store": "S127",
+      "category": "Home & Kitchen",
+      "revenue": 101899.0,
+      "quantity": 101,
+      "transactions": 54
+    },
+    {
+      "store": "S127",
+      "category": "Personal Care",
+      "revenue": 31978.0,
+      "quantity": 110,
+      "transactions": 63
+    },
+    {
+      "store": "S127",
+      "category": "Sports",
+      "revenue": 64352.0,
+      "quantity": 48,
+      "transactions": 28
+    },
+    {
+      "store": "S128",
+      "category": "Electronics",
+      "revenue": 494944.0,
+      "quantity": 56,
+      "transactions": 41
+    },
+    {
+      "store": "S128",
+      "category": "Fashion",
+      "revenue": 165506.0,
+      "quantity": 94,
+      "transactions": 53
+    },
+    {
+      "store": "S128",
+      "category": "Grocery",
+      "revenue": 112363.0,
+      "quantity": 523,
+      "transactions": 203
+    },
+    {
+      "store": "S128",
+      "category": "Home & Kitchen",
+      "revenue": 145342.0,
+      "quantity": 158,
+      "transactions": 81
+    },
+    {
+      "store": "S128",
+      "category": "Personal Care",
+      "revenue": 47947.0,
+      "quantity": 169,
+      "transactions": 91
+    },
+    {
+      "store": "S128",
+      "category": "Sports",
+      "revenue": 55053.0,
+      "quantity": 47,
+      "transactions": 33
+    },
+    {
+      "store": "S129",
+      "category": "Electronics",
+      "revenue": 400260.0,
+      "quantity": 40,
+      "transactions": 26
+    },
+    {
+      "store": "S129",
+      "category": "Fashion",
+      "revenue": 101340.0,
+      "quantity": 60,
+      "transactions": 36
+    },
+    {
+      "store": "S129",
+      "category": "Grocery",
+      "revenue": 77788.0,
+      "quantity": 328,
+      "transactions": 140
+    },
+    {
+      "store": "S129",
+      "category": "Home & Kitchen",
+      "revenue": 103302.0,
+      "quantity": 98,
+      "transactions": 52
+    },
+    {
+      "store": "S129",
+      "category": "Personal Care",
+      "revenue": 38620.0,
+      "quantity": 146,
+      "transactions": 77
+    },
+    {
+      "store": "S129",
+      "category": "Sports",
+      "revenue": 61650.0,
+      "quantity": 50,
+      "transactions": 31
+    },
+    {
+      "store": "S130",
+      "category": "Electronics",
+      "revenue": 342062.0,
+      "quantity": 38,
+      "transactions": 26
+    },
+    {
+      "store": "S130",
+      "category": "Fashion",
+      "revenue": 154613.0,
+      "quantity": 87,
+      "transactions": 50
+    },
+    {
+      "store": "S130",
+      "category": "Grocery",
+      "revenue": 93297.0,
+      "quantity": 418,
+      "transactions": 168
+    },
+    {
+      "store": "S130",
+      "category": "Home & Kitchen",
+      "revenue": 80123.0,
+      "quantity": 77,
+      "transactions": 43
+    },
+    {
+      "store": "S130",
+      "category": "Personal Care",
+      "revenue": 28447.0,
+      "quantity": 95,
+      "transactions": 54
+    },
+    {
+      "store": "S130",
+      "category": "Sports",
+      "revenue": 75147.0,
+      "quantity": 53,
+      "transactions": 38
+    },
+    {
+      "store": "S131",
+      "category": "Electronics",
+      "revenue": 483045.0,
+      "quantity": 55,
+      "transactions": 38
+    },
+    {
+      "store": "S131",
+      "category": "Fashion",
+      "revenue": 173097.0,
+      "quantity": 103,
+      "transactions": 61
+    },
+    {
+      "store": "S131",
+      "category": "Grocery",
+      "revenue": 106671.0,
+      "quantity": 560,
+      "transactions": 200
+    },
+    {
+      "store": "S131",
+      "category": "Home & Kitchen",
+      "revenue": 122577.0,
+      "quantity": 123,
+      "transactions": 65
+    },
+    {
+      "store": "S131",
+      "category": "Personal Care",
+      "revenue": 55814.0,
+      "quantity": 192,
+      "transactions": 101
+    },
+    {
+      "store": "S131",
+      "category": "Sports",
+      "revenue": 53857.0,
+      "quantity": 43,
+      "transactions": 30
+    },
+    {
+      "store": "S132",
+      "category": "Electronics",
+      "revenue": 714936.0,
+      "quantity": 64,
+      "transactions": 48
+    },
+    {
+      "store": "S132",
+      "category": "Fashion",
+      "revenue": 163798.0,
+      "quantity": 102,
+      "transactions": 60
+    },
+    {
+      "store": "S132",
+      "category": "Grocery",
+      "revenue": 110847.0,
+      "quantity": 536,
+      "transactions": 215
+    },
+    {
+      "store": "S132",
+      "category": "Home & Kitchen",
+      "revenue": 120296.0,
+      "quantity": 104,
+      "transactions": 57
+    },
+    {
+      "store": "S132",
+      "category": "Personal Care",
+      "revenue": 43518.0,
+      "quantity": 146,
+      "transactions": 83
+    },
+    {
+      "store": "S132",
+      "category": "Sports",
+      "revenue": 58738.0,
+      "quantity": 62,
+      "transactions": 39
+    },
+    {
+      "store": "S133",
+      "category": "Electronics",
+      "revenue": 519338.0,
+      "quantity": 62,
+      "transactions": 39
+    },
+    {
+      "store": "S133",
+      "category": "Fashion",
+      "revenue": 237681.0,
+      "quantity": 119,
+      "transactions": 70
+    },
+    {
+      "store": "S133",
+      "category": "Grocery",
+      "revenue": 129576.0,
+      "quantity": 610,
+      "transactions": 250
+    },
+    {
+      "store": "S133",
+      "category": "Home & Kitchen",
+      "revenue": 172929.0,
+      "quantity": 171,
+      "transactions": 83
+    },
+    {
+      "store": "S133",
+      "category": "Personal Care",
+      "revenue": 49614.0,
+      "quantity": 180,
+      "transactions": 94
+    },
+    {
+      "store": "S133",
+      "category": "Sports",
+      "revenue": 83931.0,
+      "quantity": 69,
+      "transactions": 44
+    },
+    {
+      "store": "S134",
+      "category": "Electronics",
+      "revenue": 441260.0,
+      "quantity": 40,
+      "transactions": 29
+    },
+    {
+      "store": "S134",
+      "category": "Fashion",
+      "revenue": 168413.0,
+      "quantity": 87,
+      "transactions": 56
+    },
+    {
+      "store": "S134",
+      "category": "Grocery",
+      "revenue": 95519.0,
+      "quantity": 467,
+      "transactions": 183
+    },
+    {
+      "store": "S134",
+      "category": "Home & Kitchen",
+      "revenue": 100595.0,
+      "quantity": 105,
+      "transactions": 50
+    },
+    {
+      "store": "S134",
+      "category": "Personal Care",
+      "revenue": 35320.0,
+      "quantity": 126,
+      "transactions": 69
+    },
+    {
+      "store": "S134",
+      "category": "Sports",
+      "revenue": 65643.0,
+      "quantity": 57,
+      "transactions": 39
+    },
+    {
+      "store": "S135",
+      "category": "Electronics",
+      "revenue": 629641.0,
+      "quantity": 59,
+      "transactions": 40
+    },
+    {
+      "store": "S135",
+      "category": "Fashion",
+      "revenue": 203390.0,
+      "quantity": 110,
+      "transactions": 64
+    },
+    {
+      "store": "S135",
+      "category": "Grocery",
+      "revenue": 125965.0,
+      "quantity": 581,
+      "transactions": 225
+    },
+    {
+      "store": "S135",
+      "category": "Home & Kitchen",
+      "revenue": 127566.0,
+      "quantity": 134,
+      "transactions": 70
+    },
+    {
+      "store": "S135",
+      "category": "Personal Care",
+      "revenue": 53701.0,
+      "quantity": 193,
+      "transactions": 103
+    },
+    {
+      "store": "S135",
+      "category": "Sports",
+      "revenue": 60345.0,
+      "quantity": 55,
+      "transactions": 34
+    },
+    {
+      "store": "S136",
+      "category": "Electronics",
+      "revenue": 480753.0,
+      "quantity": 47,
+      "transactions": 32
+    },
+    {
+      "store": "S136",
+      "category": "Fashion",
+      "revenue": 118536.0,
+      "quantity": 64,
+      "transactions": 38
+    },
+    {
+      "store": "S136",
+      "category": "Grocery",
+      "revenue": 79965.0,
+      "quantity": 432,
+      "transactions": 169
+    },
+    {
+      "store": "S136",
+      "category": "Home & Kitchen",
+      "revenue": 97803.0,
+      "quantity": 97,
+      "transactions": 56
+    },
+    {
+      "store": "S136",
+      "category": "Personal Care",
+      "revenue": 26320.0,
+      "quantity": 86,
+      "transactions": 48
+    },
+    {
+      "store": "S136",
+      "category": "Sports",
+      "revenue": 50558.0,
+      "quantity": 42,
+      "transactions": 28
+    },
+    {
+      "store": "S137",
+      "category": "Electronics",
+      "revenue": 350351.0,
+      "quantity": 49,
+      "transactions": 37
+    },
+    {
+      "store": "S137",
+      "category": "Fashion",
+      "revenue": 154311.0,
+      "quantity": 89,
+      "transactions": 54
+    },
+    {
+      "store": "S137",
+      "category": "Grocery",
+      "revenue": 86737.0,
+      "quantity": 450,
+      "transactions": 172
+    },
+    {
+      "store": "S137",
+      "category": "Home & Kitchen",
+      "revenue": 87108.0,
+      "quantity": 92,
+      "transactions": 46
+    },
+    {
+      "store": "S137",
+      "category": "Personal Care",
+      "revenue": 31392.0,
+      "quantity": 112,
+      "transactions": 59
+    },
+    {
+      "store": "S137",
+      "category": "Sports",
+      "revenue": 59952.0,
+      "quantity": 48,
+      "transactions": 35
+    },
+    {
+      "store": "S138",
+      "category": "Electronics",
+      "revenue": 494254.0,
+      "quantity": 46,
+      "transactions": 32
+    },
+    {
+      "store": "S138",
+      "category": "Fashion",
+      "revenue": 160011.0,
+      "quantity": 89,
+      "transactions": 50
+    },
+    {
+      "store": "S138",
+      "category": "Grocery",
+      "revenue": 93905.0,
+      "quantity": 508,
+      "transactions": 205
+    },
+    {
+      "store": "S138",
+      "category": "Home & Kitchen",
+      "revenue": 94386.0,
+      "quantity": 114,
+      "transactions": 53
+    },
+    {
+      "store": "S138",
+      "category": "Personal Care",
+      "revenue": 44290.0,
+      "quantity": 158,
+      "transactions": 80
+    },
+    {
+      "store": "S138",
+      "category": "Sports",
+      "revenue": 48253.0,
+      "quantity": 47,
+      "transactions": 33
+    },
+    {
+      "store": "S139",
+      "category": "Electronics",
+      "revenue": 515849.0,
+      "quantity": 51,
+      "transactions": 38
+    },
+    {
+      "store": "S139",
+      "category": "Fashion",
+      "revenue": 216391.0,
+      "quantity": 109,
+      "transactions": 68
+    },
+    {
+      "store": "S139",
+      "category": "Grocery",
+      "revenue": 143993.0,
+      "quantity": 611,
+      "transactions": 248
+    },
+    {
+      "store": "S139",
+      "category": "Home & Kitchen",
+      "revenue": 139953.0,
+      "quantity": 147,
+      "transactions": 74
+    },
+    {
+      "store": "S139",
+      "category": "Personal Care",
+      "revenue": 61267.0,
+      "quantity": 215,
+      "transactions": 107
+    },
+    {
+      "store": "S139",
+      "category": "Sports",
+      "revenue": 69341.0,
+      "quantity": 59,
+      "transactions": 42
+    },
+    {
+      "store": "S140",
+      "category": "Electronics",
+      "revenue": 565121.0,
+      "quantity": 79,
+      "transactions": 54
+    },
+    {
+      "store": "S140",
+      "category": "Fashion",
+      "revenue": 206779.0,
+      "quantity": 121,
+      "transactions": 69
+    },
+    {
+      "store": "S140",
+      "category": "Grocery",
+      "revenue": 119980.0,
+      "quantity": 645,
+      "transactions": 246
+    },
+    {
+      "store": "S140",
+      "category": "Home & Kitchen",
+      "revenue": 146744.0,
+      "quantity": 156,
+      "transactions": 78
+    },
+    {
+      "store": "S140",
+      "category": "Personal Care",
+      "revenue": 53023.0,
+      "quantity": 183,
+      "transactions": 97
+    },
+    {
+      "store": "S140",
+      "category": "Sports",
+      "revenue": 81528.0,
+      "quantity": 72,
+      "transactions": 48
+    },
+    {
+      "store": "S141",
+      "category": "Electronics",
+      "revenue": 528849.0,
+      "quantity": 51,
+      "transactions": 35
+    },
+    {
+      "store": "S141",
+      "category": "Fashion",
+      "revenue": 145216.0,
+      "quantity": 84,
+      "transactions": 44
+    },
+    {
+      "store": "S141",
+      "category": "Grocery",
+      "revenue": 80825.0,
+      "quantity": 417,
+      "transactions": 163
+    },
+    {
+      "store": "S141",
+      "category": "Home & Kitchen",
+      "revenue": 90221.0,
+      "quantity": 79,
+      "transactions": 48
+    },
+    {
+      "store": "S141",
+      "category": "Personal Care",
+      "revenue": 36971.0,
+      "quantity": 129,
+      "transactions": 72
+    },
+    {
+      "store": "S141",
+      "category": "Sports",
+      "revenue": 68545.0,
+      "quantity": 55,
+      "transactions": 34
+    },
+    {
+      "store": "S142",
+      "category": "Electronics",
+      "revenue": 351462.0,
+      "quantity": 38,
+      "transactions": 26
+    },
+    {
+      "store": "S142",
+      "category": "Fashion",
+      "revenue": 114338.0,
+      "quantity": 62,
+      "transactions": 35
+    },
+    {
+      "store": "S142",
+      "category": "Grocery",
+      "revenue": 73133.0,
+      "quantity": 379,
+      "transactions": 143
+    },
+    {
+      "store": "S142",
+      "category": "Home & Kitchen",
+      "revenue": 78816.0,
+      "quantity": 84,
+      "transactions": 42
+    },
+    {
+      "store": "S142",
+      "category": "Personal Care",
+      "revenue": 26770.0,
+      "quantity": 100,
+      "transactions": 52
+    },
+    {
+      "store": "S142",
+      "category": "Sports",
+      "revenue": 57557.0,
+      "quantity": 43,
+      "transactions": 28
+    },
+    {
+      "store": "S143",
+      "category": "Electronics",
+      "revenue": 670042.0,
+      "quantity": 58,
+      "transactions": 36
+    },
+    {
+      "store": "S143",
+      "category": "Fashion",
+      "revenue": 131838.0,
+      "quantity": 62,
+      "transactions": 37
+    },
+    {
+      "store": "S143",
+      "category": "Grocery",
+      "revenue": 90679.0,
+      "quantity": 424,
+      "transactions": 165
+    },
+    {
+      "store": "S143",
+      "category": "Home & Kitchen",
+      "revenue": 104198.0,
+      "quantity": 102,
+      "transactions": 57
+    },
+    {
+      "store": "S143",
+      "category": "Personal Care",
+      "revenue": 39060.0,
+      "quantity": 134,
+      "transactions": 74
+    },
+    {
+      "store": "S143",
+      "category": "Sports",
+      "revenue": 63454.0,
+      "quantity": 46,
+      "transactions": 32
+    },
+    {
+      "store": "S144",
+      "category": "Electronics",
+      "revenue": 375162.0,
+      "quantity": 38,
+      "transactions": 29
+    },
+    {
+      "store": "S144",
+      "category": "Fashion",
+      "revenue": 160019.0,
+      "quantity": 81,
+      "transactions": 49
+    },
+    {
+      "store": "S144",
+      "category": "Grocery",
+      "revenue": 110396.0,
+      "quantity": 559,
+      "transactions": 222
+    },
+    {
+      "store": "S144",
+      "category": "Home & Kitchen",
+      "revenue": 120284.0,
+      "quantity": 116,
+      "transactions": 62
+    },
+    {
+      "store": "S144",
+      "category": "Personal Care",
+      "revenue": 47143.0,
+      "quantity": 171,
+      "transactions": 87
+    },
+    {
+      "store": "S144",
+      "category": "Sports",
+      "revenue": 77343.0,
+      "quantity": 57,
+      "transactions": 37
+    },
+    {
+      "store": "S145",
+      "category": "Electronics",
+      "revenue": 735232.0,
+      "quantity": 68,
+      "transactions": 47
+    },
+    {
+      "store": "S145",
+      "category": "Fashion",
+      "revenue": 122331.0,
+      "quantity": 69,
+      "transactions": 40
+    },
+    {
+      "store": "S145",
+      "category": "Grocery",
+      "revenue": 103643.0,
+      "quantity": 462,
+      "transactions": 180
+    },
+    {
+      "store": "S145",
+      "category": "Home & Kitchen",
+      "revenue": 108702.0,
+      "quantity": 98,
+      "transactions": 55
+    },
+    {
+      "store": "S145",
+      "category": "Personal Care",
+      "revenue": 33828.0,
+      "quantity": 124,
+      "transactions": 67
+    },
+    {
+      "store": "S145",
+      "category": "Sports",
+      "revenue": 66246.0,
+      "quantity": 54,
+      "transactions": 37
+    },
+    {
+      "store": "S146",
+      "category": "Electronics",
+      "revenue": 343449.0,
+      "quantity": 51,
+      "transactions": 35
+    },
+    {
+      "store": "S146",
+      "category": "Fashion",
+      "revenue": 184305.0,
+      "quantity": 95,
+      "transactions": 61
+    },
+    {
+      "store": "S146",
+      "category": "Grocery",
+      "revenue": 93392.0,
+      "quantity": 510,
+      "transactions": 183
+    },
+    {
+      "store": "S146",
+      "category": "Home & Kitchen",
+      "revenue": 118389.0,
+      "quantity": 111,
+      "transactions": 62
+    },
+    {
+      "store": "S146",
+      "category": "Personal Care",
+      "revenue": 40797.0,
+      "quantity": 139,
+      "transactions": 79
+    },
+    {
+      "store": "S146",
+      "category": "Sports",
+      "revenue": 74240.0,
+      "quantity": 60,
+      "transactions": 40
+    },
+    {
+      "store": "S147",
+      "category": "Electronics",
+      "revenue": 320279.0,
+      "quantity": 21,
+      "transactions": 14
+    },
+    {
+      "store": "S147",
+      "category": "Fashion",
+      "revenue": 142919.0,
+      "quantity": 81,
+      "transactions": 48
+    },
+    {
+      "store": "S147",
+      "category": "Grocery",
+      "revenue": 89640.0,
+      "quantity": 400,
+      "transactions": 158
+    },
+    {
+      "store": "S147",
+      "category": "Home & Kitchen",
+      "revenue": 54641.0,
+      "quantity": 59,
+      "transactions": 29
+    },
+    {
+      "store": "S147",
+      "category": "Personal Care",
+      "revenue": 27853.0,
+      "quantity": 95,
+      "transactions": 50
+    },
+    {
+      "store": "S147",
+      "category": "Sports",
+      "revenue": 44259.0,
+      "quantity": 41,
+      "transactions": 30
+    },
+    {
+      "store": "S148",
+      "category": "Electronics",
+      "revenue": 227978.0,
+      "quantity": 22,
+      "transactions": 17
+    },
+    {
+      "store": "S148",
+      "category": "Fashion",
+      "revenue": 132827.0,
+      "quantity": 73,
+      "transactions": 42
+    },
+    {
+      "store": "S148",
+      "category": "Grocery",
+      "revenue": 81768.0,
+      "quantity": 414,
+      "transactions": 152
+    },
+    {
+      "store": "S148",
+      "category": "Home & Kitchen",
+      "revenue": 82032.0,
+      "quantity": 68,
+      "transactions": 42
+    },
+    {
+      "store": "S148",
+      "category": "Personal Care",
+      "revenue": 30664.0,
+      "quantity": 118,
+      "transactions": 63
+    },
+    {
+      "store": "S148",
+      "category": "Sports",
+      "revenue": 55364.0,
+      "quantity": 36,
+      "transactions": 23
+    },
+    {
+      "store": "S149",
+      "category": "Electronics",
+      "revenue": 531751.0,
+      "quantity": 49,
+      "transactions": 32
+    },
+    {
+      "store": "S149",
+      "category": "Fashion",
+      "revenue": 176412.0,
+      "quantity": 88,
+      "transactions": 49
+    },
+    {
+      "store": "S149",
+      "category": "Grocery",
+      "revenue": 102264.0,
+      "quantity": 500,
+      "transactions": 192
+    },
+    {
+      "store": "S149",
+      "category": "Home & Kitchen",
+      "revenue": 120480.0,
+      "quantity": 120,
+      "transactions": 65
+    },
+    {
+      "store": "S149",
+      "category": "Personal Care",
+      "revenue": 44771.0,
+      "quantity": 153,
+      "transactions": 81
+    },
+    {
+      "store": "S149",
+      "category": "Sports",
+      "revenue": 48256.0,
+      "quantity": 44,
+      "transactions": 28
+    },
+    {
+      "store": "S150",
+      "category": "Electronics",
+      "revenue": 249649.0,
+      "quantity": 51,
+      "transactions": 33
+    },
+    {
+      "store": "S150",
+      "category": "Fashion",
+      "revenue": 111847.0,
+      "quantity": 53,
+      "transactions": 38
+    },
+    {
+      "store": "S150",
+      "category": "Grocery",
+      "revenue": 74529.0,
+      "quantity": 354,
+      "transactions": 138
+    },
+    {
+      "store": "S150",
+      "category": "Home & Kitchen",
+      "revenue": 77521.0,
+      "quantity": 79,
+      "transactions": 40
+    },
+    {
+      "store": "S150",
+      "category": "Personal Care",
+      "revenue": 27748.0,
+      "quantity": 94,
+      "transactions": 57
+    },
+    {
+      "store": "S150",
+      "category": "Sports",
+      "revenue": 42463.0,
+      "quantity": 37,
+      "transactions": 23
+    },
+    {
+      "store": "S151",
+      "category": "Electronics",
+      "revenue": 306569.0,
+      "quantity": 31,
+      "transactions": 21
+    },
+    {
+      "store": "S151",
+      "category": "Fashion",
+      "revenue": 123439.0,
+      "quantity": 61,
+      "transactions": 36
+    },
+    {
+      "store": "S151",
+      "category": "Grocery",
+      "revenue": 75754.0,
+      "quantity": 406,
+      "transactions": 155
+    },
+    {
+      "store": "S151",
+      "category": "Home & Kitchen",
+      "revenue": 76622.0,
+      "quantity": 78,
+      "transactions": 40
+    },
+    {
+      "store": "S151",
+      "category": "Personal Care",
+      "revenue": 28622.0,
+      "quantity": 102,
+      "transactions": 54
+    },
+    {
+      "store": "S151",
+      "category": "Sports",
+      "revenue": 53058.0,
+      "quantity": 42,
+      "transactions": 27
+    },
+    {
+      "store": "S152",
+      "category": "Electronics",
+      "revenue": 268366.0,
+      "quantity": 34,
+      "transactions": 23
+    },
+    {
+      "store": "S152",
+      "category": "Fashion",
+      "revenue": 70751.0,
+      "quantity": 49,
+      "transactions": 29
+    },
+    {
+      "store": "S152",
+      "category": "Grocery",
+      "revenue": 59134.0,
+      "quantity": 318,
+      "transactions": 122
+    },
+    {
+      "store": "S152",
+      "category": "Home & Kitchen",
+      "revenue": 75922.0,
+      "quantity": 78,
+      "transactions": 42
+    },
+    {
+      "store": "S152",
+      "category": "Personal Care",
+      "revenue": 20013.0,
+      "quantity": 75,
+      "transactions": 40
+    },
+    {
+      "store": "S152",
+      "category": "Sports",
+      "revenue": 45865.0,
+      "quantity": 35,
+      "transactions": 21
+    },
+    {
+      "store": "S153",
+      "category": "Electronics",
+      "revenue": 370159.0,
+      "quantity": 41,
+      "transactions": 31
+    },
+    {
+      "store": "S153",
+      "category": "Fashion",
+      "revenue": 102237.0,
+      "quantity": 63,
+      "transactions": 35
+    },
+    {
+      "store": "S153",
+      "category": "Grocery",
+      "revenue": 73597.0,
+      "quantity": 365,
+      "transactions": 135
+    },
+    {
+      "store": "S153",
+      "category": "Home & Kitchen",
+      "revenue": 74128.0,
+      "quantity": 72,
+      "transactions": 40
+    },
+    {
+      "store": "S153",
+      "category": "Personal Care",
+      "revenue": 30104.0,
+      "quantity": 110,
+      "transactions": 56
+    },
+    {
+      "store": "S153",
+      "category": "Sports",
+      "revenue": 47557.0,
+      "quantity": 43,
+      "transactions": 31
+    },
+    {
+      "store": "S154",
+      "category": "Electronics",
+      "revenue": 547630.0,
+      "quantity": 70,
+      "transactions": 44
+    },
+    {
+      "store": "S154",
+      "category": "Fashion",
+      "revenue": 165619.0,
+      "quantity": 81,
+      "transactions": 46
+    },
+    {
+      "store": "S154",
+      "category": "Grocery",
+      "revenue": 99989.0,
+      "quantity": 472,
+      "transactions": 188
+    },
+    {
+      "store": "S154",
+      "category": "Home & Kitchen",
+      "revenue": 131589.0,
+      "quantity": 111,
+      "transactions": 66
+    },
+    {
+      "store": "S154",
+      "category": "Personal Care",
+      "revenue": 43999.0,
+      "quantity": 147,
+      "transactions": 81
+    },
+    {
+      "store": "S154",
+      "category": "Sports",
+      "revenue": 56753.0,
+      "quantity": 47,
+      "transactions": 33
+    },
+    {
+      "store": "S155",
+      "category": "Electronics",
+      "revenue": 263069.0,
+      "quantity": 31,
+      "transactions": 20
+    },
+    {
+      "store": "S155",
+      "category": "Fashion",
+      "revenue": 113239.0,
+      "quantity": 61,
+      "transactions": 39
+    },
+    {
+      "store": "S155",
+      "category": "Grocery",
+      "revenue": 79953.0,
+      "quantity": 361,
+      "transactions": 141
+    },
+    {
+      "store": "S155",
+      "category": "Home & Kitchen",
+      "revenue": 98705.0,
+      "quantity": 95,
+      "transactions": 50
+    },
+    {
+      "store": "S155",
+      "category": "Personal Care",
+      "revenue": 28310.0,
+      "quantity": 94,
+      "transactions": 57
+    },
+    {
+      "store": "S155",
+      "category": "Sports",
+      "revenue": 53457.0,
+      "quantity": 43,
+      "transactions": 26
+    },
+    {
+      "store": "S156",
+      "category": "Electronics",
+      "revenue": 337774.0,
+      "quantity": 26,
+      "transactions": 19
+    },
+    {
+      "store": "S156",
+      "category": "Fashion",
+      "revenue": 150519.0,
+      "quantity": 81,
+      "transactions": 49
+    },
+    {
+      "store": "S156",
+      "category": "Grocery",
+      "revenue": 93506.0,
+      "quantity": 462,
+      "transactions": 176
+    },
+    {
+      "store": "S156",
+      "category": "Home & Kitchen",
+      "revenue": 85391.0,
+      "quantity": 109,
+      "transactions": 51
+    },
+    {
+      "store": "S156",
+      "category": "Personal Care",
+      "revenue": 23172.0,
+      "quantity": 80,
+      "transactions": 47
+    },
+    {
+      "store": "S156",
+      "category": "Sports",
+      "revenue": 70848.0,
+      "quantity": 52,
+      "transactions": 33
+    },
+    {
+      "store": "S157",
+      "category": "Electronics",
+      "revenue": 507556.0,
+      "quantity": 44,
+      "transactions": 28
+    },
+    {
+      "store": "S157",
+      "category": "Fashion",
+      "revenue": 107047.0,
+      "quantity": 53,
+      "transactions": 31
+    },
+    {
+      "store": "S157",
+      "category": "Grocery",
+      "revenue": 55130.0,
+      "quantity": 321,
+      "transactions": 113
+    },
+    {
+      "store": "S157",
+      "category": "Home & Kitchen",
+      "revenue": 76030.0,
+      "quantity": 70,
+      "transactions": 41
+    },
+    {
+      "store": "S157",
+      "category": "Personal Care",
+      "revenue": 30104.0,
+      "quantity": 110,
+      "transactions": 59
+    },
+    {
+      "store": "S157",
+      "category": "Sports",
+      "revenue": 53948.0,
+      "quantity": 52,
+      "transactions": 31
+    },
+    {
+      "store": "S158",
+      "category": "Electronics",
+      "revenue": 525759.0,
+      "quantity": 41,
+      "transactions": 27
+    },
+    {
+      "store": "S158",
+      "category": "Fashion",
+      "revenue": 157506.0,
+      "quantity": 94,
+      "transactions": 56
+    },
+    {
+      "store": "S158",
+      "category": "Grocery",
+      "revenue": 83251.0,
+      "quantity": 440,
+      "transactions": 156
+    },
+    {
+      "store": "S158",
+      "category": "Home & Kitchen",
+      "revenue": 109292.0,
+      "quantity": 108,
+      "transactions": 57
+    },
+    {
+      "store": "S158",
+      "category": "Personal Care",
+      "revenue": 43134.0,
+      "quantity": 156,
+      "transactions": 83
+    },
+    {
+      "store": "S158",
+      "category": "Sports",
+      "revenue": 36368.0,
+      "quantity": 32,
+      "transactions": 20
+    },
+    {
+      "store": "S159",
+      "category": "Electronics",
+      "revenue": 429776.0,
+      "quantity": 24,
+      "transactions": 17
+    },
+    {
+      "store": "S159",
+      "category": "Fashion",
+      "revenue": 119630.0,
+      "quantity": 70,
+      "transactions": 38
+    },
+    {
+      "store": "S159",
+      "category": "Grocery",
+      "revenue": 54773.0,
+      "quantity": 300,
+      "transactions": 118
+    },
+    {
+      "store": "S159",
+      "category": "Home & Kitchen",
+      "revenue": 62532.0,
+      "quantity": 68,
+      "transactions": 35
+    },
+    {
+      "store": "S159",
+      "category": "Personal Care",
+      "revenue": 30620.0,
+      "quantity": 108,
+      "transactions": 58
+    },
+    {
+      "store": "S159",
+      "category": "Sports",
+      "revenue": 45864.0,
+      "quantity": 36,
+      "transactions": 24
+    },
+    {
+      "store": "S160",
+      "category": "Electronics",
+      "revenue": 285766.0,
+      "quantity": 34,
+      "transactions": 24
+    },
+    {
+      "store": "S160",
+      "category": "Fashion",
+      "revenue": 152214.0,
+      "quantity": 86,
+      "transactions": 51
+    },
+    {
+      "store": "S160",
+      "category": "Grocery",
+      "revenue": 82205.0,
+      "quantity": 415,
+      "transactions": 162
+    },
+    {
+      "store": "S160",
+      "category": "Home & Kitchen",
+      "revenue": 101798.0,
+      "quantity": 102,
+      "transactions": 51
+    },
+    {
+      "store": "S160",
+      "category": "Personal Care",
+      "revenue": 30061.0,
+      "quantity": 107,
+      "transactions": 59
+    },
+    {
+      "store": "S160",
+      "category": "Sports",
+      "revenue": 48251.0,
+      "quantity": 49,
+      "transactions": 33
+    },
+    {
+      "store": "S161",
+      "category": "Electronics",
+      "revenue": 566954.0,
+      "quantity": 46,
+      "transactions": 32
+    },
+    {
+      "store": "S161",
+      "category": "Fashion",
+      "revenue": 121538.0,
+      "quantity": 62,
+      "transactions": 34
+    },
+    {
+      "store": "S161",
+      "category": "Grocery",
+      "revenue": 81560.0,
+      "quantity": 423,
+      "transactions": 155
+    },
+    {
+      "store": "S161",
+      "category": "Home & Kitchen",
+      "revenue": 75414.0,
+      "quantity": 86,
+      "transactions": 44
+    },
+    {
+      "store": "S161",
+      "category": "Personal Care",
+      "revenue": 29964.0,
+      "quantity": 106,
+      "transactions": 53
+    },
+    {
+      "store": "S161",
+      "category": "Sports",
+      "revenue": 44164.0,
+      "quantity": 36,
+      "transactions": 25
+    },
+    {
+      "store": "S162",
+      "category": "Electronics",
+      "revenue": 318157.0,
+      "quantity": 43,
+      "transactions": 28
+    },
+    {
+      "store": "S162",
+      "category": "Fashion",
+      "revenue": 121831.0,
+      "quantity": 69,
+      "transactions": 43
+    },
+    {
+      "store": "S162",
+      "category": "Grocery",
+      "revenue": 68066.0,
+      "quantity": 336,
+      "transactions": 132
+    },
+    {
+      "store": "S162",
+      "category": "Home & Kitchen",
+      "revenue": 106203.0,
+      "quantity": 97,
+      "transactions": 51
+    },
+    {
+      "store": "S162",
+      "category": "Personal Care",
+      "revenue": 29136.0,
+      "quantity": 106,
+      "transactions": 55
+    },
+    {
+      "store": "S162",
+      "category": "Sports",
+      "revenue": 37161.0,
+      "quantity": 39,
+      "transactions": 27
+    },
+    {
+      "store": "S163",
+      "category": "Electronics",
+      "revenue": 261667.0,
+      "quantity": 33,
+      "transactions": 22
+    },
+    {
+      "store": "S163",
+      "category": "Fashion",
+      "revenue": 146623.0,
+      "quantity": 77,
+      "transactions": 48
+    },
+    {
+      "store": "S163",
+      "category": "Grocery",
+      "revenue": 83984.0,
+      "quantity": 355,
+      "transactions": 145
+    },
+    {
+      "store": "S163",
+      "category": "Home & Kitchen",
+      "revenue": 65440.0,
+      "quantity": 60,
+      "transactions": 36
+    },
+    {
+      "store": "S163",
+      "category": "Personal Care",
+      "revenue": 30120.0,
+      "quantity": 110,
+      "transactions": 55
+    },
+    {
+      "store": "S163",
+      "category": "Sports",
+      "revenue": 51757.0,
+      "quantity": 43,
+      "transactions": 30
+    },
+    {
+      "store": "S164",
+      "category": "Electronics",
+      "revenue": 358771.0,
+      "quantity": 29,
+      "transactions": 19
+    },
+    {
+      "store": "S164",
+      "category": "Fashion",
+      "revenue": 124334.0,
+      "quantity": 66,
+      "transactions": 36
+    },
+    {
+      "store": "S164",
+      "category": "Grocery",
+      "revenue": 73445.0,
+      "quantity": 311,
+      "transactions": 121
+    },
+    {
+      "store": "S164",
+      "category": "Home & Kitchen",
+      "revenue": 71339.0,
+      "quantity": 61,
+      "transactions": 33
+    },
+    {
+      "store": "S164",
+      "category": "Personal Care",
+      "revenue": 28590.0,
+      "quantity": 98,
+      "transactions": 53
+    },
+    {
+      "store": "S164",
+      "category": "Sports",
+      "revenue": 40364.0,
+      "quantity": 36,
+      "transactions": 21
+    },
+    {
+      "store": "S165",
+      "category": "Electronics",
+      "revenue": 339266.0,
+      "quantity": 34,
+      "transactions": 22
+    },
+    {
+      "store": "S165",
+      "category": "Fashion",
+      "revenue": 190800.0,
+      "quantity": 100,
+      "transactions": 61
+    },
+    {
+      "store": "S165",
+      "category": "Grocery",
+      "revenue": 107714.0,
+      "quantity": 542,
+      "transactions": 193
+    },
+    {
+      "store": "S165",
+      "category": "Home & Kitchen",
+      "revenue": 103581.0,
+      "quantity": 119,
+      "transactions": 56
+    },
+    {
+      "store": "S165",
+      "category": "Personal Care",
+      "revenue": 41846.0,
+      "quantity": 152,
+      "transactions": 76
+    },
+    {
+      "store": "S165",
+      "category": "Sports",
+      "revenue": 56056.0,
+      "quantity": 44,
+      "transactions": 29
+    },
+    {
+      "store": "S166",
+      "category": "Electronics",
+      "revenue": 500057.0,
+      "quantity": 43,
+      "transactions": 29
+    },
+    {
+      "store": "S166",
+      "category": "Fashion",
+      "revenue": 95149.0,
+      "quantity": 51,
+      "transactions": 35
+    },
+    {
+      "store": "S166",
+      "category": "Grocery",
+      "revenue": 90498.0,
+      "quantity": 409,
+      "transactions": 162
+    },
+    {
+      "store": "S166",
+      "category": "Home & Kitchen",
+      "revenue": 107088.0,
+      "quantity": 112,
+      "transactions": 59
+    },
+    {
+      "store": "S166",
+      "category": "Personal Care",
+      "revenue": 32247.0,
+      "quantity": 119,
+      "transactions": 63
+    },
+    {
+      "store": "S166",
+      "category": "Sports",
+      "revenue": 40960.0,
+      "quantity": 40,
+      "transactions": 28
+    },
+    {
+      "store": "S167",
+      "category": "Electronics",
+      "revenue": 532050.0,
+      "quantity": 50,
+      "transactions": 31
+    },
+    {
+      "store": "S167",
+      "category": "Fashion",
+      "revenue": 143620.0,
+      "quantity": 80,
+      "transactions": 50
+    },
+    {
+      "store": "S167",
+      "category": "Grocery",
+      "revenue": 102776.0,
+      "quantity": 457,
+      "transactions": 172
+    },
+    {
+      "store": "S167",
+      "category": "Home & Kitchen",
+      "revenue": 96206.0,
+      "quantity": 94,
+      "transactions": 55
+    },
+    {
+      "store": "S167",
+      "category": "Personal Care",
+      "revenue": 37009.0,
+      "quantity": 135,
+      "transactions": 67
+    },
+    {
+      "store": "S167",
+      "category": "Sports",
+      "revenue": 45757.0,
+      "quantity": 43,
+      "transactions": 32
+    },
+    {
+      "store": "S168",
+      "category": "Electronics",
+      "revenue": 335666.0,
+      "quantity": 34,
+      "transactions": 23
+    },
+    {
+      "store": "S168",
+      "category": "Fashion",
+      "revenue": 152526.0,
+      "quantity": 74,
+      "transactions": 41
+    },
+    {
+      "store": "S168",
+      "category": "Grocery",
+      "revenue": 75063.0,
+      "quantity": 355,
+      "transactions": 137
+    },
+    {
+      "store": "S168",
+      "category": "Home & Kitchen",
+      "revenue": 82619.0,
+      "quantity": 81,
+      "transactions": 42
+    },
+    {
+      "store": "S168",
+      "category": "Personal Care",
+      "revenue": 30919.0,
+      "quantity": 109,
+      "transactions": 54
+    },
+    {
+      "store": "S168",
+      "category": "Sports",
+      "revenue": 44661.0,
+      "quantity": 39,
+      "transactions": 27
+    },
+    {
+      "store": "S169",
+      "category": "Electronics",
+      "revenue": 296663.0,
+      "quantity": 37,
+      "transactions": 25
+    },
+    {
+      "store": "S169",
+      "category": "Fashion",
+      "revenue": 148416.0,
+      "quantity": 84,
+      "transactions": 50
+    },
+    {
+      "store": "S169",
+      "category": "Grocery",
+      "revenue": 77901.0,
+      "quantity": 373,
+      "transactions": 144
+    },
+    {
+      "store": "S169",
+      "category": "Home & Kitchen",
+      "revenue": 127381.0,
+      "quantity": 119,
+      "transactions": 63
+    },
+    {
+      "store": "S169",
+      "category": "Personal Care",
+      "revenue": 30149.0,
+      "quantity": 103,
+      "transactions": 54
+    },
+    {
+      "store": "S169",
+      "category": "Sports",
+      "revenue": 44165.0,
+      "quantity": 35,
+      "transactions": 23
+    },
+    {
+      "store": "S170",
+      "category": "Electronics",
+      "revenue": 316662.0,
+      "quantity": 38,
+      "transactions": 27
+    },
+    {
+      "store": "S170",
+      "category": "Fashion",
+      "revenue": 135927.0,
+      "quantity": 73,
+      "transactions": 42
+    },
+    {
+      "store": "S170",
+      "category": "Grocery",
+      "revenue": 85034.0,
+      "quantity": 414,
+      "transactions": 150
+    },
+    {
+      "store": "S170",
+      "category": "Home & Kitchen",
+      "revenue": 97394.0,
+      "quantity": 106,
+      "transactions": 56
+    },
+    {
+      "store": "S170",
+      "category": "Personal Care",
+      "revenue": 33003.0,
+      "quantity": 123,
+      "transactions": 65
+    },
+    {
+      "store": "S170",
+      "category": "Sports",
+      "revenue": 49462.0,
+      "quantity": 38,
+      "transactions": 27
+    },
+    {
+      "store": "S171",
+      "category": "Electronics",
+      "revenue": 233376.0,
+      "quantity": 24,
+      "transactions": 16
+    },
+    {
+      "store": "S171",
+      "category": "Fashion",
+      "revenue": 78559.0,
+      "quantity": 41,
+      "transactions": 26
+    },
+    {
+      "store": "S171",
+      "category": "Grocery",
+      "revenue": 63352.0,
+      "quantity": 339,
+      "transactions": 120
+    },
+    {
+      "store": "S171",
+      "category": "Home & Kitchen",
+      "revenue": 58644.0,
+      "quantity": 56,
+      "transactions": 31
+    },
+    {
+      "store": "S171",
+      "category": "Personal Care",
+      "revenue": 33756.0,
+      "quantity": 126,
+      "transactions": 71
+    },
+    {
+      "store": "S171",
+      "category": "Sports",
+      "revenue": 31265.0,
+      "quantity": 35,
+      "transactions": 23
+    },
+    {
+      "store": "S172",
+      "category": "Electronics",
+      "revenue": 459354.0,
+      "quantity": 46,
+      "transactions": 31
+    },
+    {
+      "store": "S172",
+      "category": "Fashion",
+      "revenue": 142921.0,
+      "quantity": 79,
+      "transactions": 49
+    },
+    {
+      "store": "S172",
+      "category": "Grocery",
+      "revenue": 72574.0,
+      "quantity": 390,
+      "transactions": 141
+    },
+    {
+      "store": "S172",
+      "category": "Home & Kitchen",
+      "revenue": 110598.0,
+      "quantity": 102,
+      "transactions": 58
+    },
+    {
+      "store": "S172",
+      "category": "Personal Care",
+      "revenue": 33632.0,
+      "quantity": 130,
+      "transactions": 65
+    },
+    {
+      "store": "S172",
+      "category": "Sports",
+      "revenue": 53657.0,
+      "quantity": 43,
+      "transactions": 28
+    },
+    {
+      "store": "S173",
+      "category": "Electronics",
+      "revenue": 391344.0,
+      "quantity": 56,
+      "transactions": 38
+    },
+    {
+      "store": "S173",
+      "category": "Fashion",
+      "revenue": 143727.0,
+      "quantity": 73,
+      "transactions": 43
+    },
+    {
+      "store": "S173",
+      "category": "Grocery",
+      "revenue": 79203.0,
+      "quantity": 387,
+      "transactions": 155
+    },
+    {
+      "store": "S173",
+      "category": "Home & Kitchen",
+      "revenue": 118286.0,
+      "quantity": 114,
+      "transactions": 61
+    },
+    {
+      "store": "S173",
+      "category": "Personal Care",
+      "revenue": 27832.0,
+      "quantity": 102,
+      "transactions": 56
+    },
+    {
+      "store": "S173",
+      "category": "Sports",
+      "revenue": 44657.0,
+      "quantity": 43,
+      "transactions": 33
+    },
+    {
+      "store": "S174",
+      "category": "Electronics",
+      "revenue": 224676.0,
+      "quantity": 24,
+      "transactions": 19
+    },
+    {
+      "store": "S174",
+      "category": "Fashion",
+      "revenue": 113455.0,
+      "quantity": 45,
+      "transactions": 32
+    },
+    {
+      "store": "S174",
+      "category": "Grocery",
+      "revenue": 68722.0,
+      "quantity": 316,
+      "transactions": 126
+    },
+    {
+      "store": "S174",
+      "category": "Home & Kitchen",
+      "revenue": 56638.0,
+      "quantity": 62,
+      "transactions": 35
+    },
+    {
+      "store": "S174",
+      "category": "Personal Care",
+      "revenue": 22667.0,
+      "quantity": 85,
+      "transactions": 45
+    },
+    {
+      "store": "S174",
+      "category": "Sports",
+      "revenue": 52159.0,
+      "quantity": 41,
+      "transactions": 27
+    },
+    {
+      "store": "S175",
+      "category": "Electronics",
+      "revenue": 375967.0,
+      "quantity": 33,
+      "transactions": 23
+    },
+    {
+      "store": "S175",
+      "category": "Fashion",
+      "revenue": 118334.0,
+      "quantity": 66,
+      "transactions": 36
+    },
+    {
+      "store": "S175",
+      "category": "Grocery",
+      "revenue": 78351.0,
+      "quantity": 382,
+      "transactions": 139
+    },
+    {
+      "store": "S175",
+      "category": "Home & Kitchen",
+      "revenue": 87732.0,
+      "quantity": 68,
+      "transactions": 45
+    },
+    {
+      "store": "S175",
+      "category": "Personal Care",
+      "revenue": 27095.0,
+      "quantity": 95,
+      "transactions": 52
+    },
+    {
+      "store": "S175",
+      "category": "Sports",
+      "revenue": 65055.0,
+      "quantity": 45,
+      "transactions": 30
+    },
+    {
+      "store": "S176",
+      "category": "Electronics",
+      "revenue": 243373.0,
+      "quantity": 27,
+      "transactions": 20
+    },
+    {
+      "store": "S176",
+      "category": "Fashion",
+      "revenue": 112244.0,
+      "quantity": 56,
+      "transactions": 32
+    },
+    {
+      "store": "S176",
+      "category": "Grocery",
+      "revenue": 66345.0,
+      "quantity": 274,
+      "transactions": 119
+    },
+    {
+      "store": "S176",
+      "category": "Home & Kitchen",
+      "revenue": 73825.0,
+      "quantity": 75,
+      "transactions": 40
+    },
+    {
+      "store": "S176",
+      "category": "Personal Care",
+      "revenue": 25188.0,
+      "quantity": 80,
+      "transactions": 43
+    },
+    {
+      "store": "S176",
+      "category": "Sports",
+      "revenue": 53359.0,
+      "quantity": 41,
+      "transactions": 30
+    },
+    {
+      "store": "S177",
+      "category": "Electronics",
+      "revenue": 497537.0,
+      "quantity": 63,
+      "transactions": 44
+    },
+    {
+      "store": "S177",
+      "category": "Fashion",
+      "revenue": 134323.0,
+      "quantity": 77,
+      "transactions": 45
+    },
+    {
+      "store": "S177",
+      "category": "Grocery",
+      "revenue": 87786.0,
+      "quantity": 427,
+      "transactions": 164
+    },
+    {
+      "store": "S177",
+      "category": "Home & Kitchen",
+      "revenue": 97597.0,
+      "quantity": 103,
+      "transactions": 52
+    },
+    {
+      "store": "S177",
+      "category": "Personal Care",
+      "revenue": 45484.0,
+      "quantity": 162,
+      "transactions": 86
+    },
+    {
+      "store": "S177",
+      "category": "Sports",
+      "revenue": 51052.0,
+      "quantity": 48,
+      "transactions": 35
+    },
+    {
+      "store": "S178",
+      "category": "Electronics",
+      "revenue": 217967.0,
+      "quantity": 33,
+      "transactions": 22
+    },
+    {
+      "store": "S178",
+      "category": "Fashion",
+      "revenue": 91947.0,
+      "quantity": 53,
+      "transactions": 32
+    },
+    {
+      "store": "S178",
+      "category": "Grocery",
+      "revenue": 74012.0,
+      "quantity": 299,
+      "transactions": 118
+    },
+    {
+      "store": "S178",
+      "category": "Home & Kitchen",
+      "revenue": 66630.0,
+      "quantity": 70,
+      "transactions": 35
+    },
+    {
+      "store": "S178",
+      "category": "Personal Care",
+      "revenue": 22702.0,
+      "quantity": 82,
+      "transactions": 43
+    },
+    {
+      "store": "S178",
+      "category": "Sports",
+      "revenue": 38368.0,
+      "quantity": 32,
+      "transactions": 22
+    },
+    {
+      "store": "S179",
+      "category": "Electronics",
+      "revenue": 458856.0,
+      "quantity": 44,
+      "transactions": 29
+    },
+    {
+      "store": "S179",
+      "category": "Fashion",
+      "revenue": 182906.0,
+      "quantity": 94,
+      "transactions": 56
+    },
+    {
+      "store": "S179",
+      "category": "Grocery",
+      "revenue": 92526.0,
+      "quantity": 418,
+      "transactions": 159
+    },
+    {
+      "store": "S179",
+      "category": "Home & Kitchen",
+      "revenue": 104014.0,
+      "quantity": 86,
+      "transactions": 49
+    },
+    {
+      "store": "S179",
+      "category": "Personal Care",
+      "revenue": 38159.0,
+      "quantity": 131,
+      "transactions": 75
+    },
+    {
+      "store": "S179",
+      "category": "Sports",
+      "revenue": 49065.0,
+      "quantity": 35,
+      "transactions": 27
+    },
+    {
+      "store": "S180",
+      "category": "Electronics",
+      "revenue": 466052.0,
+      "quantity": 48,
+      "transactions": 31
+    },
+    {
+      "store": "S180",
+      "category": "Fashion",
+      "revenue": 206588.0,
+      "quantity": 112,
+      "transactions": 67
+    },
+    {
+      "store": "S180",
+      "category": "Grocery",
+      "revenue": 98097.0,
+      "quantity": 490,
+      "transactions": 183
+    },
+    {
+      "store": "S180",
+      "category": "Home & Kitchen",
+      "revenue": 120682.0,
+      "quantity": 118,
+      "transactions": 62
+    },
+    {
+      "store": "S180",
+      "category": "Personal Care",
+      "revenue": 38095.0,
+      "quantity": 131,
+      "transactions": 72
+    },
+    {
+      "store": "S180",
+      "category": "Sports",
+      "revenue": 80441.0,
+      "quantity": 59,
+      "transactions": 39
+    },
+    {
+      "store": "S181",
+      "category": "Electronics",
+      "revenue": 279563.0,
+      "quantity": 37,
+      "transactions": 25
+    },
+    {
+      "store": "S181",
+      "category": "Fashion",
+      "revenue": 105245.0,
+      "quantity": 55,
+      "transactions": 30
+    },
+    {
+      "store": "S181",
+      "category": "Grocery",
+      "revenue": 61581.0,
+      "quantity": 278,
+      "transactions": 107
+    },
+    {
+      "store": "S181",
+      "category": "Home & Kitchen",
+      "revenue": 66037.0,
+      "quantity": 63,
+      "transactions": 40
+    },
+    {
+      "store": "S181",
+      "category": "Personal Care",
+      "revenue": 34048.0,
+      "quantity": 120,
+      "transactions": 63
+    },
+    {
+      "store": "S181",
+      "category": "Sports",
+      "revenue": 33570.0,
+      "quantity": 30,
+      "transactions": 19
+    },
+    {
+      "store": "S182",
+      "category": "Electronics",
+      "revenue": 274371.0,
+      "quantity": 29,
+      "transactions": 22
+    },
+    {
+      "store": "S182",
+      "category": "Fashion",
+      "revenue": 119029.0,
+      "quantity": 71,
+      "transactions": 43
+    },
+    {
+      "store": "S182",
+      "category": "Grocery",
+      "revenue": 86654.0,
+      "quantity": 388,
+      "transactions": 151
+    },
+    {
+      "store": "S182",
+      "category": "Home & Kitchen",
+      "revenue": 97697.0,
+      "quantity": 103,
+      "transactions": 50
+    },
+    {
+      "store": "S182",
+      "category": "Personal Care",
+      "revenue": 38729.0,
+      "quantity": 129,
+      "transactions": 71
+    },
+    {
+      "store": "S182",
+      "category": "Sports",
+      "revenue": 54357.0,
+      "quantity": 43,
+      "transactions": 31
+    },
+    {
+      "store": "S183",
+      "category": "Electronics",
+      "revenue": 346156.0,
+      "quantity": 44,
+      "transactions": 27
+    },
+    {
+      "store": "S183",
+      "category": "Fashion",
+      "revenue": 92861.0,
+      "quantity": 39,
+      "transactions": 27
+    },
+    {
+      "store": "S183",
+      "category": "Grocery",
+      "revenue": 82669.0,
+      "quantity": 352,
+      "transactions": 133
+    },
+    {
+      "store": "S183",
+      "category": "Home & Kitchen",
+      "revenue": 80427.0,
+      "quantity": 73,
+      "transactions": 42
+    },
+    {
+      "store": "S183",
+      "category": "Personal Care",
+      "revenue": 21997.0,
+      "quantity": 79,
+      "transactions": 45
+    },
+    {
+      "store": "S183",
+      "category": "Sports",
+      "revenue": 47955.0,
+      "quantity": 45,
+      "transactions": 28
+    },
+    {
+      "store": "S184",
+      "category": "Electronics",
+      "revenue": 190760.0,
+      "quantity": 40,
+      "transactions": 25
+    },
+    {
+      "store": "S184",
+      "category": "Fashion",
+      "revenue": 146418.0,
+      "quantity": 82,
+      "transactions": 47
+    },
+    {
+      "store": "S184",
+      "category": "Grocery",
+      "revenue": 88485.0,
+      "quantity": 382,
+      "transactions": 147
+    },
+    {
+      "store": "S184",
+      "category": "Home & Kitchen",
+      "revenue": 100007.0,
+      "quantity": 93,
+      "transactions": 46
+    },
+    {
+      "store": "S184",
+      "category": "Personal Care",
+      "revenue": 36062.0,
+      "quantity": 126,
+      "transactions": 70
+    },
+    {
+      "store": "S184",
+      "category": "Sports",
+      "revenue": 33471.0,
+      "quantity": 29,
+      "transactions": 18
+    },
+    {
+      "store": "S185",
+      "category": "Electronics",
+      "revenue": 515442.0,
+      "quantity": 58,
+      "transactions": 39
+    },
+    {
+      "store": "S185",
+      "category": "Fashion",
+      "revenue": 111944.0,
+      "quantity": 56,
+      "transactions": 32
+    },
+    {
+      "store": "S185",
+      "category": "Grocery",
+      "revenue": 81116.0,
+      "quantity": 421,
+      "transactions": 157
+    },
+    {
+      "store": "S185",
+      "category": "Home & Kitchen",
+      "revenue": 113702.0,
+      "quantity": 98,
+      "transactions": 55
+    },
+    {
+      "store": "S185",
+      "category": "Personal Care",
+      "revenue": 35016.0,
+      "quantity": 118,
+      "transactions": 65
+    },
+    {
+      "store": "S185",
+      "category": "Sports",
+      "revenue": 52651.0,
+      "quantity": 49,
+      "transactions": 35
+    },
+    {
+      "store": "S186",
+      "category": "Electronics",
+      "revenue": 345866.0,
+      "quantity": 34,
+      "transactions": 23
+    },
+    {
+      "store": "S186",
+      "category": "Fashion",
+      "revenue": 105648.0,
+      "quantity": 52,
+      "transactions": 28
+    },
+    {
+      "store": "S186",
+      "category": "Grocery",
+      "revenue": 64858.0,
+      "quantity": 278,
+      "transactions": 113
+    },
+    {
+      "store": "S186",
+      "category": "Home & Kitchen",
+      "revenue": 54347.0,
+      "quantity": 53,
+      "transactions": 26
+    },
+    {
+      "store": "S186",
+      "category": "Personal Care",
+      "revenue": 25592.0,
+      "quantity": 90,
+      "transactions": 47
+    },
+    {
+      "store": "S186",
+      "category": "Sports",
+      "revenue": 34071.0,
+      "quantity": 29,
+      "transactions": 20
+    },
+    {
+      "store": "S187",
+      "category": "Electronics",
+      "revenue": 332070.0,
+      "quantity": 30,
+      "transactions": 22
+    },
+    {
+      "store": "S187",
+      "category": "Fashion",
+      "revenue": 112036.0,
+      "quantity": 64,
+      "transactions": 38
+    },
+    {
+      "store": "S187",
+      "category": "Grocery",
+      "revenue": 72102.0,
+      "quantity": 329,
+      "transactions": 134
+    },
+    {
+      "store": "S187",
+      "category": "Home & Kitchen",
+      "revenue": 81327.0,
+      "quantity": 73,
+      "transactions": 46
+    },
+    {
+      "store": "S187",
+      "category": "Personal Care",
+      "revenue": 25923.0,
+      "quantity": 97,
+      "transactions": 54
+    },
+    {
+      "store": "S187",
+      "category": "Sports",
+      "revenue": 68851.0,
+      "quantity": 49,
+      "transactions": 31
+    },
+    {
+      "store": "S188",
+      "category": "Electronics",
+      "revenue": 278058.0,
+      "quantity": 42,
+      "transactions": 28
+    },
+    {
+      "store": "S188",
+      "category": "Fashion",
+      "revenue": 165808.0,
+      "quantity": 92,
+      "transactions": 53
+    },
+    {
+      "store": "S188",
+      "category": "Grocery",
+      "revenue": 81686.0,
+      "quantity": 390,
+      "transactions": 151
+    },
+    {
+      "store": "S188",
+      "category": "Home & Kitchen",
+      "revenue": 98118.0,
+      "quantity": 82,
+      "transactions": 49
+    },
+    {
+      "store": "S188",
+      "category": "Personal Care",
+      "revenue": 26525.0,
+      "quantity": 93,
+      "transactions": 49
+    },
+    {
+      "store": "S188",
+      "category": "Sports",
+      "revenue": 72440.0,
+      "quantity": 60,
+      "transactions": 40
+    },
+    {
+      "store": "S189",
+      "category": "Electronics",
+      "revenue": 406664.0,
+      "quantity": 36,
+      "transactions": 25
+    },
+    {
+      "store": "S189",
+      "category": "Fashion",
+      "revenue": 94027.0,
+      "quantity": 73,
+      "transactions": 37
+    },
+    {
+      "store": "S189",
+      "category": "Grocery",
+      "revenue": 82737.0,
+      "quantity": 396,
+      "transactions": 162
+    },
+    {
+      "store": "S189",
+      "category": "Home & Kitchen",
+      "revenue": 79636.0,
+      "quantity": 64,
+      "transactions": 41
+    },
+    {
+      "store": "S189",
+      "category": "Personal Care",
+      "revenue": 29190.0,
+      "quantity": 110,
+      "transactions": 61
+    },
+    {
+      "store": "S189",
+      "category": "Sports",
+      "revenue": 58452.0,
+      "quantity": 48,
+      "transactions": 30
+    },
+    {
+      "store": "S190",
+      "category": "Electronics",
+      "revenue": 324366.0,
+      "quantity": 34,
+      "transactions": 28
+    },
+    {
+      "store": "S190",
+      "category": "Fashion",
+      "revenue": 158414.0,
+      "quantity": 86,
+      "transactions": 50
+    },
+    {
+      "store": "S190",
+      "category": "Grocery",
+      "revenue": 88740.0,
+      "quantity": 404,
+      "transactions": 157
+    },
+    {
+      "store": "S190",
+      "category": "Home & Kitchen",
+      "revenue": 109992.0,
+      "quantity": 108,
+      "transactions": 59
+    },
+    {
+      "store": "S190",
+      "category": "Personal Care",
+      "revenue": 44446.0,
+      "quantity": 156,
+      "transactions": 80
+    },
+    {
+      "store": "S190",
+      "category": "Sports",
+      "revenue": 63443.0,
+      "quantity": 57,
+      "transactions": 33
+    },
+    {
+      "store": "S191",
+      "category": "Electronics",
+      "revenue": 440664.0,
+      "quantity": 36,
+      "transactions": 25
+    },
+    {
+      "store": "S191",
+      "category": "Fashion",
+      "revenue": 84550.0,
+      "quantity": 50,
+      "transactions": 29
+    },
+    {
+      "store": "S191",
+      "category": "Grocery",
+      "revenue": 65404.0,
+      "quantity": 301,
+      "transactions": 119
+    },
+    {
+      "store": "S191",
+      "category": "Home & Kitchen",
+      "revenue": 56328.0,
+      "quantity": 72,
+      "transactions": 33
+    },
+    {
+      "store": "S191",
+      "category": "Personal Care",
+      "revenue": 24296.0,
+      "quantity": 88,
+      "transactions": 50
+    },
+    {
+      "store": "S191",
+      "category": "Sports",
+      "revenue": 36173.0,
+      "quantity": 27,
+      "transactions": 18
+    },
+    {
+      "store": "S192",
+      "category": "Electronics",
+      "revenue": 495348.0,
+      "quantity": 52,
+      "transactions": 39
+    },
+    {
+      "store": "S192",
+      "category": "Fashion",
+      "revenue": 87338.0,
+      "quantity": 62,
+      "transactions": 37
+    },
+    {
+      "store": "S192",
+      "category": "Grocery",
+      "revenue": 75703.0,
+      "quantity": 404,
+      "transactions": 154
+    },
+    {
+      "store": "S192",
+      "category": "Home & Kitchen",
+      "revenue": 110298.0,
+      "quantity": 102,
+      "transactions": 61
+    },
+    {
+      "store": "S192",
+      "category": "Personal Care",
+      "revenue": 27407.0,
+      "quantity": 93,
+      "transactions": 61
+    },
+    {
+      "store": "S192",
+      "category": "Sports",
+      "revenue": 67351.0,
+      "quantity": 49,
+      "transactions": 33
+    },
+    {
+      "store": "S193",
+      "category": "Electronics",
+      "revenue": 291660.0,
+      "quantity": 40,
+      "transactions": 27
+    },
+    {
+      "store": "S193",
+      "category": "Fashion",
+      "revenue": 77253.0,
+      "quantity": 47,
+      "transactions": 30
+    },
+    {
+      "store": "S193",
+      "category": "Grocery",
+      "revenue": 83881.0,
+      "quantity": 381,
+      "transactions": 150
+    },
+    {
+      "store": "S193",
+      "category": "Home & Kitchen",
+      "revenue": 82313.0,
+      "quantity": 87,
+      "transactions": 47
+    },
+    {
+      "store": "S193",
+      "category": "Personal Care",
+      "revenue": 25126.0,
+      "quantity": 78,
+      "transactions": 45
+    },
+    {
+      "store": "S193",
+      "category": "Sports",
+      "revenue": 40260.0,
+      "quantity": 40,
+      "transactions": 28
+    },
+    {
+      "store": "S194",
+      "category": "Electronics",
+      "revenue": 324067.0,
+      "quantity": 33,
+      "transactions": 25
+    },
+    {
+      "store": "S194",
+      "category": "Fashion",
+      "revenue": 161122.0,
+      "quantity": 78,
+      "transactions": 49
+    },
+    {
+      "store": "S194",
+      "category": "Grocery",
+      "revenue": 69750.0,
+      "quantity": 328,
+      "transactions": 136
+    },
+    {
+      "store": "S194",
+      "category": "Home & Kitchen",
+      "revenue": 70236.0,
+      "quantity": 64,
+      "transactions": 39
+    },
+    {
+      "store": "S194",
+      "category": "Personal Care",
+      "revenue": 23204.0,
+      "quantity": 74,
+      "transactions": 43
+    },
+    {
+      "store": "S194",
+      "category": "Sports",
+      "revenue": 53954.0,
+      "quantity": 46,
+      "transactions": 29
+    },
+    {
+      "store": "S195",
+      "category": "Electronics",
+      "revenue": 300955.0,
+      "quantity": 45,
+      "transactions": 33
+    },
+    {
+      "store": "S195",
+      "category": "Fashion",
+      "revenue": 117133.0,
+      "quantity": 67,
+      "transactions": 39
+    },
+    {
+      "store": "S195",
+      "category": "Grocery",
+      "revenue": 73783.0,
+      "quantity": 317,
+      "transactions": 134
+    },
+    {
+      "store": "S195",
+      "category": "Home & Kitchen",
+      "revenue": 61114.0,
+      "quantity": 86,
+      "transactions": 42
+    },
+    {
+      "store": "S195",
+      "category": "Personal Care",
+      "revenue": 29104.0,
+      "quantity": 106,
+      "transactions": 58
+    },
+    {
+      "store": "S195",
+      "category": "Sports",
+      "revenue": 50360.0,
+      "quantity": 40,
+      "transactions": 25
+    },
+    {
+      "store": "S196",
+      "category": "Electronics",
+      "revenue": 167069.0,
+      "quantity": 31,
+      "transactions": 21
+    },
+    {
+      "store": "S196",
+      "category": "Fashion",
+      "revenue": 77854.0,
+      "quantity": 46,
+      "transactions": 27
+    },
+    {
+      "store": "S196",
+      "category": "Grocery",
+      "revenue": 62537.0,
+      "quantity": 327,
+      "transactions": 118
+    },
+    {
+      "store": "S196",
+      "category": "Home & Kitchen",
+      "revenue": 59643.0,
+      "quantity": 57,
+      "transactions": 30
+    },
+    {
+      "store": "S196",
+      "category": "Personal Care",
+      "revenue": 27708.0,
+      "quantity": 100,
+      "transactions": 53
+    },
+    {
+      "store": "S196",
+      "category": "Sports",
+      "revenue": 26675.0,
+      "quantity": 25,
+      "transactions": 19
+    },
+    {
+      "store": "S197",
+      "category": "Electronics",
+      "revenue": 396167.0,
+      "quantity": 33,
+      "transactions": 26
+    },
+    {
+      "store": "S197",
+      "category": "Fashion",
+      "revenue": 85540.0,
+      "quantity": 60,
+      "transactions": 37
+    },
+    {
+      "store": "S197",
+      "category": "Grocery",
+      "revenue": 64114.0,
+      "quantity": 299,
+      "transactions": 113
+    },
+    {
+      "store": "S197",
+      "category": "Home & Kitchen",
+      "revenue": 57837.0,
+      "quantity": 63,
+      "transactions": 30
+    },
+    {
+      "store": "S197",
+      "category": "Personal Care",
+      "revenue": 24933.0,
+      "quantity": 85,
+      "transactions": 46
+    },
+    {
+      "store": "S197",
+      "category": "Sports",
+      "revenue": 35968.0,
+      "quantity": 32,
+      "transactions": 23
+    },
+    {
+      "store": "S198",
+      "category": "Electronics",
+      "revenue": 191973.0,
+      "quantity": 27,
+      "transactions": 15
+    },
+    {
+      "store": "S198",
+      "category": "Fashion",
+      "revenue": 135627.0,
+      "quantity": 73,
+      "transactions": 40
+    },
+    {
+      "store": "S198",
+      "category": "Grocery",
+      "revenue": 63072.0,
+      "quantity": 297,
+      "transactions": 117
+    },
+    {
+      "store": "S198",
+      "category": "Home & Kitchen",
+      "revenue": 70323.0,
+      "quantity": 77,
+      "transactions": 43
+    },
+    {
+      "store": "S198",
+      "category": "Personal Care",
+      "revenue": 24000.0,
+      "quantity": 86,
+      "transactions": 46
+    },
+    {
+      "store": "S198",
+      "category": "Sports",
+      "revenue": 32275.0,
+      "quantity": 25,
+      "transactions": 17
+    },
+    {
+      "store": "S199",
+      "category": "Electronics",
+      "revenue": 324564.0,
+      "quantity": 36,
+      "transactions": 24
+    },
+    {
+      "store": "S199",
+      "category": "Fashion",
+      "revenue": 104648.0,
+      "quantity": 52,
+      "transactions": 33
+    },
+    {
+      "store": "S199",
+      "category": "Grocery",
+      "revenue": 76670.0,
+      "quantity": 337,
+      "transactions": 134
+    },
+    {
+      "store": "S199",
+      "category": "Home & Kitchen",
+      "revenue": 80330.0,
+      "quantity": 70,
+      "transactions": 36
+    },
+    {
+      "store": "S199",
+      "category": "Personal Care",
+      "revenue": 28889.0,
+      "quantity": 109,
+      "transactions": 59
+    },
+    {
+      "store": "S199",
+      "category": "Sports",
+      "revenue": 37461.0,
+      "quantity": 39,
+      "transactions": 26
+    },
+    {
+      "store": "S200",
+      "category": "Electronics",
+      "revenue": 327465.0,
+      "quantity": 35,
+      "transactions": 23
+    },
+    {
+      "store": "S200",
+      "category": "Fashion",
+      "revenue": 157921.0,
+      "quantity": 79,
+      "transactions": 43
+    },
+    {
+      "store": "S200",
+      "category": "Grocery",
+      "revenue": 80006.0,
+      "quantity": 386,
+      "transactions": 148
+    },
+    {
+      "store": "S200",
+      "category": "Home & Kitchen",
+      "revenue": 82227.0,
+      "quantity": 73,
+      "transactions": 38
+    },
+    {
+      "store": "S200",
+      "category": "Personal Care",
+      "revenue": 28754.0,
+      "quantity": 102,
+      "transactions": 56
+    },
+    {
+      "store": "S200",
+      "category": "Sports",
+      "revenue": 35568.0,
+      "quantity": 32,
+      "transactions": 21
+    }
+  ]
+}

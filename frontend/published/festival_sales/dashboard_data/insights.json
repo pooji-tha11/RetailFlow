@@ -1,0 +1,78 @@
+{
+  "anomalies": [
+    {
+      "entity": "F007",
+      "metric": "Store revenue",
+      "value": 1531816.0,
+      "classification": "High",
+      "lower_limit": 215085.62,
+      "upper_limit": 1421400.62
+    },
+    {
+      "entity": "Clay Diya Pack",
+      "metric": "Product units sold",
+      "value": 18053,
+      "classification": "High",
+      "lower_limit": 0,
+      "upper_limit": 17921.12
+    }
+  ],
+  "ranges": [
+    {
+      "metric": "Store revenue",
+      "checked": 80,
+      "lower_limit": 215085.62,
+      "upper_limit": 1421400.62
+    },
+    {
+      "metric": "Product units sold",
+      "checked": 18,
+      "lower_limit": 0,
+      "upper_limit": 17921.12
+    },
+    {
+      "metric": "Daily revenue",
+      "checked": 7,
+      "lower_limit": 0,
+      "upper_limit": 19415158.75
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "High",
+      "title": "Look into the sales drop on 2026-11-08",
+      "finding": "Revenue fell 57.54% from the previous trading day.",
+      "action": "Check for stock-outs, store closures or missing data on that date."
+    },
+    {
+      "priority": "High",
+      "title": "Support store F076",
+      "finding": "It earned ₹4,21,730, which is 48.6% below the store average.",
+      "action": "Compare its product mix and stock levels with a store near the average."
+    },
+    {
+      "priority": "Medium",
+      "title": "Keep Clay Diya Pack in stock",
+      "finding": "It is the best seller by volume, at about 2,579 units a day across all stores.",
+      "action": "Plan for roughly 18,053 units a week if demand stays the same."
+    },
+    {
+      "priority": "Medium",
+      "title": "Match staffing to the busiest hours",
+      "finding": "The hours starting 17:00, 18:00, 19:00 bring in 32.9% of revenue.",
+      "action": "Put more staff on billing in those hours, and restock shelves before they begin."
+    },
+    {
+      "priority": "Low",
+      "title": "Learn from store F007",
+      "finding": "It earned ₹15,31,816, which is 86.6% above the store average.",
+      "action": "Review what it stocks and how it sells, then trial that in weaker stores."
+    },
+    {
+      "priority": "Low",
+      "title": "Simplify stock control for 4 Class C products",
+      "finding": "Together they bring in only 7.6% of revenue.",
+      "action": "Use simple reorder rules for these, and keep close tracking for Class A products."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "name": "10",
+    "revenue": 3251418.0,
+    "quantity": 4994,
+    "transactions": 1972,
+    "average_unit_price": 852.14,
+    "average_transaction_value": 1648.79,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "11",
+    "revenue": 5250217.0,
+    "quantity": 7949,
+    "transactions": 3127,
+    "average_unit_price": 858.99,
+    "average_transaction_value": 1678.99,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "12",
+    "revenue": 6317602.0,
+    "quantity": 10237,
+    "transactions": 3995,
+    "average_unit_price": 790.12,
+    "average_transaction_value": 1581.38,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "13",
+    "revenue": 5284685.0,
+    "quantity": 7868,
+    "transactions": 3128,
+    "average_unit_price": 841.09,
+    "average_transaction_value": 1689.48,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "14",
+    "revenue": 3893394.0,
+    "quantity": 5963,
+    "transactions": 2357,
+    "average_unit_price": 821.83,
+    "average_transaction_value": 1651.84,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "15",
+    "revenue": 4552717.0,
+    "quantity": 7053,
+    "transactions": 2837,
+    "average_unit_price": 830.15,
+    "average_transaction_value": 1604.76,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "16",
+    "revenue": 5828452.0,
+    "quantity": 9100,
+    "transactions": 3566,
+    "average_unit_price": 823.26,
+    "average_transaction_value": 1634.45,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "17",
+    "revenue": 7125211.0,
+    "quantity": 10964,
+    "transactions": 4322,
+    "average_unit_price": 824.32,
+    "average_transaction_value": 1648.59,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "18",
+    "revenue": 8003473.0,
+    "quantity": 11858,
+    "transactions": 4767,
+    "average_unit_price": 847.32,
+    "average_transaction_value": 1678.93,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "19",
+    "revenue": 6476040.0,
+    "quantity": 10108,
+    "transactions": 3991,
+    "average_unit_price": 820.57,
+    "average_transaction_value": 1622.66,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "20",
+    "revenue": 5151780.0,
+    "quantity": 7937,
+    "transactions": 3183,
+    "average_unit_price": 816.6,
+    "average_transaction_value": 1618.53,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "21",
+    "revenue": 3211122.0,
+    "quantity": 5100,
+    "transactions": 2001,
+    "average_unit_price": 804.21,
+    "average_transaction_value": 1604.76,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  },
+  {
+    "name": "22",
+    "revenue": 1321418.0,
+    "quantity": 1909,
+    "transactions": 754,
+    "average_unit_price": 860.99,
+    "average_transaction_value": 1752.54,
+    "minimum_transaction": 120.0,
+    "maximum_transaction": 14998.0
+  }
+]
