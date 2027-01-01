@@ -1,7 +1,6 @@
 # Created while running
 logs/
 uploads/
-frontend/data/
 __pycache__/
 
 # Personal and system files

@@ -1,11 +1,10 @@
 #!/bin/bash
-# RetailFlow: CSV -> HDFS -> Hadoop Streaming MapReduce -> dashboard reports
-# Usage: ./run_hadoop.sh [path/to/data.csv] [name to show on the dashboard]
+# RetailFlow: CSV -> HDFS -> Hadoop Streaming MapReduce -> reports
+# Usage: ./run_hadoop.sh [path/to/data.csv]
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 INPUT="${1:-$ROOT/retail_sales.csv}"
-LABEL="${2:-$(basename "$INPUT")}"
 PYTHON="${PYTHON:-$(command -v python3)}"
 RUN_ID="$(date +%Y%m%d-%H%M%S)-$$"
 # The built-in datasets have fixed HDFS paths; uploaded files get their own.
@@ -35,8 +34,8 @@ grep -Eq '^(TOTAL|INVALID)[|]' "$RESULT" || fail "Local test produced no output.
 step "Checking HDFS"
 port_open() { nc -z localhost "$1" >/dev/null 2>&1; }
 if ! port_open 9000 || ! port_open 9866; then
-    port_open 9000 || hdfs --daemon start namenode
-    port_open 9866 || hdfs --daemon start datanode
+    port_open 9000 || hdfs --daemon start namenode >>"$LOG" 2>&1
+    port_open 9866 || hdfs --daemon start datanode >>"$LOG" 2>&1
     for _ in $(seq 1 30); do
         if port_open 9000 && port_open 9866; then break; fi
         sleep 1
@@ -50,7 +49,6 @@ hdfs dfs -mkdir -p "$(dirname "$HDFS_IN")" 2>>"$LOG"
 hdfs dfs -put -f "$INPUT" "$HDFS_IN" 2>>"$LOG" || fail "Could not write to HDFS. See $LOG"
 
 step "Running MapReduce job"
-START=$(date +%s)
 hadoop jar "$JAR" \
     -D mapreduce.job.name="RetailFlow $RUN_ID" \
     -D mapreduce.framework.name=local \
@@ -60,15 +58,13 @@ hadoop jar "$JAR" \
     -mapper "$PYTHON $ROOT/mapper.py" \
     -combiner "$PYTHON $ROOT/combiner.py" \
     -reducer "$PYTHON $ROOT/reducer.py" >>"$LOG" 2>&1 || fail "MapReduce job failed. See $LOG"
-SECONDS_TAKEN=$(( $(date +%s) - START ))
 
 step "Reading results from HDFS"
 hdfs dfs -test -e "$HDFS_OUT/_SUCCESS" 2>>"$LOG" || fail "The job left no _SUCCESS marker. See $LOG"
 hdfs dfs -cat "$HDFS_OUT/part-*" >"$RESULT" 2>>"$LOG"
 
-step "Building dashboard reports"
-"$PYTHON" "$ROOT/generate_reports.py" --input "$RESULT" --dataset "$LABEL" \
-    --log "$LOG" --seconds "$SECONDS_TAKEN" --hdfs-input "$HDFS_IN" --hdfs-output "$HDFS_OUT"
+step "Building reports"
+"$PYTHON" "$ROOT/generate_reports.py" --input "$RESULT"
 mv "$RESULT" "$ROOT/results.txt"
 
 step "Drawing charts"

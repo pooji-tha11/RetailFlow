@@ -1,813 +1,113 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>RetailFlow | Big Data Analytics</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Chart.js -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
-
-    <!-- Papa Parse -->
-    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RetailFlow | Retail analytics with MapReduce</title>
+<meta name="description" content="Create or upload retail sales data and run a MapReduce job on it in the browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238E3B75'/%3E%3Cpath d='M8 23V13h4v10zm6 0V8h4v15zm6 0v-7h4v7z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="dashboard">
+<aside class="sidebar">
+    <div class="brand">RetailFlow</div>
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Pages">
+        <a href="#run">Run a job</a>
+        <a href="#overview">Overview</a>
+        <a href="#trends">Sales over time</a>
+        <a href="#products">Products</a>
+        <a href="#categories">Categories</a>
+        <a href="#stores">Stores</a>
+        <a href="#cities">Cities and payments</a>
+        <a href="#insights">Insights</a>
+        <a href="#simulator">Price simulator</a>
+        <a href="#mapreduce">How the job ran</a>
+        <a href="#data">Data and downloads</a>
+    </nav>
+    <div class="showing">
+        <span>Showing</span>
+        <strong id="fileName">Nothing yet</strong>
+        <span id="fileFacts"></span>
+    </div>
+</aside>
 
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
+<main id="main" tabindex="-1">
+    <header class="page-head">
+        <h1 id="pageTitle">Run a job</h1>
+        <p id="pageNote"></p>
+    </header>
 
-        <div class="brand">
-            <div class="brand-icon">R</div>
-            <div>
-                <h2>Retail<span>Flow</span></h2>
-                <p>Analytics Platform</p>
+    <section class="filters" id="filters" aria-label="Filters" hidden>
+        <div class="filter-row">
+            <label>From <input type="date" id="fromDate"></label>
+            <label>To <input type="date" id="toDate"></label>
+            <label>Hours <select id="fromHour" aria-label="First hour"></select></label>
+            <label>to <select id="toHour" aria-label="Last hour"></select></label>
+            <div id="pickers" class="pickers"></div>
+            <button type="button" class="quiet" id="clearFilters" hidden>Clear filters</button>
+        </div>
+        <p id="filterNote" role="status"></p>
+    </section>
+
+    <section id="runPage">
+        <div class="panel">
+            <h2>1. Choose the data</h2>
+            <div class="sources" id="sources" role="radiogroup" aria-label="Data source"></div>
+
+            <div id="settingsBox">
+                <h3>Adjust the dataset</h3>
+                <div class="settings" id="settings"></div>
+                <button type="button" class="quiet" id="resetSettings">Reset to defaults</button>
+            </div>
+
+            <div id="uploadBox" hidden>
+                <label class="drop" id="drop">
+                    <input type="file" id="fileInput" accept=".csv,text/csv">
+                    <strong>Choose a CSV file, or drop one here</strong>
+                    <span>It stays in your browser and is never uploaded to a server. Up to 100 MB.</span>
+                </label>
+                <div id="mapping" hidden></div>
             </div>
         </div>
 
-        <div class="nav-section">
-            <p class="nav-label">WORKSPACE</p>
-
-            <a href="#upload" class="nav-link active">
-                <span>↑</span> Upload Data
-            </a>
-
-            <a href="#overview" class="nav-link">
-                <span>◫</span> Overview
-            </a>
-
-            <a href="#sales" class="nav-link">
-                <span>↗</span> Sales Analytics
-            </a>
-
-            <a href="#products" class="nav-link">
-                <span>▤</span> Products
-            </a>
-
-            <a href="#stores" class="nav-link">
-                <span>⌂</span> Stores
-            </a>
-
-            <a href="#categories" class="nav-link">
-                <span>◔</span> Categories
-            </a>
-
-            <a href="#segments" class="nav-link">
-                <span>◎</span> Cities &amp; Payments
-            </a>
-
-            <a href="#time-analysis" class="nav-link">
-                <span>◷</span> Time Analysis
-            </a>
-
-            <a href="#insights" class="nav-link">
-                <span>✧</span> Insights
-            </a>
-
-            <a href="#simulator" class="nav-link">
-                <span>⇄</span> Price Simulator
-            </a>
-
-            <a href="#reports" class="nav-link">
-                <span>↓</span> Reports
-            </a>
-
-            <a href="#architecture" class="nav-link">
-                <span>⛁</span> Hadoop Pipeline
-            </a>
-
+        <div class="panel">
+            <h2>2. Set up the MapReduce job</h2>
+            <div class="settings" id="jobSettings">
+                <label class="setting"><span>HDFS block size</span>
+                    <select id="blockSize">
+                        <option value="0.25">256 KB</option><option value="0.5">512 KB</option>
+                        <option value="1" selected>1 MB</option><option value="2">2 MB</option><option value="4">4 MB</option>
+                        <option value="16">16 MB</option><option value="64">64 MB</option><option value="128">128 MB (Hadoop default)</option>
+                    </select>
+                    <small>Each block gets its own map task.</small></label>
+                <label class="setting"><span>Reducers</span>
+                    <select id="reducers"><option>1</option><option>2</option><option>3</option><option>4</option><option>6</option><option>8</option></select>
+                    <small>Keys are divided between them by hash.</small></label>
+                <label class="setting check"><input type="checkbox" id="combiner" checked>
+                    <span>Use a combiner</span>
+                    <small>Adds up each block's pairs first, so fewer are shuffled.</small></label>
+            </div>
         </div>
 
-        <div class="sidebar-footer">
-            <p>BIG DATA ANALYTICS</p>
-            <span>Powered by Hadoop MapReduce</span>
+        <div class="run-bar">
+            <button type="button" class="primary" id="runButton">Run MapReduce</button>
+            <p id="runStatus" role="status"></p>
         </div>
-
-    </aside>
-
-
-    <!-- MAIN CONTENT -->
-    <main class="main-content">
-
-        <!-- HEADER -->
-        <header class="topbar">
-
-            <div>
-                <p class="breadcrumb">Workspace / Retail Analytics</p>
-                <h1>Retail Performance</h1>
-                <p class="subtitle">
-                    Understand sales. Discover patterns. Make better decisions.
-                </p>
-            </div>
-
-            <div class="header-right">
-                <span class="status-dot"></span>
-                <span id="datasetStatus">Loading analytics...</span>
-            </div>
-
-        </header>
-
-
-        <!-- CSV EXPLORER -->
-        <section class="section" id="upload">
-
-            <div class="section-heading">
-                <div>
-                    <h2>Choose Your Data</h2>
-                    <p>Upload a retail CSV, or pick a built-in dataset. The whole dashboard updates to match.</p>
-                </div>
-
-                <span class="date-label">CSV SUPPORTED</span>
-            </div>
-
-            <label for="csvFile" class="upload-box" id="uploadBox">
-
-                <div class="upload-icon">↑</div>
-
-                <h3>Drop your CSV file here</h3>
-
-                <p>or <span>browse files</span> from your computer</p>
-
-                <small>Upload a .csv file to get started</small>
-
-                <input
-                    type="file"
-                    id="csvFile"
-                    accept=".csv,text/csv"
-                    hidden
-                >
-
-            </label>
-
-            <div class="file-info" id="fileInfo">
-                No file chosen yet.
-            </div>
-
-            <p class="picker-title">Or use a built-in dataset</p>
-            <div class="picker">
-                <div class="picker-item">
-                    <button class="picker-button" type="button" data-dataset="retail_sales" aria-pressed="false">
-                        <strong>Retail week</strong>
-                        <span>1,00,000 sales, 200 stores, December 2026</span>
-                    </button>
-                    <a href="data/retail_sales.csv" download>Download retail_sales.csv</a>
-                </div>
-                <div class="picker-item">
-                    <button class="picker-button" type="button" data-dataset="festival_sales" aria-pressed="false">
-                        <strong>Festival week</strong>
-                        <span>40,000 sales, 80 stores, Diwali 2026</span>
-                    </button>
-                    <a href="data/festival_sales.csv" download>Download festival_sales.csv</a>
-                </div>
-            </div>
-            <p class="job-status" id="jobStatus" role="status"></p>
-
-            <div id="fileDetails" hidden>
-            <h3 class="sub-heading">Inside the file you uploaded</h3>
-            <div class="stats-grid">
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Total Rows</p>
-                    </div>
-                    <h2 id="totalRows">--</h2>
-                    <span>Records in dataset</span>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Total Columns</p>
-                    </div>
-                    <h2 id="totalColumns">--</h2>
-                    <span>Available attributes</span>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Numeric Columns</p>
-                    </div>
-                    <h2 id="numericColumns">--</h2>
-                    <span>Quantitative attributes</span>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Missing Values</p>
-                    </div>
-                    <h2 id="missingValues">--</h2>
-                    <span>Empty cells detected</span>
-                </div>
-
-            </div>
-
-            <div class="table-card">
-                <div class="table-heading">
-                    <h3>Column Summary</h3>
-                    <span>DATA PROFILE</span>
-                </div>
-
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Column Name</th>
-                                <th>Data Type</th>
-                                <th>Unique Values</th>
-                                <th>Missing Values</th>
-                            </tr>
-                        </thead>
-
-                        <tbody id="columnTable">
-                            <tr>
-                                <td colspan="4" class="empty-state">
-                                    Upload a dataset to view column details.
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <div class="chart-controls">
-
-                <div class="control-group">
-                    <label for="chartType">Chart Type</label>
-                    <select id="chartType">
-                        <option value="bar">Bar Chart</option>
-                        <option value="line">Line Chart</option>
-                        <option value="pie">Pie Chart</option>
-                        <option value="doughnut">Doughnut Chart</option>
-                        <option value="scatter">Scatter Plot</option>
-                    </select>
-                </div>
-
-                <div class="control-group">
-                    <label for="xAxis">X-Axis</label>
-                    <select id="xAxis">
-                        <option value="">Upload a dataset first</option>
-                    </select>
-                </div>
-
-                <div class="control-group">
-                    <label for="yAxis">Y-Axis</label>
-                    <select id="yAxis">
-                        <option value="">Upload a dataset first</option>
-                    </select>
-                </div>
-
-                <button id="generateChart" class="generate-btn">
-                    Generate Chart ↗
-                </button>
-
-            </div>
-
-            <div class="chart-card">
-                <div class="chart-title">
-                    <div>
-                        <h3>Custom Visualization</h3>
-                        <p id="chartDescription">
-                            Upload a dataset and choose your columns.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="chart-container">
-                    <canvas id="customChart"></canvas>
-                </div>
-            </div>
-            </div>
-
-            <div class="source-card" id="sourceCard" aria-live="polite">
-                <p class="source-label" id="sourceLabel">Loading...</p>
-                <h3 id="sourceName"></h3>
-                <p id="sourceText"></p>
-            </div>
-
-        </section>
-
-
-        <!-- OVERVIEW -->
-        <section class="section" id="overview">
-
-            <div class="section-heading">
-                <div>
-                    <h2>Business Overview</h2>
-                    <p>A snapshot of your retail performance.</p>
-                </div>
-
-                
-            </div>
-
-            <div class="stats-grid">
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Total Revenue</p>
-                        <span class="stat-icon">₹</span>
-                    </div>
-                    <h2 id="totalRevenue">--</h2>
-                    <span>Revenue generated</span>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Transactions</p>
-                        <span class="stat-icon">▤</span>
-                    </div>
-                    <h2 id="totalTransactions">--</h2>
-                    <span>Total transactions</span>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Units Sold</p>
-                        <span class="stat-icon">▥</span>
-                    </div>
-                    <h2 id="totalUnits">--</h2>
-                    <span>Products sold</span>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Average Transaction</p>
-                        <span class="stat-icon">₹</span>
-                    </div>
-                    <h2 id="averageTransaction">--</h2>
-                    <span>Average transaction value</span>
-                </div>
-
-            </div>
-
-            <div class="overview-meta">
-                <span id="engineNote"></span>
-                <span id="datasetName"></span>
-                <span id="qualityNote"></span>
-            </div>
-
-        </section>
-
-
-        <!-- SALES ANALYTICS -->
-        <section class="section" id="sales">
-
-            <div class="section-heading">
-                <div>
-                    <h2>Sales Performance</h2>
-                    <p>Track revenue movement across the dataset.</p>
-                </div>
-            </div>
-
-            <div class="chart-controls">
-                <div class="control-group"><label for="startDate">From</label><input id="startDate" type="date"></div>
-                <div class="control-group"><label for="endDate">To</label><input id="endDate" type="date"></div>
-                <button id="resetDates" class="generate-btn" type="button">Show all dates</button>
-                <p class="note">Dates apply to the sales, category and time charts. Product, store, city and payment totals always cover the full dataset.</p>
-            </div>
-
-            <div class="analytics-grid">
-
-                <div class="chart-card large-chart">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Daily Revenue Trend</h3>
-                            <p>Revenue generated each day</p>
-                        </div>
-                    </div>
-
-                    <div class="chart-container">
-                        <canvas id="dailyRevenueChart"></canvas>
-                    </div>
-                </div>
-
-                <div class="chart-card">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Revenue Summary</h3>
-                            <p>Overall transaction metrics</p>
-                        </div>
-                    </div>
-
-                    <div class="summary-list" id="salesSummary">
-                        <p>Loading sales summary...</p>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- PRODUCT ANALYTICS -->
-        <section class="section" id="products">
-
-            <div class="section-heading">
-                <div>
-                    <h2>Product Performance</h2>
-                    <p>Identify your best-performing products.</p>
-                </div>
-            </div>
-
-            <div class="stats-grid product-stats">
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Top Revenue Product</p>
-                        <span class="stat-icon">↑</span>
-                    </div>
-                    <h2 id="topRevenueProduct">--</h2>
-                    <span id="topRevenueValue">Revenue leader</span>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-top">
-                        <p>Top Selling Product</p>
-                        <span class="stat-icon">★</span>
-                    </div>
-                    <h2 id="topSellingProduct">--</h2>
-                    <span id="topSellingValue">Volume leader</span>
-                </div>
-
-            </div>
-
-            <div class="analytics-grid">
-
-                <div class="chart-card large-chart">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Top 5 Products by Revenue</h3>
-                            <p>Products generating the highest revenue</p>
-                        </div>
-                    </div>
-
-                    <div class="chart-container">
-                        <canvas id="topProductsChart"></canvas>
-                    </div>
-                </div>
-
-                <div class="chart-card">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Product Revenue Share</h3>
-                            <p>Contribution of top products</p>
-                        </div>
-                    </div>
-
-                    <div class="chart-container">
-                        <canvas id="productShareChart"></canvas>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="table-card">
-                <div class="table-heading">
-                    <h3>Product Rankings</h3>
-                    <span>ALL PRODUCTS</span>
-                </div>
-
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Product</th>
-                                <th>Revenue</th>
-                                <th>Units Sold</th>
-                                <th>Transactions</th>
-                                <th>Avg. Transaction Value</th>
-                                <th>ABC Class</th>
-                            </tr>
-                        </thead>
-                        <tbody id="productTable">
-                            <tr>
-                                <td colspan="5" class="empty-state">
-                                    Loading product data...
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-        </section>
-
-
-        <!-- STORE ANALYTICS -->
-        <section class="section" id="stores">
-
-            <div class="section-heading">
-                <div>
-                    <h2>Store Performance</h2>
-                    <p>Compare revenue across retail locations.</p>
-                </div>
-            </div>
-
-            <div class="analytics-grid">
-
-                <div class="chart-card large-chart">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Top 10 Stores</h3>
-                            <p>Highest revenue-generating stores</p>
-                        </div>
-                    </div>
-
-                    <div class="chart-container">
-                        <canvas id="topStoresChart"></canvas>
-                    </div>
-                </div>
-
-                <div class="chart-card">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Store Performance</h3>
-                            <p>Best and lowest performing stores</p>
-                        </div>
-                    </div>
-
-                    <div class="summary-list" id="storeSummary">
-                        <p>Loading store data...</p>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="table-card">
-                <div class="table-heading">
-                    <h3>Store Rankings</h3>
-                    <span id="storeCount">ALL STORES</span>
-                </div>
-
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Store</th>
-                                <th>Revenue</th>
-                                <th>Units Sold</th>
-                                <th>Transactions</th>
-                                <th>Avg. Transaction Value</th>
-                            </tr>
-                        </thead>
-                        <tbody id="storeTable">
-                            <tr>
-                                <td colspan="5" class="empty-state">
-                                    Loading store data...
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-
-            <div class="chart-card spaced">
-                <div class="chart-title"><div><h3>Compare Two Stores</h3><p>See revenue, volume and category mix side by side.</p></div></div>
-                <div class="form-row">
-                    <div class="control-group"><label for="storeA">First store</label><select id="storeA"></select></div>
-                    <div class="control-group"><label for="storeB">Second store</label><select id="storeB"></select></div>
-                </div>
-                <div class="summary-list" id="compareSummary"></div>
-                <div class="chart-container"><canvas id="compareChart"></canvas></div>
-            </div>
-
-        </section>
-
-
-        <!-- CATEGORY ANALYTICS -->
-        <section class="section" id="categories">
-
-            <div class="section-heading">
-                <div>
-                    <h2>Category Analysis</h2>
-                    <p>Understand which categories drive your revenue.</p>
-                </div>
-            </div>
-
-            <div class="analytics-grid">
-
-                <div class="chart-card">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Revenue Contribution</h3>
-                            <p>Share of total revenue</p>
-                        </div>
-                    </div>
-
-                    <div class="chart-container">
-                        <canvas id="categoryShareChart"></canvas>
-                    </div>
-                </div>
-
-                <div class="chart-card large-chart">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Category Revenue Comparison</h3>
-                            <p>Total revenue by category</p>
-                        </div>
-                    </div>
-
-                    <div class="chart-container">
-                        <canvas id="categoryRevenueChart"></canvas>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="table-card">
-                <div class="table-heading">
-                    <h3>Category Breakdown</h3>
-                    <span id="categoryCount">ALL CATEGORIES</span>
-                </div>
-
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Category</th>
-                                <th>Revenue</th>
-                                <th>Revenue Share</th>
-                                <th>Units Sold</th>
-                                <th>Transactions</th>
-                            </tr>
-                        </thead>
-                        <tbody id="categoryTable">
-                            <tr>
-                                <td colspan="5" class="empty-state">
-                                    Loading category data...
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-        </section>
-
-
-        <!-- CITIES AND PAYMENTS -->
-        <section class="section" id="segments">
-            <div class="section-heading">
-                <div><h2>Cities and Payments</h2><p>Where customers shop and how they pay.</p></div>
-            </div>
-            <p class="note" id="segmentsNote" hidden>This dataset has no city or payment_method columns.</p>
-            <div class="analytics-grid" id="segmentsCharts">
-                <div class="chart-card large-chart">
-                    <div class="chart-title"><div><h3>Revenue by City</h3><p>Total revenue from each city</p></div></div>
-                    <div class="chart-container"><canvas id="cityChart"></canvas></div>
-                </div>
-                <div class="chart-card">
-                    <div class="chart-title"><div><h3>Payment Methods</h3><p>Share of transactions</p></div></div>
-                    <div class="chart-container"><canvas id="paymentChart"></canvas></div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- TIME ANALYSIS -->
-        <section class="section" id="time-analysis">
-
-            <div class="section-heading">
-                <div>
-                    <h2>Time-Based Analysis</h2>
-                    <p>Discover when your sales activity is highest.</p>
-                </div>
-            </div>
-
-            <div class="analytics-grid">
-
-                <div class="chart-card large-chart">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Hourly Revenue Distribution</h3>
-                            <p>Revenue generated throughout the day</p>
-                        </div>
-                    </div>
-
-                    <div class="chart-container">
-                        <canvas id="hourlyRevenueChart"></canvas>
-                    </div>
-                </div>
-
-                <div class="chart-card">
-                    <div class="chart-title">
-                        <div>
-                            <h3>Peak Sales Hour</h3>
-                            <p>Highest revenue hour</p>
-                        </div>
-                    </div>
-
-                    <div class="peak-hour" id="peakHour">
-                        <h2>--</h2>
-                        <p>Waiting for hourly data</p>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="table-card spaced">
-                <div class="table-heading"><h3>Busy Hours by Day</h3><span>REVENUE HEATMAP</span></div>
-                <div class="table-wrapper"><table class="heatmap" id="heatmap"></table></div>
-            </div>
-
-        </section>
-
-
-        <!-- INSIGHTS -->
-        <section class="section" id="insights">
-
-            <div class="section-heading">
-                <div>
-                    <h2>Business Insights</h2>
-                    <p>Observations derived from MapReduce analytics.</p>
-                </div>
-            </div>
-
-            <div class="insights-grid" id="insightsContainer">
-                <div class="insight-card">
-                    <h3>Revenue</h3>
-                    <p>Loading insights...</p>
-                </div>
-            </div>
-
-
-            <div class="table-card spaced">
-                <div class="table-heading"><h3>Recommended Actions</h3><span>BASED ON THIS DATASET</span></div>
-                <div class="table-wrapper"><table>
-                    <thead><tr><th>Priority</th><th>Recommendation</th><th>Why</th><th>What to do</th></tr></thead>
-                    <tbody id="recommendationTable"></tbody>
-                </table></div>
-            </div>
-            <div class="table-card spaced">
-                <div class="table-heading"><h3>Unusual Results</h3><span>IQR METHOD</span></div>
-                <div class="table-wrapper"><table>
-                    <thead><tr><th>Name</th><th>Measure</th><th>Value</th><th>Result</th><th>Expected range</th></tr></thead>
-                    <tbody id="anomalyTable"></tbody>
-                </table></div>
-            </div>
-            <p class="note">A value counts as unusual when it is more than 1.5 times the interquartile range outside the middle half of results. Unusual does not always mean wrong.</p>
-
-        </section>
-
-
-        <!-- PRICE SIMULATOR -->
-        <section class="section" id="simulator">
-            <div class="section-heading">
-                <div><h2>Price Simulator</h2><p>Estimate how a price change could affect revenue.</p></div>
-            </div>
-            <div class="chart-controls">
-                <div class="control-group"><label for="simCategory">Category</label><select id="simCategory"></select></div>
-                <div class="control-group"><label for="simPrice">Price change (%)</label><input id="simPrice" type="number" min="-90" max="200" step="1" value="5"></div>
-                <div class="control-group"><label for="simDemand">Change in units sold (%)</label><input id="simDemand" type="number" min="-100" max="200" step="1" value="-3"></div>
-            </div>
-            <div class="chart-card"><div class="summary-list" id="simResult"></div>
-            <p class="note">This is an estimate. You choose the change in units sold, because the dataset has no history of price changes to learn from.</p></div>
-        </section>
-
-
-        <!-- REPORTS -->
-        <section class="section" id="reports">
-            <div class="section-heading">
-                <div><h2>Report Centre</h2><p>CSV reports built from the latest Hadoop job.</p></div>
-            </div>
-            <div class="insights-grid" id="reportLinks"></div>
-        </section>
-
-
-        <!-- HADOOP PIPELINE -->
-        <section class="section" id="architecture">
-            <div class="section-heading">
-                <div><h2>Hadoop Pipeline</h2><p>What happened to the data in the latest job.</p></div>
-            </div>
-            <ol class="pipeline" id="pipeline"></ol>
-            <div class="analytics-grid spaced">
-                <div class="chart-card"><div class="chart-title"><div><h3>Latest Job</h3><p>Counters reported by Hadoop</p></div></div><div class="summary-list" id="jobSummary"></div></div>
-                <div class="chart-card"><div class="chart-title"><div><h3>HDFS Block Demo</h3><p id="blockText">Run ./hdfs_demo.sh to create this.</p></div></div><div class="blocks" id="blocks"></div></div>
-            </div>
-            <p class="note" id="pipelineNote" hidden>This upload was processed on the web server by the same mapper, combiner and reducer, run in Python. Hadoop and HDFS are only used in the local version and for the built-in datasets.</p>
-            <p class="note">HDFS runs on one machine here, and MapReduce runs in local mode. Copies on several machines would need a multi-node cluster.</p>
-        </section>
-
-
-        <!-- FOOTER -->
-        <footer>
-            <p>RetailFlow Analytics</p>
-            <span>
-                Explore data. Understand patterns. Make better decisions.
-            </span>
-        </footer>
-
-    </main>
-
-</div>
-
-<script src="features.js"></script>
-<script src="script.js"></script>
-
+        <div id="runResult"></div>
+    </section>
+
+    <section id="content" hidden></section>
+</main>
+
+<div id="tip" role="presentation" hidden></div>
+<noscript><p class="noscript">RetailFlow needs JavaScript, because the MapReduce job runs in your browser.</p></noscript>
+<script src="engine.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

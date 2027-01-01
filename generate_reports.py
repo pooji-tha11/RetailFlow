@@ -1,16 +1,14 @@
-"""RetailFlow - turn MapReduce output into dashboard JSON and CSV reports.
+"""RetailFlow - turn MapReduce output into CSV reports.
 
 Every total here comes from the Hadoop job. This script only sorts, ranks,
 and applies the anomaly and recommendation rules to those totals.
 """
 import argparse
 import csv
-import json
 import os
 import re
 import statistics
 import sys
-from datetime import datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 GROUPS = ("TOTAL", "STORE", "PRODUCT", "CATEGORY", "DAY", "HOUR",
@@ -38,16 +36,6 @@ def read_results(path):
 
 def by(records, field):
     return sorted(records, key=lambda r: (-r[field], r["name"]))
-
-
-def split_names(records, first, second):
-    """Turn 'A~B' names into two separate columns."""
-    out = []
-    for r in records:
-        a, b = r["name"].split("~", 1)
-        out.append({first: a, second: b, "revenue": r["revenue"],
-                    "quantity": r["quantity"], "transactions": r["transactions"]})
-    return out
 
 
 def rupees(value):
@@ -166,34 +154,6 @@ def recommend(data):
     return sorted(out, key=lambda r: order[r["priority"]])
 
 
-def job_details(path):
-    """Pull the job id and record counters out of the Hadoop log."""
-    if not path or not os.path.exists(path):
-        return {}
-    with open(path, encoding="utf-8", errors="replace") as file:
-        text = file.read()
-    details = {}
-    match = re.search(r"Running job: (\S+)", text)
-    if match:
-        details["job_id"] = match.group(1)
-    for field, label in (("map_input_records", "Map input records"),
-                         ("map_output_records", "Map output records"),
-                         ("combine_output_records", "Combine output records"),
-                         ("reduce_input_records", "Reduce input records"),
-                         ("reduce_output_records", "Reduce output records")):
-        match = re.search(re.escape(label) + r"=(\d+)", text)
-        if match:
-            details[field] = int(match.group(1))
-    return details
-
-
-def save_json(folder, name, content):
-    path = os.path.join(folder, name)
-    with open(path + ".tmp", "w", encoding="utf-8") as file:
-        json.dump(content, file, indent=2, ensure_ascii=False)
-    os.replace(path + ".tmp", path)
-
-
 def save_csv(folder, name, columns, rows):
     path = os.path.join(folder, name)
 
@@ -212,13 +172,7 @@ def save_csv(folder, name, columns, rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", default=os.path.join(ROOT, "results.txt"))
-    parser.add_argument("--json-dir", default=os.path.join(ROOT, "dashboard_data"))
     parser.add_argument("--csv-dir", default=os.path.join(ROOT, "reports"))
-    parser.add_argument("--dataset", default="retail_sales.csv")
-    parser.add_argument("--log")
-    parser.add_argument("--seconds", type=int)
-    parser.add_argument("--hdfs-input")
-    parser.add_argument("--hdfs-output")
     args = parser.parse_args()
 
     data = read_results(args.input)
@@ -230,49 +184,15 @@ def main():
     categories = by(data["CATEGORY"], "revenue")
     data["DAY"].sort(key=lambda r: r["name"])
     add_daily_change(data["DAY"])
-    hours = sorted(data["HOUR"], key=lambda r: r["name"])
-    cities, payments = by(data["CITY"], "revenue"), by(data["PAYMENT"], "transactions")
-    for group in (categories, cities, payments):
+    cities = by(data["CITY"], "revenue")
+    for group in (categories, cities):
         add_share(group, total["revenue"])
     add_abc_class(products, total["revenue"])
 
     anomalies = find_anomalies(data)
     recommendations = recommend(data)
-    invalid = by(data["INVALID"], "transactions")
 
-    os.makedirs(args.json_dir, exist_ok=True)
     os.makedirs(args.csv_dir, exist_ok=True)
-
-    save_json(args.json_dir, "overview.json", {
-        "total_revenue": total["revenue"],
-        "total_transactions": total["transactions"],
-        "total_units_sold": total["quantity"],
-        "average_transaction_value": total["average_transaction_value"],
-        "minimum_transaction": total["minimum_transaction"],
-        "maximum_transaction": total["maximum_transaction"]})
-    save_json(args.json_dir, "products.json", {
-        "all": products, "top_by_revenue": products[:5],
-        "bottom_by_revenue": products[::-1][:5],
-        "top_by_quantity": by(products, "quantity")[:5]})
-    save_json(args.json_dir, "stores.json", {
-        "all": stores, "top_10": stores[:10], "bottom_10": stores[::-1][:10]})
-    save_json(args.json_dir, "categories.json", categories)
-    save_json(args.json_dir, "segments.json", {"cities": cities, "payments": payments})
-    save_json(args.json_dir, "daily_sales.json", data["DAY"])
-    save_json(args.json_dir, "hourly_sales.json", hours)
-    save_json(args.json_dir, "breakdowns.json", {
-        "day_hour": split_names(data["DAYHOUR"], "day", "hour"),
-        "day_category": split_names(data["DAYCATEGORY"], "day", "category"),
-        "store_category": split_names(data["STORECATEGORY"], "store", "category")})
-    save_json(args.json_dir, "insights.json", {**anomalies, "recommendations": recommendations})
-    save_json(args.json_dir, "job.json", {
-        "dataset": args.dataset,
-        "finished_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "valid_rows": total["transactions"],
-        "invalid_rows": sum(r["transactions"] for r in invalid),
-        "invalid_reasons": [{"reason": r["name"], "rows": r["transactions"]} for r in invalid],
-        "seconds": args.seconds, "hdfs_input": args.hdfs_input, "hdfs_output": args.hdfs_output,
-        **job_details(args.log)})
 
     basic = [("Revenue (INR)", "revenue"), ("Units sold", "quantity"),
              ("Transactions", "transactions"),

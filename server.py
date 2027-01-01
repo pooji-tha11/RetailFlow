@@ -17,20 +17,16 @@ from dataset_check import check_header
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PORT = int(os.environ.get("PORT", "8000"))
 MAX_UPLOAD = 100 * 1024 * 1024
-BUILT_IN = ("retail_sales", "festival_sales")
-# Only these folders are reachable from the browser.
-PUBLIC = {"dashboard_data": os.path.join(ROOT, "dashboard_data"),
-          "reports": os.path.join(ROOT, "reports")}
 
 lock = threading.Lock()
 job = {"state": "idle", "step": "", "dataset": "", "error": "", "started": 0, "seconds": 0}
 
 
-def run_job(path, name):
+def run_job(path):
     error = ""
     try:
         process = subprocess.Popen(
-            [os.path.join(ROOT, "run_hadoop.sh"), path, name], cwd=ROOT, text=True,
+            [os.path.join(ROOT, "run_hadoop.sh"), path], cwd=ROOT, text=True,
             stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
         for line in process.stdout:
             line = line.strip()
@@ -39,10 +35,13 @@ def run_job(path, name):
                     job["step"] = line[6:]
             elif line.startswith("ERROR: "):
                 error = line[7:]
-        if process.wait() != 0 and not error:
+        if process.wait() == 0:
+            error = ""  # Hadoop can print warnings even when the job succeeds
+        elif not error:
             error = "The Hadoop job stopped unexpectedly. Check the logs folder."
     except OSError as problem:
         error = f"Could not start the Hadoop job: {problem}"
+    os.remove(path)  # HDFS has its own copy
     with lock:
         job.update(state="failed" if error else "done", error=error,
                    seconds=round(time.time() - job["started"]))
@@ -55,7 +54,7 @@ def start_job(path, name):
             return False
         job.update(state="running", step="Starting", dataset=name, error="",
                    started=time.time(), seconds=0)
-    threading.Thread(target=run_job, args=(path, name), daemon=True).start()
+    threading.Thread(target=run_job, args=(path,), daemon=True).start()
     return True
 
 
@@ -87,11 +86,9 @@ class Handler(SimpleHTTPRequestHandler):
         self.wfile.write(data)
 
     def translate_path(self, path):
-        parts = unquote(urlparse(path).path).strip("/").split("/")
-        if len(parts) == 2 and parts[0] in PUBLIC:
-            return os.path.join(PUBLIC[parts[0]], os.path.basename(parts[1]))
-        if parts in [["data", f"{name}.csv"] for name in BUILT_IN]:
-            return os.path.join(ROOT, parts[1])
+        # Besides the frontend folder, only the Hadoop output is reachable.
+        if urlparse(path).path == "/results.txt":
+            return os.path.join(ROOT, "results.txt")
         return super().translate_path(path)
 
     def list_directory(self, path):
@@ -112,20 +109,13 @@ class Handler(SimpleHTTPRequestHandler):
         self.close_connection = True
         if not self.local_request():
             return self.reply(403, {"error": "Local requests only."})
-        path = urlparse(self.path).path
-        if path in [f"/api/run/{name}" for name in BUILT_IN]:
-            file = path.rsplit("/", 1)[1] + ".csv"
-            started = start_job(os.path.join(ROOT, file), file)
-        elif path == "/api/upload":
-            saved = self.save_upload()
-            if not saved:
-                return None
-            started = start_job(*saved)
-            if not started:
-                os.remove(saved[0])
-        else:
+        if urlparse(self.path).path != "/api/upload":
             return self.reply(404, {"error": "Not found."})
-        if not started:
+        saved = self.save_upload()
+        if not saved:
+            return None
+        if not start_job(*saved):
+            os.remove(saved[0])
             return self.reply(409, {"error": "A Hadoop job is already running. Wait for it to finish."})
         return self.reply(202, {"ok": True})
 
